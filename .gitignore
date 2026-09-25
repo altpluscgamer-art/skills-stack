@@ -1,0 +1,30 @@
+# Logs
+*.log
+*.stderr.log
+*.stdout.log
+*.err
+
+# Secrets
+*.txt
+!AGENTS.md
+!README.md
+
+# Data
+*.xlsx
+*.pdf
+
+# Binaries
+*.exe
+*.zip
+*.dmg
+nul
+
+# Node modules
+node_modules/
+.DS_Store
+
+# Pi cache
+.cache/
+.pi/
+.agents/
+.raincode/

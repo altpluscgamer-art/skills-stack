@@ -1,0 +1,79 @@
+# Project — Skill Routing & Workflow Guide
+
+This project (Tender Portal) follows the skill-based workflow defined in the parent AGENTS.md.
+
+## Project Context
+
+- **Stack**: Next.js (frontend) + FastAPI (backend) + PostgreSQL + Supabase
+- **Key domains**: Job portal automation, OTClick integration, HH.ru scraping, CV generation, salary analytics
+- **Deployment**: Docker Compose, separate frontend/backend/worker services
+
+## Active Skills for This Project
+
+The following skills are most relevant to this codebase:
+
+| Skill | Purpose | When to activate |
+|-------|---------|-----------------|
+| `explore` | Codebase navigation | Any "where is X" / "how does Y work" question |
+| `plan` | Implementation planning | Before any non-trivial feature or refactor |
+| `reviewer` | Code review | On PRs, patch reviews, explicit review requests |
+| `general-purpose` | Multi-step tasks | Anything touching 3+ files or requiring subagent delegation |
+| `spec-driven-development` | PRD / requirements | Starting a new feature or significant change |
+| `incremental-implementation` | Building features | Any multi-file implementation |
+| `tdd-workflow` | Test-first dev | Writing new features or fixing bugs |
+| `backend-patterns` | FastAPI / Node backend | Backend work, API routes, database queries |
+| `frontend-patterns` | Next.js / React frontend | Frontend work, components, state management |
+| `api-design` | REST API design | Designing or reviewing API endpoints |
+| `database-migrations` | DB schema changes | Any migration or schema update |
+| `security-review` | Security checklist | Auth, payments, PII handling, secrets |
+| `security-audit` | Deep security audit | Explicit security audit requests |
+| `browser-skill` | Browser automation | Website testing, form filling, screenshots |
+| `archify` | Architecture diagrams | System analysis, technical discussions |
+| `playwright-skill` | E2E testing | Automated browser tests |
+| `deployment-patterns` | Docker / deployment | Container changes, CI/CD, infra |
+| `docs-writer` | Documentation | README, API docs, ADRs |
+| `web-quality-audit` | Performance | Slow pages, lighthouse audits |
+
+## Project-Specific Conventions
+
+### Frontend (`frontend/`)
+- Next.js 14+ with App Router
+- Supabase for auth and database
+- Tailwind CSS for styling
+- Skills: `frontend-patterns`, `spec-driven-development`
+
+### Backend (`portal/server/`)
+- FastAPI with Pydantic v2
+- PostgreSQL via SQLAlchemy / Alembic
+- Celery / asyncio workers
+- Skills: `backend-patterns`, `api-design`, `database-migrations`
+
+### Automation Workers (`Osint_bot/`, `career-ops/`)
+- Python scripts for job scraping and processing
+- OTClick browser automation
+- Skills: `browser-skill`, `playwright-skill`
+
+### Video Generation (`MoneyPrinterTurbo/`)
+- TTS + video assembly pipeline
+- Skills: `deployment-patterns`
+
+## Workflow Triggers
+
+When the user says:
+- **"plan"** → activate `plan` skill
+- **"review"** → activate `reviewer` skill
+- **"spec"** or **"write a spec"** → activate `spec-driven-development`
+- **"interview me"** → activate `interview-me`
+- **"security"** or **"audit"** → activate `security-audit`
+- **"diagram"** or **"architecture"** → activate `archify`
+- **"test"** or **"TDD"** → activate `tdd-workflow`
+- **"deploy"** → activate `deployment-patterns`
+- **"browser"** or **"automate"** → activate `browser-skill`
+
+## Verification Checklist
+
+Before committing any change:
+1. `npm run typecheck` or `python -m pyright` — no type errors
+2. Run relevant test suite — all green
+3. Check `security-review` if touching auth, PII, or secrets
+4. Update docs if API surface changed

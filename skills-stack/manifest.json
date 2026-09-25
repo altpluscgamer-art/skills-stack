@@ -1,0 +1,3033 @@
+{
+  "name": "skills-stack",
+  "version": "1.0.0",
+  "created": "2025-07-09",
+  "description": "Reproducible agent skills and agent configuration for pi (RainCode)",
+  "total_skills": 493,
+  "pi_agents": [
+    "Explore",
+    "Plan",
+    "Reviewer",
+    "general-purpose"
+  ],
+  "cli_tools": {
+    "ocr": {
+      "version": "1.12.9",
+      "install": "npm install -g @alibaba-group/open-code-review"
+    },
+    "bsk": {
+      "version": "0.3.1",
+      "install": "irm https://raw.githubusercontent.com/Tencent/BrowserSkill/main/install.ps1 | iex"
+    }
+  },
+  "custom_skills": [
+    "skill-router"
+  ],
+  "sources": {
+    "unknown": {
+      "count": 174,
+      "skills": [
+        "3-statement-model",
+        "accessibility",
+        "accrual-schedule",
+        "agent-architecture-audit",
+        "ai-readiness",
+        "api-and-interface-design",
+        "archify",
+        "archify-review",
+        "audit-xls",
+        "benchmark-methodology",
+        "best-practices",
+        "bond-futures-basis",
+        "bond-relative-value",
+        "brand-discovery",
+        "break-trace",
+        "browser-testing-with-devtools",
+        "buyer-list",
+        "catalyst-calendar",
+        "chrome-devtools",
+        "ci-cd-and-automation",
+        "cim-builder",
+        "clean-data-xls",
+        "client-report",
+        "client-review",
+        "code-review",
+        "code-review-and-quality",
+        "code-simplification",
+        "coding-guidelines",
+        "competitive-analysis",
+        "competitive-platform-analysis",
+        "competitive-report-structure",
+        "component-common-domain-detection",
+        "component-flattening-analysis",
+        "component-identification-sizing",
+        "comps-analysis",
+        "confluence-assistant",
+        "constraint-driven-development",
+        "context-engineering",
+        "core-web-vitals",
+        "counterparty-channel-discipline",
+        "coupling-analysis",
+        "create-agent",
+        "cursor-subagent-creator",
+        "datapack-builder",
+        "dcf-model",
+        "dd-checklist",
+        "dd-meeting-prep",
+        "deal-screening",
+        "deal-sourcing",
+        "deal-tracker",
+        "debugging-and-error-recovery",
+        "deck-refresh",
+        "decomposition-planning-roadmap",
+        "deprecation-and-migration",
+        "docker-patterns",
+        "docs-writer",
+        "documentation-and-adrs",
+        "domain-analysis",
+        "domain-identification-grouping",
+        "doubt-driven-development",
+        "earnings-analysis",
+        "earnings-preview",
+        "earnings-preview-single",
+        "equity-research",
+        "esign-field-placement",
+        "everything-claude-code",
+        "explore",
+        "figure",
+        "fixed-income-portfolio",
+        "flox-environments",
+        "foundation-models-on-device",
+        "frontend-design",
+        "frontend-ui-engineering",
+        "fsi-strip-profile",
+        "funding-digest",
+        "fx-carry-trade",
+        "general-purpose",
+        "generating-python-installer",
+        "git-workflow-and-versioning",
+        "gl-recon",
+        "healthcare-cdss-patterns",
+        "healthcare-emr-patterns",
+        "healthcare-eval-harness",
+        "healthcare-phi-compliance",
+        "hookify-rules",
+        "hs-release",
+        "ib-check-deck",
+        "ic-memo",
+        "idea-generation",
+        "idea-refine",
+        "incremental-implementation",
+        "initiating-coverage",
+        "intent-driven-development",
+        "interview-me",
+        "investment-proposal",
+        "ito-compute",
+        "jira-assistant",
+        "kyc-doc-parse",
+        "kyc-rules",
+        "lbo-model",
+        "liquid-glass-design",
+        "macro-rates-monitor",
+        "master-agreement-generator",
+        "merger-model",
+        "model-update",
+        "modular-decomposition",
+        "modular-design-principles",
+        "mojo-max",
+        "morning-note",
+        "motion-advanced",
+        "motion-foundations",
+        "motion-patterns",
+        "nasiko-control-plane",
+        "nav-tieout",
+        "nx-ci-monitor",
+        "nx-generate",
+        "nx-run-tasks",
+        "nx-workspace",
+        "observability-and-instrumentation",
+        "operator-approval-loop",
+        "option-vol-analysis",
+        "perf-astro",
+        "perf-lighthouse",
+        "perf-web-optimization",
+        "performance-optimization",
+        "pitch-deck",
+        "plan",
+        "planning-and-task-breakdown",
+        "playwright-skill",
+        "portfolio-monitoring",
+        "ppt-template-creator",
+        "pptx-author",
+        "process-letter",
+        "rails-dev",
+        "react-best-practices",
+        "react-composition-patterns",
+        "remotion-video-creation",
+        "returns-analysis",
+        "reviewer",
+        "roll-forward",
+        "santa-method",
+        "sector-overview",
+        "security-and-hardening",
+        "security-audit",
+        "seo",
+        "ship-it",
+        "shipping-and-launch",
+        "shopify-developer",
+        "skill-creator",
+        "skill-router",
+        "source-driven-development",
+        "spec-driven-development",
+        "spec-driven-eval",
+        "subagent-creator",
+        "swap-curve-strategy",
+        "swift-concurrency-6-2",
+        "swiftui-patterns",
+        "tactical-ddd",
+        "tear-sheet",
+        "teaser",
+        "technical-design-doc-creator",
+        "terminal-opener",
+        "test-driven-development",
+        "the-fool",
+        "thesis-tracker",
+        "tlc-generative-engine-optimization",
+        "unit-economics",
+        "using-agent-skills",
+        "value-creation-plan",
+        "variance-commentary",
+        "visa-doc-translate",
+        "web-design-guidelines",
+        "web-quality-audit",
+        "xlsx-author"
+      ]
+    },
+    "ECC": {
+      "count": 215,
+      "skills": [
+        "agent-eval",
+        "agent-harness-construction",
+        "agent-introspection-debugging",
+        "agent-self-evaluation",
+        "agent-sort",
+        "agentic-engineering",
+        "agentic-os",
+        "ai-first-engineering",
+        "ai-regression-testing",
+        "android-clean-architecture",
+        "angular-developer",
+        "api-connector-builder",
+        "api-design",
+        "architecture-decision-records",
+        "article-writing",
+        "automation-audit-ops",
+        "autonomous-agent-harness",
+        "autonomous-loops",
+        "backend-patterns",
+        "benchmark",
+        "benchmark-optimization-loop",
+        "blender-motion-state-inspection",
+        "brand-voice",
+        "browser-qa",
+        "bun-runtime",
+        "canary-watch",
+        "carrier-relationship-management",
+        "clickhouse-io",
+        "code-tour",
+        "codebase-onboarding",
+        "coding-standards",
+        "compose-multiplatform-patterns",
+        "config-gc",
+        "configure-ecc",
+        "connections-optimizer",
+        "content-engine",
+        "content-hash-cache-pattern",
+        "context-budget",
+        "continuous-agent-loop",
+        "continuous-learning",
+        "continuous-learning-v2",
+        "contract-first",
+        "cost-aware-llm-pipeline",
+        "council",
+        "council-multi-model",
+        "cpp-coding-standards",
+        "cpp-testing",
+        "crosspost",
+        "csharp-testing",
+        "customer-billing-ops",
+        "customs-trade-compliance",
+        "dart-flutter-patterns",
+        "dashboard-builder",
+        "data-throughput-accelerator",
+        "database-migrations",
+        "deep-research",
+        "defi-amm-security",
+        "delivery-gate",
+        "deployment-patterns",
+        "design-system",
+        "django-celery",
+        "django-patterns",
+        "django-security",
+        "django-tdd",
+        "django-verification",
+        "dmux-workflows",
+        "documentation-lookup",
+        "dotnet-patterns",
+        "dynamic-workflow-mode",
+        "e2e-testing",
+        "ecc-tools-cost-audit",
+        "email-ops",
+        "energy-procurement",
+        "enterprise-agent-ops",
+        "error-handling",
+        "eval-harness",
+        "evm-token-decimals",
+        "exa-search",
+        "fal-ai-media",
+        "fastapi-patterns",
+        "finance-billing-ops",
+        "flutter-dart-code-review",
+        "frontend-patterns",
+        "frontend-slides",
+        "fsharp-testing",
+        "gan-style-harness",
+        "git-workflow",
+        "github-ops",
+        "golang-patterns",
+        "golang-testing",
+        "google-workspace-ops",
+        "growth-log",
+        "hermes-imports",
+        "hexagonal-architecture",
+        "hipaa-compliance",
+        "inventory-demand-planning",
+        "investor-materials",
+        "investor-outreach",
+        "iterative-retrieval",
+        "ito-baskets",
+        "ito-inference",
+        "ito-training",
+        "java-coding-standards",
+        "jira-integration",
+        "jpa-patterns",
+        "knowledge-ops",
+        "kotlin-coroutines-flows",
+        "kotlin-exposed-patterns",
+        "kotlin-ktor-patterns",
+        "kotlin-patterns",
+        "kotlin-testing",
+        "kubernetes-patterns",
+        "laravel-patterns",
+        "laravel-plugin-discovery",
+        "laravel-security",
+        "laravel-tdd",
+        "laravel-verification",
+        "latency-critical-systems",
+        "lead-intelligence",
+        "living-docs-governance",
+        "llm-trading-agent-security",
+        "logistics-exception-management",
+        "loop-design-check",
+        "mailtrap-email-integration",
+        "manim-video",
+        "market-research",
+        "marketing-campaign",
+        "mcp-server-patterns",
+        "messages-ops",
+        "ml-adoption-playbook",
+        "mle-workflow",
+        "mysql-patterns",
+        "nanoclaw-repl",
+        "nestjs-patterns",
+        "nextjs-turbopack",
+        "nodejs-keccak256",
+        "nutrient-document-processing",
+        "nuxt4-patterns",
+        "opensource-pipeline",
+        "orch-add-feature",
+        "orch-build-mvp",
+        "orch-change-feature",
+        "orch-fix-defect",
+        "orch-pipeline",
+        "orch-refine-code",
+        "parallel-execution-optimizer",
+        "perl-patterns",
+        "perl-security",
+        "perl-testing",
+        "plan-canvas",
+        "plan-orchestrate",
+        "postgres-patterns",
+        "prediction-market-oracle-research",
+        "prediction-market-risk-review",
+        "prisma-patterns",
+        "product-capability",
+        "product-lens",
+        "production-scheduling",
+        "project-flow-ops",
+        "python-patterns",
+        "python-testing",
+        "pytorch-patterns",
+        "quality-nonconformance",
+        "quarkus-patterns",
+        "quarkus-security",
+        "quarkus-tdd",
+        "quarkus-verification",
+        "ralphinho-rfc-pipeline",
+        "react-native-patterns",
+        "react-patterns",
+        "react-performance",
+        "react-testing",
+        "recursive-decision-ledger",
+        "redis-patterns",
+        "regex-vs-llm-structured-text",
+        "research-ops",
+        "returns-reverse-logistics",
+        "rules-distill",
+        "rust-patterns",
+        "rust-testing",
+        "safety-guard",
+        "search-first",
+        "security-bounty-hunter",
+        "security-review",
+        "security-scan",
+        "skill-comply",
+        "skill-stocktake",
+        "social-graph-ranker",
+        "springboot-patterns",
+        "springboot-security",
+        "springboot-tdd",
+        "springboot-verification",
+        "strategic-compact",
+        "swift-actor-persistence",
+        "swift-protocol-di-testing",
+        "taste",
+        "taste-application",
+        "taste-distillation",
+        "tasteforge-video",
+        "tdd-workflow",
+        "team-agent-orchestration",
+        "terminal-ops",
+        "tinystruct-patterns",
+        "ui-demo",
+        "uncloud",
+        "unified-memory",
+        "unified-notifications-ops",
+        "verification-loop",
+        "video-editing",
+        "videodb",
+        "vite-patterns",
+        "vue-patterns",
+        "windows-desktop-e2e",
+        "workspace-surface-audit",
+        "x-api"
+      ]
+    },
+    "community": {
+      "count": 44,
+      "skills": [
+        "agent-payment-x402",
+        "blueprint",
+        "cisco-ios-patterns",
+        "ck",
+        "claude-devfleet",
+        "click-path-audit",
+        "codehealth-mcp",
+        "cost-tracking",
+        "data-scraper-agent",
+        "dev-team",
+        "ecc-guide",
+        "ecc-recipes",
+        "frontend-a11y",
+        "frontend-design-direction",
+        "gateguard",
+        "gget",
+        "homelab-network-readiness",
+        "homelab-network-setup",
+        "homelab-pihole-dns",
+        "homelab-vlan-segmentation",
+        "homelab-wireguard-vpn",
+        "inherit-legacy-style",
+        "ios-icon-gen",
+        "literature-review",
+        "make-interfaces-feel-better",
+        "netmiko-ssh-automation",
+        "network-bgp-diagnostics",
+        "network-config-validation",
+        "network-interface-health",
+        "openclaw-persona-forge",
+        "plankton-code-quality",
+        "production-audit",
+        "prompt-optimizer",
+        "pubmed-database",
+        "rails-patterns",
+        "recsys-pipeline-architect",
+        "repo-scan",
+        "scholar-evaluation",
+        "skill-scout",
+        "social-publisher",
+        "team-builder",
+        "token-budget-advisor",
+        "ui-to-vue",
+        "uspto-database"
+      ]
+    },
+    "felipe-rodrigues/aws-advisor": {
+      "count": 34,
+      "skills": [
+        "ai-cold-outreach",
+        "ai-pricing",
+        "ai-sdr",
+        "ai-seo",
+        "ai-ugc-ads",
+        "aws-advisor",
+        "codenavi",
+        "content-to-pipeline",
+        "evolutionary-modular-architecture",
+        "excalidraw-studio",
+        "expansion-retention",
+        "frontend-blueprint",
+        "gtm-engineering",
+        "gtm-metrics",
+        "lead-enrichment",
+        "learning-opportunities",
+        "legacy-migration-planner",
+        "mermaid-studio",
+        "multi-platform-launch",
+        "nestjs-modular-monolith",
+        "not-your-babysitter",
+        "paid-creative-ai",
+        "partner-affiliate",
+        "positioning-icp",
+        "react-native-expert",
+        "sales-motion-design",
+        "skill-architect",
+        "social-selling",
+        "solo-founder-gtm",
+        "the-judge",
+        "the-jury",
+        "tlc-spec-driven",
+        "tlc-spec-lean",
+        "video-outreach"
+      ]
+    },
+    "Tencent/BrowserSkill": {
+      "count": 1,
+      "skills": [
+        "browser-skill"
+      ]
+    },
+    "openai/skills": {
+      "count": 12,
+      "skills": [
+        "cloudflare-deploy",
+        "figma",
+        "figma-implement-design",
+        "gh-address-comments",
+        "gh-fix-ci",
+        "netlify-deploy",
+        "render-deploy",
+        "security-best-practices",
+        "security-ownership-map",
+        "security-threat-model",
+        "sentry",
+        "vercel-deploy"
+      ]
+    },
+    "tech-leads-club": {
+      "count": 6,
+      "skills": [
+        "create-adr",
+        "create-rfc",
+        "harness-eval",
+        "tlc-discover",
+        "tlc-implement",
+        "tlc-plan"
+      ]
+    },
+    "vectorize-io/hindsight": {
+      "count": 5,
+      "skills": [
+        "hindsight-architect",
+        "hindsight-cloud",
+        "hindsight-docs",
+        "hindsight-local",
+        "hindsight-self-hosted"
+      ]
+    },
+    "alibaba/open-code-review": {
+      "count": 2,
+      "skills": [
+        "open-code-review",
+        "open-code-review-delegate"
+      ]
+    }
+  },
+  "skills": [
+    {
+      "name": "3-statement-model",
+      "source": "unknown",
+      "description": "Complete, populate and fill out 3-statement financial model templates (Income Statement, Balance Sheet, Cash Flow Statem"
+    },
+    {
+      "name": "accessibility",
+      "source": "unknown",
+      "description": "Audit and improve web accessibility following WCAG 2.1 guidelines. Use when asked to improve accessibility, a11y audit, "
+    },
+    {
+      "name": "accrual-schedule",
+      "source": "unknown",
+      "description": "Build the period-end accrual schedule — for each accrual, compute the entry, cite the support, and draft the JE. Use dur"
+    },
+    {
+      "name": "agent-architecture-audit",
+      "source": "unknown",
+      "description": "Full-stack diagnostic for agent and LLM applications. Audits the 12-layer agent stack for wrapper regression, memory pol"
+    },
+    {
+      "name": "agent-eval",
+      "source": "ECC",
+      "description": "Head-to-head comparison of coding agents (Claude Code, Aider, Codex, etc.) on custom tasks with pass rate, cost, time, a"
+    },
+    {
+      "name": "agent-harness-construction",
+      "source": "ECC",
+      "description": "Design and optimize AI agent action spaces, tool definitions, and observation formatting for higher completion rates. Us"
+    },
+    {
+      "name": "agent-introspection-debugging",
+      "source": "ECC",
+      "description": "Structured self-debugging workflow for AI agent failures using capture, diagnosis, contained recovery, and introspection"
+    },
+    {
+      "name": "agent-payment-x402",
+      "source": "community",
+      "description": "Add x402 payment execution to AI agents with per-task budgets, spending controls, and non-custodial wallets. Supports Ba"
+    },
+    {
+      "name": "agent-self-evaluation",
+      "source": "ECC",
+      "description": "Use after completing any non-trivial task. The agent self-rates its output on 5 axes — accuracy, completeness, clarity, "
+    },
+    {
+      "name": "agent-sort",
+      "source": "ECC",
+      "description": "Build an evidence-backed ECC install plan for a specific repo by sorting skills, commands, rules, hooks, and extras into"
+    },
+    {
+      "name": "agentic-engineering",
+      "source": "ECC",
+      "description": "Operate as an agentic engineer using eval-first execution, decomposition, and cost-aware model routing. Use when plannin"
+    },
+    {
+      "name": "agentic-os",
+      "source": "ECC",
+      "description": "Build persistent multi-agent operating systems on Claude Code. Covers kernel architecture, specialist agents, slash comm"
+    },
+    {
+      "name": "ai-cold-outreach",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "When the user wants to build an AI-powered outreach system, write cold emails, improve deliverability, or scale personal"
+    },
+    {
+      "name": "ai-first-engineering",
+      "source": "ECC",
+      "description": "Engineering operating model for teams where AI agents generate a large share of implementation output. Use when setting "
+    },
+    {
+      "name": "ai-pricing",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "When the user wants to price an AI product, choose a charge metric, design pricing tiers, or optimize margins. Also use "
+    },
+    {
+      "name": "ai-readiness",
+      "source": "unknown",
+      "description": "Scan the portfolio for the highest-leverage AI opportunities and rank where to deploy operating-partner time. Ingests qu"
+    },
+    {
+      "name": "ai-regression-testing",
+      "source": "ECC",
+      "description": "Regression testing strategies for AI-assisted development. Sandbox-mode API testing without database dependencies, autom"
+    },
+    {
+      "name": "ai-sdr",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "When the user wants to deploy AI sales development reps, automate sales qualification, build signal-to-action routing, o"
+    },
+    {
+      "name": "ai-seo",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "When the user wants to build programmatic SEO with AI, create competitor alternative pages, optimize for AI Overviews, o"
+    },
+    {
+      "name": "ai-ugc-ads",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "When the user wants to create UGC ad campaigns, recruit UGC creators, generate AI UGC content, or scale with user-genera"
+    },
+    {
+      "name": "android-clean-architecture",
+      "source": "ECC",
+      "description": "Clean Architecture patterns for Android and Kotlin Multiplatform projects — module structure, dependency rules, UseCases"
+    },
+    {
+      "name": "angular-developer",
+      "source": "ECC",
+      "description": "Generates Angular code and provides architectural guidance. Trigger when creating projects, components, or services, or "
+    },
+    {
+      "name": "api-and-interface-design",
+      "source": "unknown",
+      "description": "Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when cr"
+    },
+    {
+      "name": "api-connector-builder",
+      "source": "ECC",
+      "description": "Build a new API connector or provider by matching the target repo's existing integration pattern exactly. Use when addin"
+    },
+    {
+      "name": "api-design",
+      "source": "ECC",
+      "description": "REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, an"
+    },
+    {
+      "name": "archify",
+      "source": "unknown",
+      "description": "Create polished, validated architecture, workflow, sequence, data-flow, and lifecycle/state diagrams as explorable stand"
+    },
+    {
+      "name": "archify-review",
+      "source": "unknown",
+      "description": "Review Archify issues, PRs, or code through value, cost, and impact to support evidence-based maintenance decisions. Use"
+    },
+    {
+      "name": "architecture-decision-records",
+      "source": "ECC",
+      "description": "Capture architectural decisions made during Claude Code sessions as structured ADRs. Auto-detects decision moments, reco"
+    },
+    {
+      "name": "article-writing",
+      "source": "ECC",
+      "description": "Write articles, guides, blog posts, tutorials, newsletter issues, and other long-form content in a distinctive voice der"
+    },
+    {
+      "name": "audit-xls",
+      "source": "unknown",
+      "description": "Audit a spreadsheet for formula accuracy, errors, and common mistakes. Scopes to a selected range, a single sheet, or th"
+    },
+    {
+      "name": "automation-audit-ops",
+      "source": "ECC",
+      "description": "Evidence-first automation inventory and overlap audit workflow for ECC. Use when the user wants to know which jobs, hook"
+    },
+    {
+      "name": "autonomous-agent-harness",
+      "source": "ECC",
+      "description": "Transform Claude Code into a fully autonomous agent system with persistent memory, scheduled operations, computer use, a"
+    },
+    {
+      "name": "autonomous-loops",
+      "source": "ECC",
+      "description": "Patterns and architectures for autonomous Claude Code loops — from simple sequential pipelines to RFC-driven multi-agent"
+    },
+    {
+      "name": "aws-advisor",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "Expert AWS Cloud Advisor for architecture design, security review, and implementation guidance. Leverages AWS MCP tools "
+    },
+    {
+      "name": "backend-patterns",
+      "source": "ECC",
+      "description": "Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, a"
+    },
+    {
+      "name": "benchmark",
+      "source": "ECC",
+      "description": "Use this skill to measure performance baselines, detect regressions before/after PRs, and compare stack alternatives."
+    },
+    {
+      "name": "benchmark-methodology",
+      "source": "unknown",
+      "description": "Use after competitive-platform-analysis has produced a tiered competitor set. Scores each competitor across nine weighte"
+    },
+    {
+      "name": "benchmark-optimization-loop",
+      "source": "ECC",
+      "description": "Use when the user asks to make something faster, try many variants, run recursive optimization, benchmark latency/throug"
+    },
+    {
+      "name": "best-practices",
+      "source": "unknown",
+      "description": "Apply modern web development best practices for security, compatibility, and code quality. Use when asked to apply best "
+    },
+    {
+      "name": "blender-motion-state-inspection",
+      "source": "ECC",
+      "description": "Use this skill when inspecting Blender characters, rigs, poses, animation retargeting, ground contact, facing direction,"
+    },
+    {
+      "name": "blueprint",
+      "source": "community",
+      "description": ">-"
+    },
+    {
+      "name": "bond-futures-basis",
+      "source": "unknown",
+      "description": "Analyze the bond futures basis by pricing futures, identifying the cheapest-to-deliver, and comparing with yield curves "
+    },
+    {
+      "name": "bond-relative-value",
+      "source": "unknown",
+      "description": "Perform relative value analysis on bonds by combining pricing, yield curve context, credit spreads, and scenario stress "
+    },
+    {
+      "name": "brand-discovery",
+      "source": "unknown",
+      "description": ">-"
+    },
+    {
+      "name": "brand-voice",
+      "source": "ECC",
+      "description": "Build a source-derived writing style profile from real posts, essays, launch notes, docs, or site copy, then reuse that "
+    },
+    {
+      "name": "break-trace",
+      "source": "unknown",
+      "description": "Root-cause a reconciliation break to its source transaction or posting — follow the audit trail from the break row back "
+    },
+    {
+      "name": "browser-qa",
+      "source": "ECC",
+      "description": "Use this skill to automate visual testing and UI interaction verification using browser automation after deploying featu"
+    },
+    {
+      "name": "browser-skill",
+      "source": "Tencent/BrowserSkill",
+      "description": "|"
+    },
+    {
+      "name": "browser-testing-with-devtools",
+      "source": "unknown",
+      "description": "Tests in real browsers via Chrome DevTools MCP. Use when building or debugging anything that runs in a browser. Use when"
+    },
+    {
+      "name": "bun-runtime",
+      "source": "ECC",
+      "description": "Bun as runtime, package manager, bundler, and test runner. When to choose Bun vs Node, migration notes, and Vercel suppo"
+    },
+    {
+      "name": "buyer-list",
+      "source": "unknown",
+      "description": "Build and organize a universe of potential acquirers for sell-side M&A processes. Identifies strategic and financial buy"
+    },
+    {
+      "name": "canary-watch",
+      "source": "ECC",
+      "description": "Use this skill to monitor and verify a deployed URL after releases — checks HTTP endpoints, SSE streams, static assets, "
+    },
+    {
+      "name": "carrier-relationship-management",
+      "source": "ECC",
+      "description": ">"
+    },
+    {
+      "name": "catalyst-calendar",
+      "source": "unknown",
+      "description": "Build and maintain a calendar of upcoming catalysts across a coverage universe — earnings dates, conferences, product la"
+    },
+    {
+      "name": "chrome-devtools",
+      "source": "unknown",
+      "description": "Browser debugging, performance profiling, and automation via Chrome DevTools MCP. Use when user says debug this page, ta"
+    },
+    {
+      "name": "ci-cd-and-automation",
+      "source": "unknown",
+      "description": "Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to au"
+    },
+    {
+      "name": "cim-builder",
+      "source": "unknown",
+      "description": "Structure and draft a Confidential Information Memorandum for sell-side M&A processes. Organizes company information int"
+    },
+    {
+      "name": "cisco-ios-patterns",
+      "source": "community",
+      "description": "Cisco IOS and IOS-XE review patterns for show commands, config hierarchy, wildcard masks, ACL placement, interface hygie"
+    },
+    {
+      "name": "ck",
+      "source": "community",
+      "description": "Persistent per-project memory for Claude Code. Auto-loads project context on session start, tracks sessions with git act"
+    },
+    {
+      "name": "claude-devfleet",
+      "source": "community",
+      "description": "Orchestrate multi-agent coding tasks via Claude DevFleet — plan projects, dispatch parallel agents in isolated worktrees"
+    },
+    {
+      "name": "clean-data-xls",
+      "source": "unknown",
+      "description": "Clean up messy spreadsheet data — trim whitespace, fix inconsistent casing, convert numbers-stored-as-text, standardize "
+    },
+    {
+      "name": "click-path-audit",
+      "source": "community",
+      "description": "Trace every user-facing button/touchpoint through its full state change sequence to find bugs where functions individual"
+    },
+    {
+      "name": "clickhouse-io",
+      "source": "ECC",
+      "description": "ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance an"
+    },
+    {
+      "name": "client-report",
+      "source": "unknown",
+      "description": "Generate professional client-facing performance reports with portfolio returns, allocation breakdowns, and market commen"
+    },
+    {
+      "name": "client-review",
+      "source": "unknown",
+      "description": "Prepare for client review meetings with portfolio performance summary, allocation analysis, talking points, and action i"
+    },
+    {
+      "name": "cloudflare-deploy",
+      "source": "openai/skills",
+      "description": "Deploy applications and infrastructure to Cloudflare using Workers, Pages, and related platform services. Use when the u"
+    },
+    {
+      "name": "code-review",
+      "source": "unknown",
+      "description": "Review changed code against project standards. Checks for missing tests, dead code, type safety, lint issues, and coding"
+    },
+    {
+      "name": "code-review-and-quality",
+      "source": "unknown",
+      "description": "Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another age"
+    },
+    {
+      "name": "code-simplification",
+      "source": "unknown",
+      "description": "Simplifies code for clarity. Use when refactoring code for clarity without changing behavior. Use when code works but is"
+    },
+    {
+      "name": "code-tour",
+      "source": "ECC",
+      "description": "Create CodeTour `.tour` files — persona-targeted, step-by-step walkthroughs with real file and line anchors. Use for onb"
+    },
+    {
+      "name": "codebase-onboarding",
+      "source": "ECC",
+      "description": "Analyze an unfamiliar codebase and generate a structured onboarding guide with architecture map, key entry points, conve"
+    },
+    {
+      "name": "codehealth-mcp",
+      "source": "community",
+      "description": "Real-time structural Code Health via CodeScene MCP — review before edits, verify score deltas after changes, gate commit"
+    },
+    {
+      "name": "codenavi",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "Your pathfinder for navigating unknown codebases. Investigates with precision, implements surgically, and never assumes "
+    },
+    {
+      "name": "coding-guidelines",
+      "source": "unknown",
+      "description": "Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, modifying, or reviewing code — implementat"
+    },
+    {
+      "name": "coding-standards",
+      "source": "ECC",
+      "description": "Baseline cross-project coding conventions for naming, readability, immutability, and code-quality review. Use detailed f"
+    },
+    {
+      "name": "competitive-analysis",
+      "source": "unknown",
+      "description": "Framework for building competitive landscape decks — market positioning, competitor deep-dives, comparative analysis, st"
+    },
+    {
+      "name": "competitive-platform-analysis",
+      "source": "unknown",
+      "description": ">-"
+    },
+    {
+      "name": "competitive-report-structure",
+      "source": "unknown",
+      "description": ">-"
+    },
+    {
+      "name": "component-common-domain-detection",
+      "source": "unknown",
+      "description": "Finds duplicate business logic spread across multiple components and suggests consolidation. Use when asking where is th"
+    },
+    {
+      "name": "component-flattening-analysis",
+      "source": "unknown",
+      "description": "Detects misplaced classes and fixes component hierarchy problems — finds code that should belong inside a component but "
+    },
+    {
+      "name": "component-identification-sizing",
+      "source": "unknown",
+      "description": "Maps architectural components in a codebase and measures their size to identify what should be extracted first. Use when"
+    },
+    {
+      "name": "compose-multiplatform-patterns",
+      "source": "ECC",
+      "description": "Compose Multiplatform and Jetpack Compose patterns for KMP projects — state management, navigation, theming, performance"
+    },
+    {
+      "name": "comps-analysis",
+      "source": "unknown",
+      "description": "|"
+    },
+    {
+      "name": "config-gc",
+      "source": "ECC",
+      "description": "Garbage collection for your Claude Code configuration. Periodically scans ~/.claude (skills, memory, hooks, permissions,"
+    },
+    {
+      "name": "configure-ecc",
+      "source": "ECC",
+      "description": "Guide ECC installation, update, or reconfiguration from inside Claude Code, Codex, or Kimi while respecting each harness"
+    },
+    {
+      "name": "confluence-assistant",
+      "source": "unknown",
+      "description": "Expert in Confluence operations using Atlassian MCP. Use when the user says search Confluence, create a Confluence page,"
+    },
+    {
+      "name": "connections-optimizer",
+      "source": "ECC",
+      "description": "Reorganize the user's X and LinkedIn network with review-first pruning, add/follow recommendations, and channel-specific"
+    },
+    {
+      "name": "constraint-driven-development",
+      "source": "unknown",
+      "description": "Establishes a project's quality bar as a written contract and stops agents quietly lowering it. Interviews the user on w"
+    },
+    {
+      "name": "content-engine",
+      "source": "ECC",
+      "description": "Create platform-native content systems for X, LinkedIn, TikTok, YouTube, newsletters, and repurposed multi-platform camp"
+    },
+    {
+      "name": "content-hash-cache-pattern",
+      "source": "ECC",
+      "description": "Cache expensive file processing results using SHA-256 content hashes — path-independent, auto-invalidating, with service"
+    },
+    {
+      "name": "content-to-pipeline",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "When the user wants to turn content into revenue, build a content-led GTM motion, reverse engineer distribution, or repu"
+    },
+    {
+      "name": "context-budget",
+      "source": "ECC",
+      "description": "Audits Claude Code context window consumption across agents, skills, MCP servers, and rules. Identifies bloat, redundant"
+    },
+    {
+      "name": "context-engineering",
+      "source": "unknown",
+      "description": "Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching betwe"
+    },
+    {
+      "name": "continuous-agent-loop",
+      "source": "ECC",
+      "description": "Patterns for continuous autonomous agent loops with quality gates, evals, and recovery controls. Use when running an age"
+    },
+    {
+      "name": "continuous-learning",
+      "source": "ECC",
+      "description": "[DEPRECATED - use continuous-learning-v2] Legacy v1 stop-hook skill extractor. v2 is a strict superset with instinct-bas"
+    },
+    {
+      "name": "continuous-learning-v2",
+      "source": "ECC",
+      "description": "Instinct-based learning system that observes sessions via hooks, creates atomic instincts with confidence scoring, and e"
+    },
+    {
+      "name": "contract-first",
+      "source": "ECC",
+      "description": "Use when multiple consumers and providers must evolve an API or event schema without field drift, integration surprises,"
+    },
+    {
+      "name": "core-web-vitals",
+      "source": "unknown",
+      "description": "Optimize Core Web Vitals (LCP, INP, CLS) for better page experience and search ranking. Use when asked to improve Core W"
+    },
+    {
+      "name": "cost-aware-llm-pipeline",
+      "source": "ECC",
+      "description": "Cost optimization patterns for LLM API usage — model routing by task complexity, budget tracking, retry logic, and promp"
+    },
+    {
+      "name": "cost-tracking",
+      "source": "community",
+      "description": "Track and report Claude Code token usage, spending, and budgets from the local ECC cost-tracker metrics log. Use when th"
+    },
+    {
+      "name": "council",
+      "source": "ECC",
+      "description": "Convene a four-voice council for ambiguous decisions, tradeoffs, and go/no-go calls. Use when multiple valid paths exist"
+    },
+    {
+      "name": "council-multi-model",
+      "source": "ECC",
+      "description": "Add one optional external Codex critique after the existing council has produced a decision draft. Use when an ambiguous"
+    },
+    {
+      "name": "counterparty-channel-discipline",
+      "source": "unknown",
+      "description": "Per-channel strict prompts, mention gating, silent observation, and a communication autonomy policy for agents that sit "
+    },
+    {
+      "name": "coupling-analysis",
+      "source": "unknown",
+      "description": "Analyzes coupling between modules using the three-dimensional model (strength, distance, volatility) from Balancing Coup"
+    },
+    {
+      "name": "cpp-coding-standards",
+      "source": "ECC",
+      "description": "C++ coding standards based on the C++ Core Guidelines (isocpp.github.io). Use when writing, reviewing, or refactoring C+"
+    },
+    {
+      "name": "cpp-testing",
+      "source": "ECC",
+      "description": "Use only when writing/updating/fixing C++ tests, configuring GoogleTest/CTest, diagnosing failing or flaky tests, or add"
+    },
+    {
+      "name": "create-adr",
+      "source": "tech-leads-club",
+      "description": "Creates Architecture Decision Records (ADRs) to document significant architectural choices and their rationale for futur"
+    },
+    {
+      "name": "create-agent",
+      "source": "unknown",
+      "description": "Create a new Hindsight-powered subagent with long-term memory. Use when the user wants a specialized agent that learns a"
+    },
+    {
+      "name": "create-rfc",
+      "source": "tech-leads-club",
+      "description": "Creates structured Request for Comments (RFC) documents for proposing and deciding on significant changes. Use when the "
+    },
+    {
+      "name": "crosspost",
+      "source": "ECC",
+      "description": "Multi-platform content distribution across X, LinkedIn, Threads, and Bluesky. Adapts content per platform using content-"
+    },
+    {
+      "name": "csharp-testing",
+      "source": "ECC",
+      "description": "C# and .NET testing patterns with xUnit, FluentAssertions, mocking, integration tests, and test organization best practi"
+    },
+    {
+      "name": "cursor-subagent-creator",
+      "source": "unknown",
+      "description": "Creates Cursor-specific AI subagents with isolated context for complex multi-step workflows. Use when creating subagents"
+    },
+    {
+      "name": "customer-billing-ops",
+      "source": "ECC",
+      "description": "Operate customer billing workflows such as subscriptions, refunds, churn triage, billing-portal recovery, and plan analy"
+    },
+    {
+      "name": "customs-trade-compliance",
+      "source": "ECC",
+      "description": ">"
+    },
+    {
+      "name": "dart-flutter-patterns",
+      "source": "ECC",
+      "description": "Production-ready Dart and Flutter patterns covering null safety, immutable state, async composition, widget architecture"
+    },
+    {
+      "name": "dashboard-builder",
+      "source": "ECC",
+      "description": "Build monitoring dashboards that answer real operator questions for Grafana, SigNoz, and similar platforms. Use when tur"
+    },
+    {
+      "name": "data-scraper-agent",
+      "source": "community",
+      "description": "Build a fully automated AI-powered data collection agent for any public source — job boards, prices, news, GitHub, sport"
+    },
+    {
+      "name": "data-throughput-accelerator",
+      "source": "ECC",
+      "description": "Use when large data ingestion, backfill, export, ETL, warehouse loading, manifest catch-up, or table synchronization nee"
+    },
+    {
+      "name": "database-migrations",
+      "source": "ECC",
+      "description": "Database migration best practices for schema changes, data migrations, rollbacks, and zero-downtime deployments across P"
+    },
+    {
+      "name": "datapack-builder",
+      "source": "unknown",
+      "description": "Build professional financial services data packs from various sources including CIMs, offering memorandums, SEC filings,"
+    },
+    {
+      "name": "dcf-model",
+      "source": "unknown",
+      "description": "Real DCF (Discounted Cash Flow) model creation for equity valuation. Retrieves financial data from SEC filings and analy"
+    },
+    {
+      "name": "dd-checklist",
+      "source": "unknown",
+      "description": "Generate and track comprehensive due diligence checklists tailored to the target company's sector, deal type, and comple"
+    },
+    {
+      "name": "dd-meeting-prep",
+      "source": "unknown",
+      "description": "Prepare for due diligence meetings — management presentations, expert network calls, customer references, and advisor se"
+    },
+    {
+      "name": "deal-screening",
+      "source": "unknown",
+      "description": "Quickly screen inbound deal flow — CIMs, teasers, and broker materials — against the fund's investment criteria. Extract"
+    },
+    {
+      "name": "deal-sourcing",
+      "source": "unknown",
+      "description": "PE deal sourcing workflow — discover target companies, check CRM for existing relationships, and draft personalized foun"
+    },
+    {
+      "name": "deal-tracker",
+      "source": "unknown",
+      "description": "Track multiple live deals with milestones, deadlines, action items, and status updates. Maintains a deal pipeline view a"
+    },
+    {
+      "name": "debugging-and-error-recovery",
+      "source": "unknown",
+      "description": "Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavi"
+    },
+    {
+      "name": "deck-refresh",
+      "source": "unknown",
+      "description": "Updates a presentation with new numbers — quarterly refreshes, earnings updates, comp rolls, rebased market data. Use wh"
+    },
+    {
+      "name": "decomposition-planning-roadmap",
+      "source": "unknown",
+      "description": "Creates step-by-step decomposition plans and migration roadmaps for breaking apart monolithic applications. Use when ask"
+    },
+    {
+      "name": "deep-research",
+      "source": "ECC",
+      "description": "Multi-source deep research using firecrawl and exa MCPs. Searches the web, synthesizes findings, and delivers cited repo"
+    },
+    {
+      "name": "defi-amm-security",
+      "source": "ECC",
+      "description": "Security checklist for Solidity AMM contracts, liquidity pools, and swap flows. Covers reentrancy, CEI ordering, donatio"
+    },
+    {
+      "name": "delivery-gate",
+      "source": "ECC",
+      "description": "Stop hook that blocks Claude from finishing until quality checks pass. Detects rationalization patterns (surface text he"
+    },
+    {
+      "name": "deployment-patterns",
+      "source": "ECC",
+      "description": "Deployment workflows, CI/CD pipeline patterns, Docker containerization, health checks, rollback strategies, and producti"
+    },
+    {
+      "name": "deprecation-and-migration",
+      "source": "unknown",
+      "description": "Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one i"
+    },
+    {
+      "name": "design-system",
+      "source": "ECC",
+      "description": "Use this skill to generate or audit design systems, check visual consistency, and review PRs that touch styling. Use whe"
+    },
+    {
+      "name": "dev-team",
+      "source": "community",
+      "description": "Simulate a collaborative dev team session where multiple role-based personas (PM, Architect, Developer, QA) respond to t"
+    },
+    {
+      "name": "django-celery",
+      "source": "ECC",
+      "description": "Django + Celery async task patterns — configuration, task design, beat scheduling, retries, canvas workflows, monitoring"
+    },
+    {
+      "name": "django-patterns",
+      "source": "ECC",
+      "description": "Django architecture patterns, REST API design with DRF, ORM best practices, caching, signals, middleware, and production"
+    },
+    {
+      "name": "django-security",
+      "source": "ECC",
+      "description": "Django security best practices, authentication, authorization, CSRF protection, SQL injection prevention, XSS prevention"
+    },
+    {
+      "name": "django-tdd",
+      "source": "ECC",
+      "description": "Django testing strategies with pytest-django, TDD methodology, factory_boy, mocking, coverage, and testing Django REST F"
+    },
+    {
+      "name": "django-verification",
+      "source": "ECC",
+      "description": "Verification loop for Django projects: migrations, linting, tests with coverage, security scans, and deployment readines"
+    },
+    {
+      "name": "dmux-workflows",
+      "source": "ECC",
+      "description": "Multi-agent orchestration using dmux (tmux pane manager for AI agents). Patterns for parallel agent workflows across Cla"
+    },
+    {
+      "name": "docker-patterns",
+      "source": "unknown",
+      "description": "Docker and Docker Compose patterns for local development, hardened CLI installer harnesses, container security, networki"
+    },
+    {
+      "name": "docs-writer",
+      "source": "unknown",
+      "description": "Write, review, and edit documentation files with consistent structure, tone, and technical accuracy. Use when creating d"
+    },
+    {
+      "name": "documentation-and-adrs",
+      "source": "unknown",
+      "description": "Records decisions and documentation. Use when you need to document an architecture decision (ADR) or the reasoning behin"
+    },
+    {
+      "name": "documentation-lookup",
+      "source": "ECC",
+      "description": "Use up-to-date library and framework docs via Context7 MCP instead of training data. Activates for setup questions, API "
+    },
+    {
+      "name": "domain-analysis",
+      "source": "unknown",
+      "description": "Maps business domains and suggests service boundaries in any codebase using DDD Strategic Design. Use when asking what a"
+    },
+    {
+      "name": "domain-identification-grouping",
+      "source": "unknown",
+      "description": "Groups existing components into logical business domains to plan service-based architecture. Use when asking which compo"
+    },
+    {
+      "name": "dotnet-patterns",
+      "source": "ECC",
+      "description": "Idiomatic C# and .NET patterns, conventions, dependency injection, async/await, and best practices for building robust, "
+    },
+    {
+      "name": "doubt-driven-development",
+      "source": "unknown",
+      "description": "Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when you want every assu"
+    },
+    {
+      "name": "dynamic-workflow-mode",
+      "source": "ECC",
+      "description": "Design task-local harnesses, eval gates, and reusable skill extraction for Claude dynamic workflow mode and other adapti"
+    },
+    {
+      "name": "e2e-testing",
+      "source": "ECC",
+      "description": "Playwright E2E testing patterns, Page Object Model, configuration, CI/CD integration, artifact management, and flaky tes"
+    },
+    {
+      "name": "earnings-analysis",
+      "source": "unknown",
+      "description": "Create professional equity research earnings update reports (8-12 pages, 3,000-5,000 words) analyzing quarterly results "
+    },
+    {
+      "name": "earnings-preview",
+      "source": "unknown",
+      "description": "Build pre-earnings analysis with estimate models, scenario frameworks, and key metrics to watch. Use before a company re"
+    },
+    {
+      "name": "earnings-preview-single",
+      "source": "unknown",
+      "description": "Generate a concise 4-5 page equity research earnings preview for a single company. Analyzes the most recent earnings tra"
+    },
+    {
+      "name": "ecc-guide",
+      "source": "community",
+      "description": "Guide users through ECC's current agents, skills, commands, hooks, rules, install profiles, and project onboarding by re"
+    },
+    {
+      "name": "ecc-recipes",
+      "source": "community",
+      "description": "Map a described workflow to the right ECC command-GROUP with run-order and stop condition, and browse all command-group "
+    },
+    {
+      "name": "ecc-tools-cost-audit",
+      "source": "ECC",
+      "description": "Evidence-first ECC Tools burn and billing audit workflow. Use when investigating runaway PR creation, quota bypass, prem"
+    },
+    {
+      "name": "email-ops",
+      "source": "ECC",
+      "description": "Evidence-first mailbox triage, drafting, send verification, and sent-mail-safe follow-up workflow for ECC. Use when the "
+    },
+    {
+      "name": "energy-procurement",
+      "source": "ECC",
+      "description": ">"
+    },
+    {
+      "name": "enterprise-agent-ops",
+      "source": "ECC",
+      "description": "Operate long-lived agent workloads with observability, security boundaries, and lifecycle management. Use when running l"
+    },
+    {
+      "name": "equity-research",
+      "source": "unknown",
+      "description": "Generate comprehensive equity research snapshots combining analyst consensus estimates, company fundamentals, historical"
+    },
+    {
+      "name": "error-handling",
+      "source": "ECC",
+      "description": "Patterns for robust error handling across TypeScript, Python, and Go. Covers typed errors, error boundaries, retries, ci"
+    },
+    {
+      "name": "esign-field-placement",
+      "source": "unknown",
+      "description": "Deterministic method for placing signature, date, and text fields in a web e-signature composer through a browser automa"
+    },
+    {
+      "name": "eval-harness",
+      "source": "ECC",
+      "description": "Formal evaluation framework for Claude Code sessions implementing eval-driven development (EDD) principles. Use when a C"
+    },
+    {
+      "name": "everything-claude-code",
+      "source": "unknown",
+      "description": "Development conventions and patterns for everything-claude-code. JavaScript project with conventional commits."
+    },
+    {
+      "name": "evm-token-decimals",
+      "source": "ECC",
+      "description": "Prevent silent decimal mismatch bugs across EVM chains. Covers runtime decimal lookup, chain-aware caching, bridged-toke"
+    },
+    {
+      "name": "evolutionary-modular-architecture",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "Guides design and implementation of evolutionary modular-monolith platforms with DDD (strategic + tactical), flat-by-agg"
+    },
+    {
+      "name": "exa-search",
+      "source": "ECC",
+      "description": "Neural search via Exa MCP for web, code, and company research. Use when the user needs web search, code examples, compan"
+    },
+    {
+      "name": "excalidraw-studio",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "Generate Excalidraw diagrams from natural language descriptions. Outputs .excalidraw JSON files openable in Excalidraw. "
+    },
+    {
+      "name": "expansion-retention",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "When the user wants to reduce churn, build expansion revenue, automate customer success, or optimize net revenue retenti"
+    },
+    {
+      "name": "explore",
+      "source": "unknown",
+      "description": "Fast read-only codebase exploration. USE PROACTIVELY for any question about how code works, where something is defined, "
+    },
+    {
+      "name": "fal-ai-media",
+      "source": "ECC",
+      "description": "Unified media generation via fal.ai MCP — image, video, and audio. Covers text-to-image (Nano Banana), text/image-to-vid"
+    },
+    {
+      "name": "fastapi-patterns",
+      "source": "ECC",
+      "description": "FastAPI best practices covering project structure, Pydantic v2 schemas, dependency injection, async handlers, authentica"
+    },
+    {
+      "name": "figma",
+      "source": "openai/skills",
+      "description": "Use the Figma MCP server to fetch design context, screenshots, variables, and assets from Figma, and to translate Figma "
+    },
+    {
+      "name": "figma-implement-design",
+      "source": "openai/skills",
+      "description": "Translate Figma nodes into production-ready code with 1:1 visual fidelity using the Figma MCP workflow (design context, "
+    },
+    {
+      "name": "figure",
+      "source": "unknown",
+      "description": "Draw an animated figure (boxes, arrows, moving data) as one self-contained SVG for a GitHub README, PR, issue or blog po"
+    },
+    {
+      "name": "finance-billing-ops",
+      "source": "ECC",
+      "description": "Evidence-first revenue, pricing, refunds, team-billing, and billing-model truth workflow for ECC. Use when the user want"
+    },
+    {
+      "name": "fixed-income-portfolio",
+      "source": "unknown",
+      "description": "Review fixed income portfolios by pricing multiple bonds, retrieving reference data, analyzing cashflows, and running sc"
+    },
+    {
+      "name": "flox-environments",
+      "source": "unknown",
+      "description": "Create reproducible, cross-platform (macOS/Linux) development environments with Flox, a declarative Nix-based environmen"
+    },
+    {
+      "name": "flutter-dart-code-review",
+      "source": "ECC",
+      "description": "Library-agnostic Flutter/Dart code review checklist covering widget best practices, state management patterns (BLoC, Riv"
+    },
+    {
+      "name": "foundation-models-on-device",
+      "source": "unknown",
+      "description": "Apple FoundationModels framework for on-device LLM — text generation, guided generation with @Generable, tool calling, a"
+    },
+    {
+      "name": "frontend-a11y",
+      "source": "community",
+      "description": ">"
+    },
+    {
+      "name": "frontend-blueprint",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "AI frontend specialist and design consultant that guides users through a structured discovery process before generating "
+    },
+    {
+      "name": "frontend-design",
+      "source": "unknown",
+      "description": "Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to "
+    },
+    {
+      "name": "frontend-design-direction",
+      "source": "community",
+      "description": "Set an ECC-specific frontend design direction for production UI work. Use when building or improving websites, dashboard"
+    },
+    {
+      "name": "frontend-patterns",
+      "source": "ECC",
+      "description": "Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices. Use"
+    },
+    {
+      "name": "frontend-slides",
+      "source": "ECC",
+      "description": "Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wan"
+    },
+    {
+      "name": "frontend-ui-engineering",
+      "source": "unknown",
+      "description": "Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages, "
+    },
+    {
+      "name": "fsharp-testing",
+      "source": "ECC",
+      "description": "F# testing patterns with xUnit, FsUnit, Unquote, FsCheck property-based testing, integration tests, and test organizatio"
+    },
+    {
+      "name": "fsi-strip-profile",
+      "source": "unknown",
+      "description": "|"
+    },
+    {
+      "name": "funding-digest",
+      "source": "unknown",
+      "description": "Generate a polished one-page PowerPoint slide summarizing key takeaways from recent funding rounds and notable capital m"
+    },
+    {
+      "name": "fx-carry-trade",
+      "source": "unknown",
+      "description": "Evaluate FX carry trade opportunities by combining spot rates, forward points, interest rate differentials, volatility s"
+    },
+    {
+      "name": "gan-style-harness",
+      "source": "ECC",
+      "description": "GAN-inspired Generator-Evaluator agent harness for building high-quality applications autonomously. Based on Anthropic's"
+    },
+    {
+      "name": "gateguard",
+      "source": "community",
+      "description": "Fact-forcing gate that blocks Edit/Write/Bash (including MultiEdit) and demands concrete investigation (importers, data "
+    },
+    {
+      "name": "general-purpose",
+      "source": "unknown",
+      "description": "General-purpose agent for complex, multi-step tasks. USE PROACTIVELY — if a task involves reading or editing 3+ files, m"
+    },
+    {
+      "name": "generating-python-installer",
+      "source": "unknown",
+      "description": "Commercial-grade Python installer expert for Windows: Nuitka extreme compilation, dist slimming, DLL footprint analysis,"
+    },
+    {
+      "name": "gget",
+      "source": "community",
+      "description": "gget CLI and Python workflow for quick genomic database queries, sequence lookup, BLAST-style searches, enrichment check"
+    },
+    {
+      "name": "gh-address-comments",
+      "source": "openai/skills",
+      "description": "Address review and issue comments on the open GitHub PR for the current branch using gh CLI. Use when user says address "
+    },
+    {
+      "name": "gh-fix-ci",
+      "source": "openai/skills",
+      "description": "Use when a user asks to debug or fix failing GitHub PR checks that run in GitHub Actions. Uses `gh` to inspect checks an"
+    },
+    {
+      "name": "git-workflow",
+      "source": "ECC",
+      "description": "Git workflow patterns including branching strategies, commit conventions, merge vs rebase, conflict resolution, and coll"
+    },
+    {
+      "name": "git-workflow-and-versioning",
+      "source": "unknown",
+      "description": "Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts,"
+    },
+    {
+      "name": "github-ops",
+      "source": "ECC",
+      "description": "GitHub repository operations, automation, and management. Issue triage, PR management, CI/CD operations, release managem"
+    },
+    {
+      "name": "gl-recon",
+      "source": "unknown",
+      "description": "Reconcile general ledger to subledger for a trade date or period — match at the position or transaction level, surface b"
+    },
+    {
+      "name": "golang-patterns",
+      "source": "ECC",
+      "description": "Idiomatic Go patterns, best practices, and conventions for building robust, efficient, and maintainable Go applications."
+    },
+    {
+      "name": "golang-testing",
+      "source": "ECC",
+      "description": "Go testing patterns including table-driven tests, subtests, benchmarks, fuzzing, and test coverage. Follows TDD methodol"
+    },
+    {
+      "name": "google-workspace-ops",
+      "source": "ECC",
+      "description": "Operate across Google Drive, Docs, Sheets, and Slides as one workflow surface for plans, trackers, decks, and shared doc"
+    },
+    {
+      "name": "growth-log",
+      "source": "ECC",
+      "description": "Use after a complex task, failure, or when reviewing what was learned. Teaches how to write growth logs that extract reu"
+    },
+    {
+      "name": "gtm-engineering",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "When the user wants to build GTM automation with code, design workflow architectures, use AI agents for GTM tasks, or im"
+    },
+    {
+      "name": "gtm-metrics",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "When the user wants to define GTM metrics, build a metrics dashboard, measure pipeline efficiency, or track AI product p"
+    },
+    {
+      "name": "harness-eval",
+      "source": "tech-leads-club",
+      "description": "Evaluate a repo agent harness (AGENTS.md, rules, skills, skill refs) for broken paths/commands, redundant instructions, "
+    },
+    {
+      "name": "healthcare-cdss-patterns",
+      "source": "unknown",
+      "description": "Clinical Decision Support System (CDSS) development patterns. Drug interaction checking, dose validation, clinical scori"
+    },
+    {
+      "name": "healthcare-emr-patterns",
+      "source": "unknown",
+      "description": "EMR/EHR development patterns for healthcare applications. Clinical safety, encounter workflows, prescription generation,"
+    },
+    {
+      "name": "healthcare-eval-harness",
+      "source": "unknown",
+      "description": "Patient safety evaluation harness for healthcare application deployments. Automated test suites for CDSS accuracy, PHI e"
+    },
+    {
+      "name": "healthcare-phi-compliance",
+      "source": "unknown",
+      "description": "Protected Health Information (PHI) and Personally Identifiable Information (PII) compliance patterns for healthcare appl"
+    },
+    {
+      "name": "hermes-imports",
+      "source": "ECC",
+      "description": "Convert local Hermes operator workflows into sanitized ECC skills and release-pack artifacts. Use when preparing a Herme"
+    },
+    {
+      "name": "hexagonal-architecture",
+      "source": "ECC",
+      "description": "Design, implement, and refactor Ports & Adapters systems with clear domain boundaries, dependency inversion, and testabl"
+    },
+    {
+      "name": "hindsight-architect",
+      "source": "vectorize-io/hindsight",
+      "description": "Expert memory architect. Understands your application, identifies where memory adds value, and produces an implementatio"
+    },
+    {
+      "name": "hindsight-cloud",
+      "source": "vectorize-io/hindsight",
+      "description": "Store team knowledge, project conventions, and learnings from tasks. Use to remember what works and recall context befor"
+    },
+    {
+      "name": "hindsight-docs",
+      "source": "vectorize-io/hindsight",
+      "description": "Complete Hindsight documentation for AI agents. Use this to learn about Hindsight architecture, APIs, configuration, and"
+    },
+    {
+      "name": "hindsight-local",
+      "source": "vectorize-io/hindsight",
+      "description": "Store user preferences, learnings from tasks, and procedure outcomes. Use to remember what works and recall context befo"
+    },
+    {
+      "name": "hindsight-self-hosted",
+      "source": "vectorize-io/hindsight",
+      "description": "Store team knowledge, project conventions, and learnings from tasks. Use to remember what works and recall context befor"
+    },
+    {
+      "name": "hipaa-compliance",
+      "source": "ECC",
+      "description": "HIPAA-specific entrypoint for healthcare privacy and security work. Use when a task is explicitly framed around HIPAA, P"
+    },
+    {
+      "name": "homelab-network-readiness",
+      "source": "community",
+      "description": "Readiness checklist for homelab VLAN segmentation, local DNS filtering, and WireGuard-style remote access before changin"
+    },
+    {
+      "name": "homelab-network-setup",
+      "source": "community",
+      "description": "Practical home and homelab network planning for gateways, switches, access points, IP ranges, DHCP reservations, DNS, ca"
+    },
+    {
+      "name": "homelab-pihole-dns",
+      "source": "community",
+      "description": "Pi-hole installation, blocklist management, DNS-over-HTTPS setup, DHCP integration, local DNS records, and troubleshooti"
+    },
+    {
+      "name": "homelab-vlan-segmentation",
+      "source": "community",
+      "description": "Segmenting home networks into VLANs for IoT, guest, trusted, and server traffic using UniFi, pfSense/OPNsense, and Mikro"
+    },
+    {
+      "name": "homelab-wireguard-vpn",
+      "source": "community",
+      "description": "WireGuard VPN server setup, peer configuration, key generation, split tunneling vs full tunnel routing, and remote acces"
+    },
+    {
+      "name": "hookify-rules",
+      "source": "unknown",
+      "description": "This skill should be used when the user asks to create a hookify rule, write a hook rule, configure hookify, add a hooki"
+    },
+    {
+      "name": "hs-release",
+      "source": "unknown",
+      "description": "Cut a core Hindsight release (vX.Y.Z) and open the changelog + blog PR. Use when asked to cut/start a release, bump the "
+    },
+    {
+      "name": "ib-check-deck",
+      "source": "unknown",
+      "description": "Investment banking presentation quality checker. Reviews a pitch deck or client-ready presentation for (1) number consis"
+    },
+    {
+      "name": "ic-memo",
+      "source": "unknown",
+      "description": "Draft a structured investment committee memo for PE deal approval. Synthesizes due diligence findings, financial analysi"
+    },
+    {
+      "name": "idea-generation",
+      "source": "unknown",
+      "description": "Systematic stock screening and investment idea sourcing. Combines quantitative screens, thematic research, and pattern r"
+    },
+    {
+      "name": "idea-refine",
+      "source": "unknown",
+      "description": "Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. Use when an idea"
+    },
+    {
+      "name": "incremental-implementation",
+      "source": "unknown",
+      "description": "Delivers changes incrementally in thin, verifiable slices. Use when implementing any feature or change that touches more"
+    },
+    {
+      "name": "inherit-legacy-style",
+      "source": "community",
+      "description": "Legacy-project style inheritance skill. Use when the user types /inherit-legacy-style, or when onboarding an AI coding a"
+    },
+    {
+      "name": "initiating-coverage",
+      "source": "unknown",
+      "description": "Create institutional-quality equity research initiation reports through a 5-task workflow. Tasks must be executed indivi"
+    },
+    {
+      "name": "intent-driven-development",
+      "source": "unknown",
+      "description": "Turn ambiguous or high-impact product and engineering changes into scoped, verifiable acceptance criteria before or alon"
+    },
+    {
+      "name": "interview-me",
+      "source": "unknown",
+      "description": "Extracts what the user actually wants instead of what they think they should want. Achieves this through one-question-at"
+    },
+    {
+      "name": "inventory-demand-planning",
+      "source": "ECC",
+      "description": ">"
+    },
+    {
+      "name": "investment-proposal",
+      "source": "unknown",
+      "description": "Create professional investment proposals for prospective clients. Covers the firm's approach, proposed allocation, expec"
+    },
+    {
+      "name": "investor-materials",
+      "source": "ECC",
+      "description": "Create and update pitch decks, one-pagers, investor memos, accelerator applications, financial models, and fundraising m"
+    },
+    {
+      "name": "investor-outreach",
+      "source": "ECC",
+      "description": "Draft cold emails, warm intro blurbs, follow-ups, update emails, and investor communications for fundraising. Use when t"
+    },
+    {
+      "name": "ios-icon-gen",
+      "source": "community",
+      "description": "Generate iOS app icons as PNG imagesets for Xcode asset catalogs from SF Symbols (5000+ Apple-native) or Iconify API (27"
+    },
+    {
+      "name": "iterative-retrieval",
+      "source": "ECC",
+      "description": "Pattern for progressively refining context retrieval to solve the subagent context problem. Use when a subagent lacks th"
+    },
+    {
+      "name": "ito-baskets",
+      "source": "ECC",
+      "description": "Read-only Itô basket and prediction-market data skill. Index the live basket catalog, compare a basket against user-supp"
+    },
+    {
+      "name": "ito-compute",
+      "source": "unknown",
+      "description": "Query live GPU inventory, submit an authenticated Itô fixed-rate RFQ, inspect RFQ or procurement status, revoke device c"
+    },
+    {
+      "name": "ito-inference",
+      "source": "ECC",
+      "description": "Inspect the availability of model serving on a completed Itô compute booking and, when the canonical backend becomes ava"
+    },
+    {
+      "name": "ito-training",
+      "source": "ECC",
+      "description": "Inspect the availability of ML training on a completed Itô compute booking and, when the canonical backend becomes avail"
+    },
+    {
+      "name": "java-coding-standards",
+      "source": "ECC",
+      "description": "Java coding standards for Spring Boot and Quarkus services: naming, immutability, Optional usage, streams, exceptions, g"
+    },
+    {
+      "name": "jira-assistant",
+      "source": "unknown",
+      "description": "Manage Jira issues via Atlassian MCP — search, create, update, transition status, and handle sprint tasks. Auto-detects "
+    },
+    {
+      "name": "jira-integration",
+      "source": "ECC",
+      "description": "Use this skill when retrieving Jira tickets, analyzing requirements, updating ticket status, adding comments, or transit"
+    },
+    {
+      "name": "jpa-patterns",
+      "source": "ECC",
+      "description": "JPA/Hibernate patterns for entity design, relationships, query optimization, transactions, auditing, indexing, paginatio"
+    },
+    {
+      "name": "knowledge-ops",
+      "source": "ECC",
+      "description": "Knowledge base management, ingestion, sync, and retrieval across multiple storage layers (local files, MCP memory, vecto"
+    },
+    {
+      "name": "kotlin-coroutines-flows",
+      "source": "ECC",
+      "description": "Kotlin Coroutines and Flow patterns for Android and KMP — structured concurrency, Flow operators, StateFlow, error handl"
+    },
+    {
+      "name": "kotlin-exposed-patterns",
+      "source": "ECC",
+      "description": "JetBrains Exposed ORM patterns including DSL queries, DAO pattern, transactions, HikariCP connection pooling, Flyway mig"
+    },
+    {
+      "name": "kotlin-ktor-patterns",
+      "source": "ECC",
+      "description": "Ktor server patterns including routing DSL, plugins, authentication, Koin DI, kotlinx.serialization, WebSockets, and tes"
+    },
+    {
+      "name": "kotlin-patterns",
+      "source": "ECC",
+      "description": "Idiomatic Kotlin patterns, best practices, and conventions for building robust, efficient, and maintainable Kotlin appli"
+    },
+    {
+      "name": "kotlin-testing",
+      "source": "ECC",
+      "description": "Kotlin testing patterns with Kotest, MockK, coroutine testing, property-based testing, and Kover coverage. Follows TDD m"
+    },
+    {
+      "name": "kubernetes-patterns",
+      "source": "ECC",
+      "description": "Kubernetes workload patterns, resource management, RBAC, probes, autoscaling, ConfigMap/Secret handling, and kubectl deb"
+    },
+    {
+      "name": "kyc-doc-parse",
+      "source": "unknown",
+      "description": "Parse an investor or client onboarding packet into structured KYC fields — identity, ownership, control, source of funds"
+    },
+    {
+      "name": "kyc-rules",
+      "source": "unknown",
+      "description": "Apply the firm's KYC/AML rules grid to a parsed onboarding record — assign a risk rating, list every rule outcome with t"
+    },
+    {
+      "name": "laravel-patterns",
+      "source": "ECC",
+      "description": "Laravel architecture patterns, routing/controllers, Eloquent ORM, service layers, queues, events, caching, and API resou"
+    },
+    {
+      "name": "laravel-plugin-discovery",
+      "source": "ECC",
+      "description": "Discover and evaluate Laravel packages via LaraPlugins.io MCP. Use when the user wants to find plugins, check package he"
+    },
+    {
+      "name": "laravel-security",
+      "source": "ECC",
+      "description": "Laravel security best practices — authentication, authorization, Eloquent safety, CSRF, XSS prevention, API security, an"
+    },
+    {
+      "name": "laravel-tdd",
+      "source": "ECC",
+      "description": "Laravel testing strategies with PHPUnit, Pest, model factories, HTTP tests, Sanctum authentication testing, mocking, and"
+    },
+    {
+      "name": "laravel-verification",
+      "source": "ECC",
+      "description": "Verification loop for Laravel projects: env checks, linting, static analysis, tests with coverage, security scans, and d"
+    },
+    {
+      "name": "latency-critical-systems",
+      "source": "ECC",
+      "description": "Use for latency-sensitive systems such as realtime dashboards, market data, streaming agents, execution gateways, queues"
+    },
+    {
+      "name": "lbo-model",
+      "source": "unknown",
+      "description": "This skill should be used when completing LBO (Leveraged Buyout) model templates in Excel for private equity transaction"
+    },
+    {
+      "name": "lead-enrichment",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "When the user wants to build data enrichment workflows, score leads against ICP, set up Clay waterfalls, or improve cont"
+    },
+    {
+      "name": "lead-intelligence",
+      "source": "ECC",
+      "description": "AI-native lead intelligence and outreach pipeline. Replaces Apollo, Clay, and ZoomInfo with agent-powered signal scoring"
+    },
+    {
+      "name": "learning-opportunities",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "Facilitates deliberate skill development during AI-assisted coding. Offers interactive learning exercises after architec"
+    },
+    {
+      "name": "legacy-migration-planner",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "Use when planning legacy system migrations, codebase modernization, monolith decomposition, microservices consolidation,"
+    },
+    {
+      "name": "liquid-glass-design",
+      "source": "unknown",
+      "description": "iOS 26 Liquid Glass design system — dynamic glass material with blur, reflection, and interactive morphing for SwiftUI, "
+    },
+    {
+      "name": "literature-review",
+      "source": "community",
+      "description": "Systematic literature-review workflow for academic, biomedical, technical, and scientific topics, including search plann"
+    },
+    {
+      "name": "living-docs-governance",
+      "source": "ECC",
+      "description": "Keep a long-lived project's documentation from rotting by assigning existing project docs clear constitution, map, statu"
+    },
+    {
+      "name": "llm-trading-agent-security",
+      "source": "ECC",
+      "description": "Security patterns for autonomous trading agents with wallet or transaction authority. Covers prompt injection, spend lim"
+    },
+    {
+      "name": "logistics-exception-management",
+      "source": "ECC",
+      "description": ">"
+    },
+    {
+      "name": "loop-design-check",
+      "source": "ECC",
+      "description": "Design a goal-oriented agent loop, and review it for the ways loops go wrong — spinning and burning tokens, Goodhart-gam"
+    },
+    {
+      "name": "macro-rates-monitor",
+      "source": "unknown",
+      "description": "Build macroeconomic and rates dashboards combining macro indicators, yield curves, inflation breakevens, and swap rates."
+    },
+    {
+      "name": "mailtrap-email-integration",
+      "source": "ECC",
+      "description": "Guides agents through integrating transactional email sending via Mailtrap's Email API, including sandbox testing, domai"
+    },
+    {
+      "name": "make-interfaces-feel-better",
+      "source": "community",
+      "description": "Apply concrete design-engineering details that make interfaces feel polished. Use when reviewing or improving UI spacing"
+    },
+    {
+      "name": "manim-video",
+      "source": "ECC",
+      "description": "Build reusable Manim explainers for technical concepts, graphs, system diagrams, and product walkthroughs, then hand off"
+    },
+    {
+      "name": "market-research",
+      "source": "ECC",
+      "description": "Conduct market research, competitive analysis, investor due diligence, and industry intelligence with source attribution"
+    },
+    {
+      "name": "marketing-campaign",
+      "source": "ECC",
+      "description": "End-to-end marketing campaign planning and execution. Covers audience research, positioning, campaign angle definition, "
+    },
+    {
+      "name": "master-agreement-generator",
+      "source": "unknown",
+      "description": "Generate review drafts of counterparty master agreements from one template plus a JSON spec, with role-selected clauses "
+    },
+    {
+      "name": "mcp-server-patterns",
+      "source": "ECC",
+      "description": "Build MCP servers with Node/TypeScript SDK — tools, resources, prompts, Zod validation, stdio vs Streamable HTTP. Use Co"
+    },
+    {
+      "name": "merger-model",
+      "source": "unknown",
+      "description": "Build accretion/dilution analysis for M&A transactions. Models pro forma EPS impact, synergy sensitivities, and purchase"
+    },
+    {
+      "name": "mermaid-studio",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "Expert Mermaid diagram creation, validation, and rendering with dual-engine output (SVG/PNG/ASCII). Supports all 20+ dia"
+    },
+    {
+      "name": "messages-ops",
+      "source": "ECC",
+      "description": "Evidence-first live messaging workflow for ECC. Use when the user wants to read texts or DMs, recover a recent one-time "
+    },
+    {
+      "name": "ml-adoption-playbook",
+      "source": "ECC",
+      "description": "End-to-end methodology for AI agents and software engineers to add machine learning algorithms to existing non-ML codeba"
+    },
+    {
+      "name": "mle-workflow",
+      "source": "ECC",
+      "description": "Production machine-learning engineering workflow for data contracts, reproducible training, model evaluation, deployment"
+    },
+    {
+      "name": "model-update",
+      "source": "unknown",
+      "description": "Update financial models with new data — quarterly earnings, management guidance, macro changes, or revised assumptions. "
+    },
+    {
+      "name": "modular-decomposition",
+      "source": "unknown",
+      "description": "Runs a sequenced monolith-to-modular pipeline that sizes and inventories components, finds shared domain duplication, ad"
+    },
+    {
+      "name": "modular-design-principles",
+      "source": "unknown",
+      "description": ">"
+    },
+    {
+      "name": "mojo-max",
+      "source": "unknown",
+      "description": "Reference guide for Mojo language and Modular MAX framework. Use when working with .mojo files, MAX inference server, ma"
+    },
+    {
+      "name": "morning-note",
+      "source": "unknown",
+      "description": "Draft concise morning meeting notes summarizing overnight developments, trade ideas, and key events for coverage stocks."
+    },
+    {
+      "name": "motion-advanced",
+      "source": "unknown",
+      "description": "Advanced motion patterns for React / Next.js — drag & drop, gestures, text animations, SVG path drawing, custom hooks, i"
+    },
+    {
+      "name": "motion-foundations",
+      "source": "unknown",
+      "description": "Motion tokens, spring presets, performance rules, device adaptation, accessibility enforcement, and SSR safety for React"
+    },
+    {
+      "name": "motion-patterns",
+      "source": "unknown",
+      "description": "Production-ready animation patterns for React / Next.js — button, modal, toast, stagger, page transitions, exit animatio"
+    },
+    {
+      "name": "multi-platform-launch",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "When the user wants to launch a product across multiple platforms, plan a Product Hunt launch, build a waitlist, or exec"
+    },
+    {
+      "name": "mysql-patterns",
+      "source": "ECC",
+      "description": "MySQL and MariaDB schema, query, indexing, transaction, replication, and connection-pool patterns for production backend"
+    },
+    {
+      "name": "nanoclaw-repl",
+      "source": "ECC",
+      "description": "Operate and extend NanoClaw v2, ECC's zero-dependency session-aware REPL built on claude -p. Use when operating or exten"
+    },
+    {
+      "name": "nasiko-control-plane",
+      "source": "unknown",
+      "description": "Use the experimental Nasiko CLI lifecycle bridge for pinned installation, read-only status, and qualified uninstall with"
+    },
+    {
+      "name": "nav-tieout",
+      "source": "unknown",
+      "description": "Tie an LP statement to the fund's NAV pack — recompute the LP's capital account from the NAV components and flag any lin"
+    },
+    {
+      "name": "nestjs-modular-monolith",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "Specialist in designing and implementing scalable modular monolith architectures using NestJS with DDD, Clean Architectu"
+    },
+    {
+      "name": "nestjs-patterns",
+      "source": "ECC",
+      "description": "NestJS architecture patterns for modules, controllers, providers, DTO validation, guards, interceptors, config, and prod"
+    },
+    {
+      "name": "netlify-deploy",
+      "source": "openai/skills",
+      "description": "Deploy web projects to Netlify using the Netlify CLI (`npx netlify`). Use when the user asks to deploy, host, publish, o"
+    },
+    {
+      "name": "netmiko-ssh-automation",
+      "source": "community",
+      "description": "Safe Python Netmiko patterns for read-only collection, bounded batch SSH, TextFSM parsing, guarded config changes, timeo"
+    },
+    {
+      "name": "network-bgp-diagnostics",
+      "source": "community",
+      "description": "Diagnostics-only BGP troubleshooting patterns for neighbor state, route exchange, prefix policy, AS path inspection, and"
+    },
+    {
+      "name": "network-config-validation",
+      "source": "community",
+      "description": "Pre-deployment checks for router and switch configuration, including dangerous commands, duplicate addresses, subnet ove"
+    },
+    {
+      "name": "network-interface-health",
+      "source": "community",
+      "description": "Diagnose interface errors, drops, CRCs, duplex mismatches, flapping, speed negotiation issues, and counter trends on rou"
+    },
+    {
+      "name": "nextjs-turbopack",
+      "source": "ECC",
+      "description": "Next.js 16+ and Turbopack — incremental bundling, FS caching, dev speed, and when to use Turbopack vs webpack."
+    },
+    {
+      "name": "nodejs-keccak256",
+      "source": "ECC",
+      "description": "Prevent Ethereum hashing bugs in JavaScript and TypeScript. Node's sha3-256 is NIST SHA3, not Ethereum Keccak-256, and s"
+    },
+    {
+      "name": "not-your-babysitter",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "Autonomous senior-operator mode for AI agents that resolve tasks end to end without babysitting and never create new pro"
+    },
+    {
+      "name": "nutrient-document-processing",
+      "source": "ECC",
+      "description": "Process, convert, OCR, extract, redact, sign, and fill documents using the Nutrient DWS API. Works with PDFs, DOCX, XLSX"
+    },
+    {
+      "name": "nuxt4-patterns",
+      "source": "ECC",
+      "description": "Nuxt 4 app patterns for hydration safety, performance, route rules, lazy loading, and SSR-safe data fetching with useFet"
+    },
+    {
+      "name": "nx-ci-monitor",
+      "source": "unknown",
+      "description": "Monitor Nx Cloud CI pipeline status and handle self-healing fixes automatically. Use when user says watch CI, monitor pi"
+    },
+    {
+      "name": "nx-generate",
+      "source": "unknown",
+      "description": "Generate code using Nx generators — scaffold projects, libraries, features, or run workspace-specific generators with pr"
+    },
+    {
+      "name": "nx-run-tasks",
+      "source": "unknown",
+      "description": "Execute build, test, lint, serve, and other tasks in an Nx workspace using single runs, run-many, and affected commands."
+    },
+    {
+      "name": "nx-workspace",
+      "source": "unknown",
+      "description": "Configure, explore, and optimize Nx monorepo workspaces. Use when setting up Nx, exploring workspace structure, configur"
+    },
+    {
+      "name": "observability-and-instrumentation",
+      "source": "unknown",
+      "description": "Instruments code so production behavior is visible and diagnosable. Use when adding logging, metrics, tracing, or alerti"
+    },
+    {
+      "name": "open-code-review",
+      "source": "alibaba/open-code-review",
+      "description": ">"
+    },
+    {
+      "name": "open-code-review-delegate",
+      "source": "alibaba/open-code-review",
+      "description": ">"
+    },
+    {
+      "name": "openclaw-persona-forge",
+      "source": "community",
+      "description": "为 OpenClaw AI Agent 锻造完整的龙虾灵魂方案。根据用户偏好或随机抽卡， 输出身份定位、灵魂描述(SOUL.md)、角色化底线规则、名字和头像生图提示词。 如当前环境提供已审核的生图 skill，可自动生成统一风格头像图片。"
+    },
+    {
+      "name": "opensource-pipeline",
+      "source": "ECC",
+      "description": "Open-source pipeline: fork, sanitize, and package private projects for safe public release. Chains 3 agents (forker, san"
+    },
+    {
+      "name": "operator-approval-loop",
+      "source": "unknown",
+      "description": "Operator approval contract with internal filing notices for agent-drafted outbound messages, hashed drafts, epoch-keyed "
+    },
+    {
+      "name": "option-vol-analysis",
+      "source": "unknown",
+      "description": "Analyze option volatility by combining vol surface data, option pricing with Greeks, and historical price data to assess"
+    },
+    {
+      "name": "orch-add-feature",
+      "source": "ECC",
+      "description": "Orchestrate building a brand-new feature end to end — research, plan, TDD implementation, review, and gated commit — by "
+    },
+    {
+      "name": "orch-build-mvp",
+      "source": "ECC",
+      "description": "Orchestrate bootstrapping a working MVP from a design or spec document — ingest the doc, plan thin vertical slices, scaf"
+    },
+    {
+      "name": "orch-change-feature",
+      "source": "ECC",
+      "description": "Orchestrate altering an existing, working feature to new desired behavior — update its tests to the new spec, change the"
+    },
+    {
+      "name": "orch-fix-defect",
+      "source": "ECC",
+      "description": "Orchestrate fixing a bug — reproduce it as a failing regression test, fix to green, review, and gated commit — by delega"
+    },
+    {
+      "name": "orch-pipeline",
+      "source": "ECC",
+      "description": "Shared orchestration engine for the orch-* skill family. Defines the gated Research-Plan-TDD-Review-Commit pipeline, the"
+    },
+    {
+      "name": "orch-refine-code",
+      "source": "ECC",
+      "description": "Orchestrate a behavior-preserving refactor — confirm tests are green, restructure without changing behavior, keep tests "
+    },
+    {
+      "name": "paid-creative-ai",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "When the user wants to create AI-generated ad creative, test performance creative, manage creative fatigue, or optimize "
+    },
+    {
+      "name": "parallel-execution-optimizer",
+      "source": "ECC",
+      "description": "Use when the user wants a task done much faster through parallel work, concurrent agents, batched tool calls, isolated w"
+    },
+    {
+      "name": "partner-affiliate",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "When the user wants to build a partner program, launch an affiliate program, design integration partnerships, or create "
+    },
+    {
+      "name": "perf-astro",
+      "source": "unknown",
+      "description": "'Astro-specific performance optimizations for 95+ Lighthouse scores. Covers critical CSS inlining, compression, font loa"
+    },
+    {
+      "name": "perf-lighthouse",
+      "source": "unknown",
+      "description": "'Run Lighthouse audits locally via CLI or Node API, parse and interpret reports, and set performance budgets. Use when m"
+    },
+    {
+      "name": "perf-web-optimization",
+      "source": "unknown",
+      "description": "'Optimize web performance: bundle size, images, caching, lazy loading, and overall page speed. Use when site is slow, re"
+    },
+    {
+      "name": "performance-optimization",
+      "source": "unknown",
+      "description": "Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements ex"
+    },
+    {
+      "name": "perl-patterns",
+      "source": "ECC",
+      "description": "Modern Perl 5.36+ idioms, best practices, and conventions for building robust, maintainable Perl applications. Use when "
+    },
+    {
+      "name": "perl-security",
+      "source": "ECC",
+      "description": "Comprehensive Perl security covering taint mode, input validation, safe process execution, DBI parameterized queries, we"
+    },
+    {
+      "name": "perl-testing",
+      "source": "ECC",
+      "description": "Perl testing patterns using Test2::V0, Test::More, prove runner, mocking, coverage with Devel::Cover, and TDD methodolog"
+    },
+    {
+      "name": "pitch-deck",
+      "source": "unknown",
+      "description": "Populates investment banking pitch deck templates with data from source files. Use when: user provides a PowerPoint temp"
+    },
+    {
+      "name": "plan",
+      "source": "unknown",
+      "description": "Software architect for implementation planning (read-only). USE PROACTIVELY before any non-trivial implementation — new "
+    },
+    {
+      "name": "plan-canvas",
+      "source": "ECC",
+      "description": "Open plans and HTML artifacts in a local browser canvas where the human annotates elements, chats, and approves or reque"
+    },
+    {
+      "name": "plan-orchestrate",
+      "source": "ECC",
+      "description": "Read a plan document, decompose it into steps, design a per-step agent chain from the ECC catalogue, and emit ready-to-p"
+    },
+    {
+      "name": "plankton-code-quality",
+      "source": "community",
+      "description": "Write-time code quality enforcement using Plankton — auto-formatting, linting, and Claude-powered fixes on every file ed"
+    },
+    {
+      "name": "planning-and-task-breakdown",
+      "source": "unknown",
+      "description": "Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into implementable"
+    },
+    {
+      "name": "playwright-skill",
+      "source": "unknown",
+      "description": "Complete browser automation with Playwright. Auto-detects dev servers, writes clean test scripts to /tmp. Test pages, fi"
+    },
+    {
+      "name": "portfolio-monitoring",
+      "source": "unknown",
+      "description": "Track and analyze portfolio company performance against plan. Ingests monthly/quarterly financial packages (Excel, PDF),"
+    },
+    {
+      "name": "positioning-icp",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "When the user wants to define their ideal customer profile, position an AI product, build messaging architecture, or val"
+    },
+    {
+      "name": "postgres-patterns",
+      "source": "ECC",
+      "description": "PostgreSQL database patterns for query optimization, schema design, indexing, and security. Based on Supabase best pract"
+    },
+    {
+      "name": "ppt-template-creator",
+      "source": "unknown",
+      "description": "Creates self-contained PPT template SKILLS (not presentations) from user-provided PowerPoint templates. Use ONLY when a "
+    },
+    {
+      "name": "pptx-author",
+      "source": "unknown",
+      "description": "Produce a .pptx file on disk (headless) instead of driving a live PowerPoint document — for managed-agent sessions with "
+    },
+    {
+      "name": "prediction-market-oracle-research",
+      "source": "ECC",
+      "description": "Research prediction markets as data sources or oracle signals for products, agents, dashboards, and corporate decision i"
+    },
+    {
+      "name": "prediction-market-risk-review",
+      "source": "ECC",
+      "description": "Review prediction-market, basket, oracle, and trading-agent workflows for compliance, safety, data-quality, privacy, and"
+    },
+    {
+      "name": "prisma-patterns",
+      "source": "ECC",
+      "description": "Prisma ORM patterns for TypeScript backends — schema design, query optimization, transactions, pagination, and critical "
+    },
+    {
+      "name": "process-letter",
+      "source": "unknown",
+      "description": "Draft process letters and bid instructions for sell-side M&A processes. Covers initial indication of interest (IOI) inst"
+    },
+    {
+      "name": "product-capability",
+      "source": "ECC",
+      "description": "Translate PRD intent, roadmap asks, or product discussions into an implementation-ready capability plan that exposes con"
+    },
+    {
+      "name": "product-lens",
+      "source": "ECC",
+      "description": "Use this skill to validate the why before building, run product diagnostics, and pressure-test product direction before "
+    },
+    {
+      "name": "production-audit",
+      "source": "community",
+      "description": "Local-evidence production readiness audit for shipped apps, pre-launch reviews, post-merge checks, and what breaks in pr"
+    },
+    {
+      "name": "production-scheduling",
+      "source": "ECC",
+      "description": ">"
+    },
+    {
+      "name": "project-flow-ops",
+      "source": "ECC",
+      "description": "Operate execution flow across GitHub and Linear by triaging issues and pull requests, linking active work, and keeping G"
+    },
+    {
+      "name": "prompt-optimizer",
+      "source": "community",
+      "description": ">-"
+    },
+    {
+      "name": "pubmed-database",
+      "source": "community",
+      "description": "Direct PubMed and NCBI E-utilities search workflows for biomedical literature, MeSH queries, PMID lookup, citation retri"
+    },
+    {
+      "name": "python-patterns",
+      "source": "ECC",
+      "description": "Pythonic idioms, PEP 8 standards, type hints, and best practices for building robust, efficient, and maintainable Python"
+    },
+    {
+      "name": "python-testing",
+      "source": "ECC",
+      "description": "Python testing strategies using pytest, TDD methodology, fixtures, mocking, parametrization, and coverage requirements. "
+    },
+    {
+      "name": "pytorch-patterns",
+      "source": "ECC",
+      "description": "PyTorch deep learning patterns and best practices for building robust, efficient, and reproducible training pipelines, m"
+    },
+    {
+      "name": "quality-nonconformance",
+      "source": "ECC",
+      "description": ">"
+    },
+    {
+      "name": "quarkus-patterns",
+      "source": "ECC",
+      "description": "Quarkus 3.x LTS architecture patterns with Camel for messaging, RESTful API design, CDI services, data access with Panac"
+    },
+    {
+      "name": "quarkus-security",
+      "source": "ECC",
+      "description": "Quarkus Security best practices for authentication, authorization, JWT/OIDC, RBAC, input validation, CSRF, secrets manag"
+    },
+    {
+      "name": "quarkus-tdd",
+      "source": "ECC",
+      "description": "Test-driven development for Quarkus 3.x LTS using JUnit 5, Mockito, REST Assured, Camel testing, and JaCoCo. Use when ad"
+    },
+    {
+      "name": "quarkus-verification",
+      "source": "ECC",
+      "description": "Verification loop for Quarkus projects: build, static analysis, tests with coverage, security scans, native compilation,"
+    },
+    {
+      "name": "rails-dev",
+      "source": "unknown",
+      "description": "Opinionated Rails conventions: rich models, concerns, CRUD-everything, state-as-records, minimal dependencies, Minitest "
+    },
+    {
+      "name": "rails-patterns",
+      "source": "community",
+      "description": "Ruby on Rails framework patterns for Rails 7.1+ and 8.x apps. Covers the directory contract, skinny controllers with ser"
+    },
+    {
+      "name": "ralphinho-rfc-pipeline",
+      "source": "ECC",
+      "description": "RFC-driven multi-agent DAG execution pattern with quality gates, merge queues, and work unit orchestration. Use when run"
+    },
+    {
+      "name": "react-best-practices",
+      "source": "unknown",
+      "description": "React and Next.js performance optimization guidelines from Vercel Engineering. Use when writing, reviewing, or refactori"
+    },
+    {
+      "name": "react-composition-patterns",
+      "source": "unknown",
+      "description": "React composition patterns that scale. Use when refactoring components with boolean prop proliferation, building flexibl"
+    },
+    {
+      "name": "react-native-expert",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "Senior React Native and Expo engineer for building production-ready cross-platform mobile apps. Use when building React "
+    },
+    {
+      "name": "react-native-patterns",
+      "source": "ECC",
+      "description": "React Native and Expo app patterns — Expo Router navigation, state separation (server/client/route/form), TanStack Query"
+    },
+    {
+      "name": "react-patterns",
+      "source": "ECC",
+      "description": "React 18/19 patterns including hooks discipline, server/client component boundaries, Suspense + error boundaries, form a"
+    },
+    {
+      "name": "react-performance",
+      "source": "ECC",
+      "description": "React and Next.js performance optimization patterns adapted from Vercel Engineering's React Best Practices (https://gith"
+    },
+    {
+      "name": "react-testing",
+      "source": "ECC",
+      "description": "React component testing with React Testing Library, Vitest/Jest, MSW for network mocking, accessibility assertions with "
+    },
+    {
+      "name": "recsys-pipeline-architect",
+      "source": "community",
+      "description": "Design composable recommendation, ranking, and feed pipelines using the six-stage Source→Hydrator→Filter→Scorer→Selector"
+    },
+    {
+      "name": "recursive-decision-ledger",
+      "source": "ECC",
+      "description": "Use when the user asks for repeated rollouts, marked decision processes, high-dimensional search, stochastic optimizatio"
+    },
+    {
+      "name": "redis-patterns",
+      "source": "ECC",
+      "description": "Redis data structure patterns, caching strategies, distributed locks, rate limiting, pub/sub, and connection management "
+    },
+    {
+      "name": "regex-vs-llm-structured-text",
+      "source": "ECC",
+      "description": "Decision framework for choosing between regex and LLM when parsing structured text — start with regex, add LLM only for "
+    },
+    {
+      "name": "remotion-video-creation",
+      "source": "unknown",
+      "description": "Best practices for Remotion - Video creation in React. 29 domain-specific rules covering 3D, animations, audio, captions"
+    },
+    {
+      "name": "render-deploy",
+      "source": "openai/skills",
+      "description": "Deploy applications to Render by analyzing codebases, generating render.yaml Blueprints, and providing Dashboard deeplin"
+    },
+    {
+      "name": "repo-scan",
+      "source": "community",
+      "description": "Bootstrap pointer that installs the external repo-scan skill from a pinned, reviewable commit. Use when repo-scan must b"
+    },
+    {
+      "name": "research-ops",
+      "source": "ECC",
+      "description": "Evidence-first current-state research workflow for ECC. Use when the user wants fresh facts, comparisons, enrichment, or"
+    },
+    {
+      "name": "returns-analysis",
+      "source": "unknown",
+      "description": "Build quick IRR/MOIC sensitivity tables for PE deal evaluation. Models returns across entry multiple, leverage, exit mul"
+    },
+    {
+      "name": "returns-reverse-logistics",
+      "source": "ECC",
+      "description": ">"
+    },
+    {
+      "name": "reviewer",
+      "source": "unknown",
+      "description": "Code review specialist. USE for git/patch review requests and the Git Review workflow. Read-only. Report only bugs intro"
+    },
+    {
+      "name": "roll-forward",
+      "source": "unknown",
+      "description": "Build a roll-forward schedule for a balance-sheet account — beginning balance plus activity less reversals equals ending"
+    },
+    {
+      "name": "rules-distill",
+      "source": "ECC",
+      "description": "Scan skills to extract cross-cutting principles and distill them into rules — append, revise, or create new rule files. "
+    },
+    {
+      "name": "rust-patterns",
+      "source": "ECC",
+      "description": "Idiomatic Rust patterns, ownership, error handling, traits, concurrency, and best practices for building safe, performan"
+    },
+    {
+      "name": "rust-testing",
+      "source": "ECC",
+      "description": "Rust testing patterns including unit tests, integration tests, async testing, property-based testing, mocking, and cover"
+    },
+    {
+      "name": "safety-guard",
+      "source": "ECC",
+      "description": "Use this skill to prevent destructive operations when working on production systems or running agents autonomously."
+    },
+    {
+      "name": "sales-motion-design",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "When the user wants to choose between PLG and sales-led, design a sales motion, optimize time-to-first-value, or build a"
+    },
+    {
+      "name": "santa-method",
+      "source": "unknown",
+      "description": "Multi-agent adversarial verification with convergence loop. Two independent review agents must both pass before output s"
+    },
+    {
+      "name": "scholar-evaluation",
+      "source": "community",
+      "description": "Structured scholarly-work evaluation for papers, proposals, literature reviews, methods sections, evidence quality, cita"
+    },
+    {
+      "name": "search-first",
+      "source": "ECC",
+      "description": "Research-before-coding workflow. Search for existing tools, libraries, and patterns before writing custom code. Invokes "
+    },
+    {
+      "name": "sector-overview",
+      "source": "unknown",
+      "description": "Create comprehensive industry and sector landscape reports covering market dynamics, competitive positioning, key player"
+    },
+    {
+      "name": "security-and-hardening",
+      "source": "unknown",
+      "description": "Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, "
+    },
+    {
+      "name": "security-audit",
+      "source": "unknown",
+      "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for sec"
+    },
+    {
+      "name": "security-best-practices",
+      "source": "openai/skills",
+      "description": "Perform language and framework specific security best-practice reviews and suggest improvements. Use when the user expli"
+    },
+    {
+      "name": "security-bounty-hunter",
+      "source": "ECC",
+      "description": "Hunt for exploitable, bounty-worthy security issues in repositories. Focuses on remotely reachable vulnerabilities that "
+    },
+    {
+      "name": "security-ownership-map",
+      "source": "openai/skills",
+      "description": "'Analyze git repositories to build a security ownership topology (people-to-file), compute bus factor and sensitive-code"
+    },
+    {
+      "name": "security-review",
+      "source": "ECC",
+      "description": "Use this skill when adding authentication, handling user input, working with secrets, creating API endpoints, or impleme"
+    },
+    {
+      "name": "security-scan",
+      "source": "ECC",
+      "description": "Scan your Claude Code configuration (.claude/ directory) for security vulnerabilities, misconfigurations, and injection "
+    },
+    {
+      "name": "security-threat-model",
+      "source": "openai/skills",
+      "description": "Repository-grounded threat modeling that enumerates trust boundaries, assets, attacker capabilities, abuse paths, and mi"
+    },
+    {
+      "name": "sentry",
+      "source": "openai/skills",
+      "description": "Inspect Sentry issues, summarize production errors, and pull health data via the Sentry API (read-only). Use when user s"
+    },
+    {
+      "name": "seo",
+      "source": "unknown",
+      "description": "Optimize for search engine visibility and ranking. Use when asked to improve SEO, optimize for search, fix meta tags, ad"
+    },
+    {
+      "name": "ship-it",
+      "source": "unknown",
+      "description": "Take a PR from review to merged — run the repo's code-review skill on it in a loop (review, fix, re-review) until nothin"
+    },
+    {
+      "name": "shipping-and-launch",
+      "source": "unknown",
+      "description": "Prepares production launches. Use when preparing to deploy to production, or when asking what needs to be in place befor"
+    },
+    {
+      "name": "shopify-developer",
+      "source": "unknown",
+      "description": "Complete Shopify development reference covering Liquid templating, OS 2.0 themes, GraphQL APIs, Hydrogen, Functions, and"
+    },
+    {
+      "name": "skill-architect",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "Expert guide for designing and building high-quality skills from scratch through structured conversation. Use when someo"
+    },
+    {
+      "name": "skill-comply",
+      "source": "ECC",
+      "description": "Visualize whether skills, rules, and agent definitions are actually followed — auto-generates scenarios at 3 prompt stri"
+    },
+    {
+      "name": "skill-creator",
+      "source": "unknown",
+      "description": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an exist"
+    },
+    {
+      "name": "skill-router",
+      "source": "unknown",
+      "description": ">-"
+    },
+    {
+      "name": "skill-scout",
+      "source": "community",
+      "description": "Search existing local, marketplace, GitHub, and web skill sources before creating a new skill. Use when the user wants t"
+    },
+    {
+      "name": "skill-stocktake",
+      "source": "ECC",
+      "description": "Use when auditing Claude skills and commands for quality. Supports Quick Scan (changed skills only) and Full Stocktake m"
+    },
+    {
+      "name": "social-graph-ranker",
+      "source": "ECC",
+      "description": "Weighted social-graph ranking for warm intro discovery, bridge scoring, and network gap analysis across X and LinkedIn. "
+    },
+    {
+      "name": "social-publisher",
+      "source": "community",
+      "description": "Agent-driven scheduling and publishing of social media posts across 13 platforms via SocialClaw. Use when the user wants"
+    },
+    {
+      "name": "social-selling",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "When the user wants to sell through social media, optimize LinkedIn for sales, build DM sequences, or convert content en"
+    },
+    {
+      "name": "solo-founder-gtm",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "When the user is a solo founder building their GTM motion, wants to scale without hiring, or needs to design an AI agent"
+    },
+    {
+      "name": "source-driven-development",
+      "source": "unknown",
+      "description": "Grounds every implementation decision in official documentation. Use when you want to verify an approach against the off"
+    },
+    {
+      "name": "spec-driven-development",
+      "source": "unknown",
+      "description": "Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists"
+    },
+    {
+      "name": "spec-driven-eval",
+      "source": "unknown",
+      "description": "Scores how completely an implementation fulfills a PRD/spec, case by case, and produces a single comparable final grade."
+    },
+    {
+      "name": "springboot-patterns",
+      "source": "ECC",
+      "description": "Spring Boot architecture patterns, REST API design, layered services, data access, caching, async processing, and loggin"
+    },
+    {
+      "name": "springboot-security",
+      "source": "ECC",
+      "description": "Spring Security best practices for authn/authz, validation, CSRF, secrets, headers, rate limiting, and dependency securi"
+    },
+    {
+      "name": "springboot-tdd",
+      "source": "ECC",
+      "description": "Test-driven development for Spring Boot using JUnit 5, Mockito, MockMvc, Testcontainers, and JaCoCo. Use when adding fea"
+    },
+    {
+      "name": "springboot-verification",
+      "source": "ECC",
+      "description": "Verification loop for Spring Boot projects: build, static analysis, tests with coverage, security scans, and diff review"
+    },
+    {
+      "name": "strategic-compact",
+      "source": "ECC",
+      "description": "Suggests manual context compaction at logical intervals to preserve context through task phases rather than arbitrary au"
+    },
+    {
+      "name": "subagent-creator",
+      "source": "unknown",
+      "description": "Guide for creating AI subagents with isolated context for complex multi-step workflows. Use when users want to create a "
+    },
+    {
+      "name": "swap-curve-strategy",
+      "source": "unknown",
+      "description": "Analyze the interest rate swap curve by pricing swaps at multiple tenors, overlaying government and inflation curves, an"
+    },
+    {
+      "name": "swift-actor-persistence",
+      "source": "ECC",
+      "description": "Thread-safe data persistence in Swift using actors — in-memory cache with file-backed storage, eliminating data races by"
+    },
+    {
+      "name": "swift-concurrency-6-2",
+      "source": "unknown",
+      "description": "Swift 6.2 Approachable Concurrency — single-threaded by default, @concurrent for explicit background offloading, isolate"
+    },
+    {
+      "name": "swift-protocol-di-testing",
+      "source": "ECC",
+      "description": "Protocol-based dependency injection for testable Swift code — mock file system, network, and external APIs using focused"
+    },
+    {
+      "name": "swiftui-patterns",
+      "source": "unknown",
+      "description": "SwiftUI architecture patterns, state management with @Observable, view composition, navigation, performance optimization"
+    },
+    {
+      "name": "tactical-ddd",
+      "source": "unknown",
+      "description": "Detects anemic domain models, validates and refactors them into rich domain models, and enforces tactical DDD patterns ("
+    },
+    {
+      "name": "taste",
+      "source": "ECC",
+      "description": "A creative-direction (taste) layer for music videos and short-form edits in the angelcore / cloud-trance / hyperpop visu"
+    },
+    {
+      "name": "taste-application",
+      "source": "ECC",
+      "description": "Generate new video against a distilled style pack and cut it into a finished piece - plan takes from the reference's cut"
+    },
+    {
+      "name": "taste-distillation",
+      "source": "ECC",
+      "description": "Measure a set of reference videos into a reusable style pack - colour grade as a 3D LUT, cut rhythm as a shot-length dis"
+    },
+    {
+      "name": "tasteforge-video",
+      "source": "ECC",
+      "description": "Use for file-driven multimodal image, video, and 3D-asset discovery; taste interviews; distill or apply workflows; style"
+    },
+    {
+      "name": "tdd-workflow",
+      "source": "ECC",
+      "description": "Use this skill when writing new features, fixing bugs, or refactoring code. Enforces test-driven development with 80%+ c"
+    },
+    {
+      "name": "team-agent-orchestration",
+      "source": "ECC",
+      "description": "Run team-based orchestration for agent squads using work items, ownership, agent Kanban, merge gates, and control pane h"
+    },
+    {
+      "name": "team-builder",
+      "source": "community",
+      "description": "Interactive agent picker for composing and dispatching parallel teams. Use when composing and dispatching a parallel tea"
+    },
+    {
+      "name": "tear-sheet",
+      "source": "unknown",
+      "description": "Generate professional company tear sheets using S&P Capital IQ data via the Kensho LLM-ready API MCP server. Use this sk"
+    },
+    {
+      "name": "teaser",
+      "source": "unknown",
+      "description": "Draft anonymous one-page company teasers for sell-side M&A processes. Creates a compelling summary without revealing the"
+    },
+    {
+      "name": "technical-design-doc-creator",
+      "source": "unknown",
+      "description": "Creates comprehensive Technical Design Documents (TDD) with mandatory and optional sections through interactive discover"
+    },
+    {
+      "name": "terminal-opener",
+      "source": "unknown",
+      "description": "Open an executable and its argument array in a visible terminal window through a reusable, shell-free launch plan with d"
+    },
+    {
+      "name": "terminal-ops",
+      "source": "ECC",
+      "description": "Evidence-first repo execution workflow for ECC. Use when the user wants a command run, a repo checked, a CI failure debu"
+    },
+    {
+      "name": "test-driven-development",
+      "source": "unknown",
+      "description": "Drives development with tests using the red-green-refactor loop. Use when implementing any logic, fixing any bug, or cha"
+    },
+    {
+      "name": "the-fool",
+      "source": "unknown",
+      "description": "Use when challenging ideas, plans, decisions, or proposals. Invoke to play devil's advocate, run a pre-mortem, red team,"
+    },
+    {
+      "name": "the-judge",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "Evidence-first pull request judge that reviews a PR and posts one consolidated GitHub review with inline comments via th"
+    },
+    {
+      "name": "the-jury",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "Use when a question, decision, plan, tradeoff, or claim needs a rigorous verdict and one perspective is not enough. Spaw"
+    },
+    {
+      "name": "thesis-tracker",
+      "source": "unknown",
+      "description": "Maintain and update investment theses for portfolio positions and watchlist names. Track key data points, catalysts, and"
+    },
+    {
+      "name": "tinystruct-patterns",
+      "source": "ECC",
+      "description": "Expert guidance for developing with the tinystruct Java framework. Use when working on the tinystruct codebase or any pr"
+    },
+    {
+      "name": "tlc-discover",
+      "source": "tech-leads-club",
+      "description": "'Interviews an unshaped idea into a verdict and a design document - decisions, flows, schema, contracts - that anyone ca"
+    },
+    {
+      "name": "tlc-generative-engine-optimization",
+      "source": "unknown",
+      "description": "Generative Engine Optimization (GEO) specialist — the technical, on-page publishing work that makes a given page or site"
+    },
+    {
+      "name": "tlc-implement",
+      "source": "tech-leads-club",
+      "description": "'Implement a work already planned: extracts a checklist, builds it, and proves every check with an independent verifier."
+    },
+    {
+      "name": "tlc-plan",
+      "source": "tech-leads-club",
+      "description": "'Turns decided work — a PRD, design doc, RFC, or thread — into tasks a builder can act on without guessing. Finds slices"
+    },
+    {
+      "name": "tlc-spec-driven",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "Feature planning and implementation with 4 adaptive phases (Specify, Design, Tasks, Execute). Auto-sizes depth by comple"
+    },
+    {
+      "name": "tlc-spec-lean",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "'Spec-driven feature work that freezes obligations instead of the plan: one human-reviewed plan with EARS criteria, path"
+    },
+    {
+      "name": "token-budget-advisor",
+      "source": "community",
+      "description": ">-"
+    },
+    {
+      "name": "ui-demo",
+      "source": "ECC",
+      "description": "Record polished UI demo videos using Playwright. Use when the user asks to create a demo, walkthrough, screen recording,"
+    },
+    {
+      "name": "ui-to-vue",
+      "source": "community",
+      "description": "Use when the user has UI screenshots or design exports that need batch conversion into Vue 3 components, especially with"
+    },
+    {
+      "name": "uncloud",
+      "source": "ECC",
+      "description": "Use when managing an Uncloud cluster — deploying services, configuring Caddy ingress, adding static proxy routes for non"
+    },
+    {
+      "name": "unified-memory",
+      "source": "ECC",
+      "description": "Share durable, inspectable context and handoffs between Claude, Codex, Hermes, Cursor, OpenCode, and other agents throug"
+    },
+    {
+      "name": "unified-notifications-ops",
+      "source": "ECC",
+      "description": "Operate notifications as one ECC-native workflow across GitHub, Linear, desktop alerts, hooks, and connected communicati"
+    },
+    {
+      "name": "unit-economics",
+      "source": "unknown",
+      "description": "Analyze unit economics for PE targets — ARR cohorts, LTV/CAC, net retention, payback periods, revenue quality, and margi"
+    },
+    {
+      "name": "using-agent-skills",
+      "source": "unknown",
+      "description": "Discovers and invokes agent skills. Use when starting a session, or when you need to decide which skill or workflow appl"
+    },
+    {
+      "name": "uspto-database",
+      "source": "community",
+      "description": "USPTO patent and trademark data workflow for official record lookup, PatentSearch queries, TSDR checks, assignment data,"
+    },
+    {
+      "name": "value-creation-plan",
+      "source": "unknown",
+      "description": "Structure post-acquisition value creation plans with revenue, cost, and operational levers mapped to an EBITDA bridge. I"
+    },
+    {
+      "name": "variance-commentary",
+      "source": "unknown",
+      "description": "Write flux commentary for every P&L and balance-sheet line over threshold — current vs prior period and vs budget, with "
+    },
+    {
+      "name": "vercel-deploy",
+      "source": "openai/skills",
+      "description": "Deploy applications and websites to Vercel. Use when the user requests deployment actions like deploy my app, deploy and"
+    },
+    {
+      "name": "verification-loop",
+      "source": "ECC",
+      "description": "A comprehensive verification system for Claude Code sessions. Use when verifying a Claude Code session's work before cla"
+    },
+    {
+      "name": "video-editing",
+      "source": "ECC",
+      "description": "AI-assisted video editing workflows for cutting, structuring, and augmenting real footage. Covers the full pipeline from"
+    },
+    {
+      "name": "video-outreach",
+      "source": "felipe-rodrigues/aws-advisor",
+      "description": "When the user wants to build video-first cold outreach, create personalized video at scale, implement async selling, or "
+    },
+    {
+      "name": "videodb",
+      "source": "ECC",
+      "description": "See, Understand, Act on video and audio. See- ingest from local files, URLs, RTSP/live feeds, or live record desktop; re"
+    },
+    {
+      "name": "visa-doc-translate",
+      "source": "unknown",
+      "description": "Translate visa application documents (images) to English and create a bilingual PDF with original and translation. Use w"
+    },
+    {
+      "name": "vite-patterns",
+      "source": "ECC",
+      "description": "Vite build tool patterns including config, plugins, HMR, env variables, proxy setup, SSR, library mode, dependency pre-b"
+    },
+    {
+      "name": "vue-patterns",
+      "source": "ECC",
+      "description": "Vue.js 3 Composition API patterns, component architecture, reactivity best practices, Pinia state management, Vue Router"
+    },
+    {
+      "name": "web-design-guidelines",
+      "source": "unknown",
+      "description": "Review UI code for Web Interface Guidelines compliance. Use when asked to review my UI, check accessibility, audit desig"
+    },
+    {
+      "name": "web-quality-audit",
+      "source": "unknown",
+      "description": "Comprehensive web quality audit covering performance, accessibility, SEO, and best practices in a single review. Use whe"
+    },
+    {
+      "name": "windows-desktop-e2e",
+      "source": "ECC",
+      "description": "E2E testing for Windows native desktop apps (WPF, WinForms, Win32/MFC, Qt) using pywinauto and Windows UI Automation. Us"
+    },
+    {
+      "name": "workspace-surface-audit",
+      "source": "ECC",
+      "description": "Audit the active repo, MCP servers, plugins, connectors, env surfaces, and harness setup, then recommend the highest-val"
+    },
+    {
+      "name": "x-api",
+      "source": "ECC",
+      "description": "X/Twitter API integration for posting tweets, threads, reading timelines, search, and analytics. Covers OAuth auth patte"
+    },
+    {
+      "name": "xlsx-author",
+      "source": "unknown",
+      "description": "Produce a .xlsx file on disk (headless) instead of driving a live Excel workbook — for managed-agent sessions with no op"
+    }
+  ]
+}

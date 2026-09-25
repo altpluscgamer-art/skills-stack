@@ -1,0 +1,63 @@
+# PI Agent — Skills Routing & Delegation Guide
+
+This file defines which skills to activate automatically based on task context.
+The pi system discovers skills from `~/.agents/skills/` and activates them via
+the `description` frontmatter. This file provides higher-level routing logic.
+
+## Subagent Delegation Policy
+
+Use the `subagent` tool PROACTIVELY — do not wait for the user to ask for subagents.
+
+Spawn a subagent whenever any of these apply:
+
+- Exploring or understanding code across multiple files → `Explore` (spawn several in the background for independent areas).
+- Complex, multi-step work — new features, refactors, or bugfixes touching 3+ files → `general-purpose`.
+- Architecture or implementation planning → `Plan`.
+- Git / patch code review (Git Review button or explicit review request) → `Reviewer`.
+- Several independent subtasks → launch multiple subagents with `run_in_background: true` in parallel.
+
+- Give each subagent a complete, self-contained prompt — it does not see this conversation.
+- Prefer delegating over doing everything inline. When in doubt, delegate.
+- `run_in_background` only unblocks that tool call so you can launch several in parallel. When a background agent finishes, its result is delivered to you automatically (collected at the end of your turn, or waking you when idle) — do not write the final user-facing answer until expected results are in. Call `get_subagent_result` with `wait: true` when you need a result mid-turn; the wait is bounded by `timeout_ms` (default 30s).
+- `resume` / `send_message` continues that child. `list_agents` recalls ids. `interrupt_agent` stops the current turn but keeps the child. `kill_subagent` disposes a child for good. `subagent_fork` is one-shot and already sees this conversation.
+
+## Skill Auto-Activation Map
+
+| Task pattern | Primary skill(s) | Trigger keywords / signals |
+|---|---|---|
+| New project / feature from vague idea | `interview-me` → `spec-driven-development` | "build me X", "I want Y", underspecified ask |
+| Spec / requirements writing | `spec-driven-development` | PRD, requirements, spec, objectives, scope |
+| Planning & task decomposition | `planning-and-task-breakdown` | plan, break down, estimate, decompose, roadmap |
+| Writing code — multi-file changes | `incremental-implementation` | feature, implement, build, change, add |
+| TDD / test-first development | `tdd-workflow`, `test-driven-development` | test, TDD, red-green, coverage |
+| Code review / PR review | `reviewer`, `open-code-review`, `security-best-practices` | review, PR, diff, check, audit |
+| Security audit / pen test | `security-audit`, `security-review` | security, vulnerability, audit, pentest, auth |
+| API design / review | `api-design`, `api-and-interface-design` | REST, endpoint, API, route, schema |
+| Frontend / React / Next.js | `frontend-patterns`, `frontend-ui-engineering` | React, component, UI, Next.js, page, store |
+| Backend / Node / Express | `backend-patterns` | API route, server, database, query, service |
+| Architecture diagram | `archify` | architecture, diagram, topology, visualize, map |
+| Browser automation / testing | `browser-skill`, `playwright-skill` | browser, automate, test page, fill form, screenshot |
+| Quality bar / constraints | `constraint-driven-development` | standards, quality bar, constraints, coverage threshold |
+| Performance / web vitals | `web-quality-audit`, `core-web-vitals` | performance, slow, lighthouse, web vitals |
+| Database / migration | `database-migrations`, `postgres-patterns` | migration, schema, database, Prisma |
+| Deployment / infra | `deployment-patterns`, `docker-patterns`, `kubernetes-patterns` | deploy, Docker, K8s, CI/CD |
+| Documentation | `docs-writer`, `documentation-and-adrs` | docs, documentation, ADR, readme |
+| Idea exploration | `idea-refine` | "what if", explore, brainstorm, ideate |
+
+## Activation Rules
+
+1. **Match on description first** — the pi skill system uses the `description` field in SKILL.md frontmatter to auto-activate. Trust it.
+2. **Explicit override** — the user can always request a specific skill by name (e.g. "run security-audit").
+3. **Sequential activation** — some workflows require multiple skills in sequence (interview-me → spec → plan → implement). Chain them.
+4. **Safety-critical skills** — `security-audit` and `security-review` should be activated proactively before any authentication, payment, or data-handling code is written.
+5. **Don't overload** — when 3+ skills could match, pick the most specific one. Don't activate all of them.
+
+## Verification & Quality Gates
+
+Before declaring any task DONE, run through this checklist:
+
+1. **Typecheck passes** — no type errors introduced
+2. **Tests pass** — existing + new tests green
+3. **Security review** — if the change touches auth, payments, user data, or secrets
+4. **Code review** — if the change touches 5+ files or introduces new patterns
+5. **Documentation** — if the change affects public APIs or user-facing behavior
