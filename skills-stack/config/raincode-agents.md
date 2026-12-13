@@ -37,6 +37,7 @@ Spawn a subagent whenever any of these apply:
 | Backend / Node / Express | `backend-patterns` | API route, server, database, query, service |
 | Architecture diagram | `archify` | architecture, diagram, topology, visualize, map |
 | Browser automation / testing | `browser-skill`, `playwright-skill` | browser, automate, test page, fill form, screenshot |
+| Telegram bot / chatbot | `telegram-bot-builder` | telegram, telegram bot, Bot API, BotFather, bot token, aiogram, python-telegram-bot, PTB, telegraf, callback_data, inline keyboard, chatbot, бот |
 | Quality bar / constraints | `constraint-driven-development` | standards, quality bar, constraints, coverage threshold |
 | Performance / web vitals | `web-quality-audit`, `core-web-vitals` | performance, slow, lighthouse, web vitals |
 | Database / migration | `database-migrations`, `postgres-patterns` | migration, schema, database, Prisma |

@@ -32,6 +32,7 @@ The following skills are most relevant to this codebase:
 | `playwright-skill` | E2E testing | Automated browser tests |
 | `deployment-patterns` | Docker / deployment | Container changes, CI/CD, infra |
 | `docs-writer` | Documentation | README, API docs, ADRs |
+| `telegram-bot-builder` | Telegram bots | Any bot task: BotFather, token, polling/webhook, keyboards, FSM, media, payments |
 | `web-quality-audit` | Performance | Slow pages, lighthouse audits |
 
 ## Project-Specific Conventions
@@ -69,6 +70,7 @@ When the user says:
 - **"test"** or **"TDD"** → activate `tdd-workflow`
 - **"deploy"** → activate `deployment-patterns`
 - **"browser"** or **"automate"** → activate `browser-skill`
+- **"telegram bot"** / **"телеграм-бот"** → activate `telegram-bot-builder`
 
 ## Verification Checklist
 

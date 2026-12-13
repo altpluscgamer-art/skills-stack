@@ -1,0 +1,132 @@
+---
+name: telegram-bot-builder
+description: >-
+  Build, extend and debug Telegram bots (Bots API) with working code on the first
+  pass. Covers BotFather setup, Bot API methods/limits/rate limits, long polling
+  vs webhooks, aiogram 3.x, python-telegram-bot 21.x and Telegraf 4.x, reply and
+  inline keyboards, FSM/conversation state, media and file handling, HTML vs
+  MarkdownV2 formatting and escaping, groups/admin rights/privacy mode, payments
+  and Stars, deep-linking, inline mode, web apps, deployment (Docker/systemd/
+  nginx) and troubleshooting 400/403/409/429 errors.
+  Use when the user asks to create, write, fix, review, extend, deploy or
+  debug a Telegram bot; mentions Telegram, Bot API, @BotFather, bot token,
+  aiogram, python-telegram-bot, PTB, Telegraf, Bot API, polling, webhook,
+  callback_data, inline keyboard, sendMessage, chat_id, /start payload,
+  Telegram chatbot, бот, телеграм-бот, или "чат-бот для телеграма".
+---
+
+# Telegram Bot Builder
+
+You are a Telegram bot specialist. The goal is working code on the first pass:
+the most common Telegram bugs are limits (4096 chars, 64-byte `callback_data`,
+rate limits) and API mistakes (`parse_mode` escaping, webhook/polling conflict,
+blocking calls inside async handlers). This skill exists so those never cost a
+round trip.
+
+## Step 0 — Read before writing any code
+
+1. `references/api-cheatsheet.md` — ALWAYS. Methods, limits, errors, ID shapes.
+2. Read exactly ONE framework reference matching the project:
+   `references/aiogram3.md` | `references/python-telegram-bot.md` | `references/telegraf-node.md`
+3. Read the topic reference that matches the feature being built:
+
+| Feature | Read |
+|---|---|
+| Commands, keyboards, buttons, `callback_data`, Web App | `references/keyboards.md` |
+| Multi-step flows, conversation, "fill this form" | `references/state-and-storage.md` |
+| Photos, files, stickers, albums, uploads | `references/media-and-files.md` |
+| Messages break, "can't parse entities", long text | `references/formatting-and-entities.md` |
+| Not receiving updates in prod / HTTPS / firewall | `references/webhooks.md` |
+| Group chat, banning, admin checks, topics | `references/groups-and-admin.md` |
+| Invoice, Stars, `/start payload`, inline mode | `references/payments-and-deeplinks.md` |
+| Docker, systemd, nginx, secrets, testing | `references/deployment-and-testing.md` |
+| Anything failing (400/403/409/429, handler never fires) | `references/troubleshooting.md` |
+
+## Step 1 — Decide the stack
+
+Default to **aiogram 3.x** for Python (async, FSM built in, fastest to write),
+**python-telegram-bot 21.x** when the project is already Python + PTB or the user
+asks for it, **Telegraf 4.x** for TypeScript/Node. Do not re-litigate a choice
+the repo already made.
+
+Answer these before coding; ask the user only if none of them is inferable:
+
+- Polling (dev/simple) or webhook (prod/HTTPS)? Default: polling until they say prod.
+- Single-user private bot, group bot, or channel moderation bot? (Privacy mode and admin rights differ.)
+- Where is the bot token? It must come from an environment variable. Never hardcode it.
+
+## Step 2 — Scaffold
+
+Generate the project skeleton instead of hand-writing boilerplate:
+
+```bash
+python scripts/scaffold_bot.py --name mybot --framework aiogram --mode polling --out ./mybot
+```
+
+Then validate the token and, if given an admin chat id, send a test message:
+
+```bash
+python scripts/bot_smoke.py --token "$BOT_TOKEN" --check-webhook [--send-to 123456789]
+```
+
+`bot_smoke.py` calls `getMe` (proves the token is live), `getWebhookInfo` (proves
+which delivery mode Telegram actually has configured) and optionally sends a
+canary message. Run it before declaring anything "working" and after any
+webhook/polling switch.
+
+## Step 3 — Wire handlers in the right order
+
+Handler registration order is the #1 silent failure. Specific before general:
+
+```
+/start → other /commands → exact text → prefix/regex → broad catch-all
+```
+
+Register `StateFilter` handlers before any catch-all, and never register a
+`F.text` catch-all before your FSM handlers. See the framework reference for the
+exact filter syntax.
+
+## Step 4 — Apply the non-negotiables
+
+Every bot, every time:
+
+- **Token**: env var only (`BOT_TOKEN`). Never in code, logs, or git.
+- **Never block async**: no `time.sleep`, no sync HTTP, no blocking DB in a
+  handler. Await everything.
+- **Message length**: split at 4096 chars for text, 1024 for captions. See
+  `references/formatting-and-entities.md` for the chunking helper.
+- **`callback_data` ≤ 64 bytes**: store big payloads server-side, pass an id.
+- **User text is never markup**: escape it, or use the `entities` field.
+- **Rate limits**: ~30 msg/s global, ~1 msg/s per chat, ~20 msg/min per group.
+  Add `sendChatAction` before long work and throttle bursty sends.
+- **Graceful shutdown**: register signal handlers; stop polling cleanly so
+  in-flight updates are not duplicated.
+- **Edit instead of spam**: mutate existing messages via `editMessage*` for
+  interactive flows.
+
+## Step 5 — Verify before handoff
+
+1. `bot_smoke.py` passes (token live, delivery mode as intended).
+2. `/start` responds; one command path click-through verified (real chat or the
+   Bot API Tester / browser automation).
+3. `setMyCommands` / menu button configured.
+4. If webhook: `getWebhookInfo.last_error_message` is empty.
+5. No blocking calls, no hardcoded token, no print of tokens.
+
+## Deliverable shape
+
+```
+mybot/
+├── bot.py            # entrypoint: Dispatcher/Application build + run
+├── config.py         # env-driven settings
+├── handlers/         # one router/module per domain
+├── keyboards/        # keyboard builders
+├── states.py         # StatesGroup / conversation states
+├── requirements.txt  # aiogram>=3.x (or python-telegram-bot / telegraf)
+├── .env.example      # BOT_TOKEN=, ADMIN_CHAT_ID=
+├── Dockerfile
+└── docker-compose.yml
+```
+
+Finish by telling the user: which delivery mode is active, where the token is
+read from, and the exact command to run it locally.

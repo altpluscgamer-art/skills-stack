@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "created": "2025-07-09",
   "description": "Reproducible agent skills and agent configuration for pi (RainCode)",
-  "total_skills": 493,
+  "total_skills": 494,
   "pi_agents": [
     "Explore",
     "Plan",
@@ -21,7 +21,8 @@
     }
   },
   "custom_skills": [
-    "skill-router"
+    "skill-router",
+    "telegram-bot-builder"
   ],
   "sources": {
     "unknown": {
