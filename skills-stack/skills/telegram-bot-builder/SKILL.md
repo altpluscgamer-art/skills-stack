@@ -136,3 +136,19 @@ mybot/
 
 Finish by telling the user: which delivery mode is active, where the token is
 read from, and the exact command to run it locally.
+
+## Related skills
+
+This skill owns the Bot API and the aiogram / PTB / Telegraf core. Deep dives
+live in sibling skills — route there when the task is one of these:
+
+| If the task is… | Use |
+|---|---|
+| …a grammY (Node/TS) bot | `telegram-grammy` |
+| …a `node-telegram-bot-api` v2 bot | `telegram-node-telegram-bot-api` |
+| …multi-language messages / `/language` | `telegram-bot-i18n` |
+| …an admin menu, broadcast, moderation | `telegram-admin-panel` |
+| …persisting state (SQLite, migrations) | `telegram-bot-storage` |
+| …deploying to Vercel / Lambda / edge, or PM2 | `telegram-serverless-deploy` |
+| …a Mini App (Web App) inside the client | `references/mini-apps.md` |
+| …streaming drafts, gifts, stories, reactions | `references/bot-api-longtail.md` |
