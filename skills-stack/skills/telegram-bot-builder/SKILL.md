@@ -39,6 +39,8 @@ round trip.
 | Not receiving updates in prod / HTTPS / firewall | `references/webhooks.md` |
 | Group chat, banning, admin checks, topics | `references/groups-and-admin.md` |
 | Invoice, Stars, `/start payload`, inline mode | `references/payments-and-deeplinks.md` |
+| Mini App / Web App / `initData` / `themeParams` | `references/mini-apps.md` |
+| Streaming drafts, rich messages, gifts, stories, suggestions, reactions | `references/bot-api-longtail.md` |
 | Docker, systemd, nginx, secrets, testing | `references/deployment-and-testing.md` |
 | Anything failing (400/403/409/429, handler never fires) | `references/troubleshooting.md` |
 
@@ -103,6 +105,10 @@ Every bot, every time:
   in-flight updates are not duplicated.
 - **Edit instead of spam**: mutate existing messages via `editMessage*` for
   interactive flows.
+- **Drafts are ephemeral**: `sendMessageDraft` previews expire in ~30 s; finalize
+  with `sendMessage`, or the whole streamed reply disappears.
+- **Mini Apps are not auth**: `tg.initDataUnsafe` is forgeable — verify `hash`
+  (HMAC) or `signature` (Ed25519) on the backend.
 
 ## Step 5 — Verify before handoff
 
