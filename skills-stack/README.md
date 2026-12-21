@@ -10,6 +10,12 @@
 | `agents/` | Определения 4 pi-агентов (Explore, Plan, Reviewer, Agent) |
 | `skills/skill-router/SKILL.md` | Мета-скил автоматической маршрутизации |
 | `skills/telegram-bot-builder/SKILL.md` | Экспертный скил сборки Telegram-ботов (Bot API, aiogram/PTB/Telegraf, вебхуки, лимиты) |
+| `skills/telegram-grammy/SKILL.md` | Telegram-бот на grammY (bot.on/command, middleware, вебхуки, flood-control) |
+| `skills/telegram-node-telegram-bot-api/SKILL.md` | Telegram-бот на node-telegram-bot-api v2 (wire-faithful Api, билдеры, аплоады) |
+| `skills/telegram-bot-i18n/SKILL.md` | Мультиязычный Telegram-бот (@grammyjs/i18n, .ftl, /language) |
+| `skills/telegram-admin-panel/SKILL.md` | Админ-панель бота (роли, /admin-меню, рассылка, статистика) |
+| `skills/telegram-bot-storage/SKILL.md` | Персистентность бота (better-sqlite3, миграции, репозитории) |
+| `skills/telegram-serverless-deploy/SKILL.md` | Деплой бота на serverless/edge (вебхуки) и PM2 |
 | `config/raincode-agents.md` | Глобальная маршрутизация скилов |
 | `config/project-agents.md` | Проектно-специфичная маршрутизация |
 | `install.ps1` | Скрипт полной установки на Windows |
@@ -58,7 +64,7 @@ npm install -g @alibaba-group/open-code-review
 | **alibaba/open-code-review** | 2 | Precision-first code review (~1/9 токенов) |
 | **vectorize-io/hindsight** | 5 | Long-term memory для агентов |
 | **anthropic/financial-services** | ~10 | Skill-creator шаблоны, office-authoring |
-| **custom** | 2 | skill-router (мета-маршрутизатор), telegram-bot-builder (Telegram-боты) |
+| **custom** | 8 | skill-router (мета-маршрутизатор), telegram-bot-builder (Telegram-боты), telegram-grammy, telegram-node-telegram-bot-api, telegram-bot-i18n, telegram-admin-panel, telegram-bot-storage, telegram-serverless-deploy |
 | **Другие** | ~200 | Пустые/неизвестные источники |
 
 ## Pi-агенты

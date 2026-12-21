@@ -22,7 +22,13 @@
   },
   "custom_skills": [
     "skill-router",
-    "telegram-bot-builder"
+    "telegram-bot-builder",
+    "telegram-grammy",
+    "telegram-node-telegram-bot-api",
+    "telegram-bot-i18n",
+    "telegram-admin-panel",
+    "telegram-bot-storage",
+    "telegram-serverless-deploy"
   ],
   "sources": {
     "unknown": {

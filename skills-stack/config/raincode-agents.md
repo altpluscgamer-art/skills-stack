@@ -38,6 +38,12 @@ Spawn a subagent whenever any of these apply:
 | Architecture diagram | `archify` | architecture, diagram, topology, visualize, map |
 | Browser automation / testing | `browser-skill`, `playwright-skill` | browser, automate, test page, fill form, screenshot |
 | Telegram bot / chatbot | `telegram-bot-builder` | telegram, telegram bot, Bot API, BotFather, bot token, aiogram, python-telegram-bot, PTB, telegraf, callback_data, inline keyboard, chatbot, бот |
+| Telegram bot in grammY | `telegram-grammy` | grammy, grammY, Node telegram bot, bot.on, ctx.reply, webhookCallback, bot.api |
+| Telegram bot in node-telegram-bot-api | `telegram-node-telegram-bot-api` | node-telegram-bot-api, yagop, Bot api 1:1, InputFile, InlineKeyboardBuilder, nextAppWebhook |
+| Telegram bot multilingual | `telegram-bot-i18n` | i18n, locales, .ftl, fluent, /language, multilingual, мультиязычный |
+| Telegram bot admin panel | `telegram-admin-panel` | admin panel, /admin, broadcast, moderation, admin allow-list, stats panel |
+| Telegram bot persistence | `telegram-bot-storage` | SQLite, better-sqlite3, migrations, bot database, user sessions in DB |
+| Telegram bot deploy | `telegram-serverless-deploy` | vercel, aws lambda, cloudflare workers, serverless, webhook on edge, PM2, edge deploy |
 | Quality bar / constraints | `constraint-driven-development` | standards, quality bar, constraints, coverage threshold |
 | Performance / web vitals | `web-quality-audit`, `core-web-vitals` | performance, slow, lighthouse, web vitals |
 | Database / migration | `database-migrations`, `postgres-patterns` | migration, schema, database, Prisma |

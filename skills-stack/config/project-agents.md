@@ -33,6 +33,12 @@ The following skills are most relevant to this codebase:
 | `deployment-patterns` | Docker / deployment | Container changes, CI/CD, infra |
 | `docs-writer` | Documentation | README, API docs, ADRs |
 | `telegram-bot-builder` | Telegram bots | Any bot task: BotFather, token, polling/webhook, keyboards, FSM, media, payments |
+| `telegram-grammy` | Telegram bots | grammY bots, Node/TS telegram, webhookCallback, flood-control |
+| `telegram-node-telegram-bot-api` | Telegram bots | node-telegram-bot-api v2, wire-faithful Api, builders, uploads |
+| `telegram-bot-i18n` | Telegram bots | multi-language, .ftl, /language, locales |
+| `telegram-admin-panel` | Telegram bots | admin panel, /admin menu, broadcast, moderation |
+| `telegram-bot-storage` | Telegram bots | SQLite, better-sqlite3, migrations, bot state |
+| `telegram-serverless-deploy` | Telegram bots | Vercel/Lambda/Workers webhook, PM2, edge deploy |
 | `web-quality-audit` | Performance | Slow pages, lighthouse audits |
 
 ## Project-Specific Conventions
