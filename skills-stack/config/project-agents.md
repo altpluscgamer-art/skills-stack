@@ -47,6 +47,9 @@ The following skills are most relevant to this codebase:
 | `observability-and-instrumentation`, `sentry`, `performance-optimization`, `core-web-vitals` | Observability & perf | logs, metrics, alerts, sentry, slow page, LCP, INP, CLS, bundle |
 | `ai-seo`, `hyperframes` | Growth & media | seo, ai search, video, promo, demo, motion |
 | `hyperframes-core`, `hyperframes-cli`, `hyperframes-animation`, `hyperframes-creative`, `hyperframes-keyframes`, `hyperframes-registry`, `hyperframes-studio`, `hyperframes-audio` | Video (hyperframes family) | hyperframes composition, cli, animation, keyframes, registry, render |
+| `stripe-router`, `stripe-billing-context`, `checkout-implementation`, `checkout-conversion`, `stripe-connect`, `usage-based-billing`, `subscription-plan-changes`, `webhook-implementation`, `webhook-reliability`, `stripe-health-dashboard` | Stripe billing & payments | Stripe checkout, subscriptions, Connect, usage-based billing, webhooks, health |
+| `mrr-arr-snapshot`, `revenue-forecasting`, `revenue-recognition`, `churn-analysis`, `cohort-retention`, `upsell-expansion`, `customer-360`, `customer-segmentation`, `customer-portal-setup`, `pricing-experiments`, `pricing-products-audit`, `active-subscriptions-audit`, `invoice-revenue-audit`, `past-due-dunning`, `payment-failure-audit`, `email-dunning-setup`, `financial-reconciliation`, `payout-balance-report`, `dispute-refund-audit`, `coupon-promotion-audit`, `card-funding-risk`, `radar-fraud-rules`, `stripe-security-audit`, `stripe-integration-review`, `tax-compliance` | Stripe metrics & revenue ops | MRR/ARR, churn, cohorts, dunning, disputes, Radar, tax, revenue recognition |
+| `supabase-auth`, `supabase-database`, `supabase-storage`, `supabase-realtime`, `supabase-edge-functions` | Supabase (auth/data/realtime/edge) | Supabase auth, REST, storage, realtime, edge functions |
 | `web-quality-audit` | Performance | Slow pages, lighthouse audits |
 
 ## Project-Specific Conventions

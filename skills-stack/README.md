@@ -15,7 +15,7 @@
 | `skills/telegram-bot-i18n/SKILL.md` | Мультиязычный Telegram-бот (@grammyjs/i18n, .ftl, /language) |
 | `skills/telegram-admin-panel/SKILL.md` | Админ-панель бота (роли, /admin-меню, рассылка, статистика) |
 | `skills/telegram-bot-storage/SKILL.md` | Персистентность бота (better-sqlite3, миграции, репозитории) |
-| `skills/telegram-serverless-deploy/SKILL.md
+| `skills/telegram-serverless-deploy/SKILL.md` | Деплой бота на serverless/edge (вебхуки) и PM2 |
 | `skills/fastapi-patterns/SKILL.md` | FastAPI best practices covering project structure, Pydantic v2 schemas, dependency injection, async handlers, authentica |
 | `skills/api-design/SKILL.md` | REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, an |
 | `skills/postgres-patterns/SKILL.md` | PostgreSQL database patterns for query optimization, schema design, indexing, and security. |
@@ -56,7 +56,47 @@
 | `skills/hyperframes-keyframes/SKILL.md` | > |
 | `skills/hyperframes-registry/SKILL.md` | Search, install, and wire registry blocks and components into HyperFrames compositions. |
 | `skills/hyperframes-studio/SKILL.md` | > |
-| `skills/hyperframes-audio/SKILL.md` | > |` | Деплой бота на serverless/edge (вебхуки) и PM2 |
+| `skills/hyperframes-audio/SKILL.md` | > |
+| `skills/active-subscriptions-audit/SKILL.md` | Audits Stripe subscription counts and status mix — active, trialing, past_due, canceled, paused. Use when the user asks "how many subscribers",… |
+| `skills/card-funding-risk/SKILL.md` | Analyzes Stripe payment method funding types — prepaid, debit, credit, unknown — across active and past_due subscriptions. Use when the user mentions… |
+| `skills/checkout-conversion/SKILL.md` | Analyzes Stripe Checkout sessions — completion rate, abandonment, mode, and subscription signups. Use when the user mentions "checkout conversion",… |
+| `skills/checkout-implementation/SKILL.md` | Implements Stripe payment flows -- Checkout Sessions, Payment Element, subscription signup, and customer reuse. Use when the user wants to "add… |
+| `skills/churn-analysis/SKILL.md` | Analyzes Stripe subscription churn — cancellations, ended subs, voluntary vs involuntary signals, and period-over-period trends. Use when the user… |
+| `skills/cohort-retention/SKILL.md` | Builds subscriber cohort retention and revenue-retention tables grouped by signup month from Stripe data. Use when the user mentions "cohort",… |
+| `skills/coupon-promotion-audit/SKILL.md` | Audits Stripe coupons and promotion codes — active discounts, redemptions, and revenue impact. Use when the user mentions "coupons", "promo codes",… |
+| `skills/customer-360/SKILL.md` | Builds a full profile for a single Stripe customer -- subscriptions, LTV, invoice history, payment health, discounts, and churn risk. Use when the… |
+| `skills/customer-portal-setup/SKILL.md` | Audits and recommends Stripe Customer Portal configuration — payment method updates, cancellation flow, plan changes. Use when the user mentions… |
+| `skills/customer-segmentation/SKILL.md` | Segments the Stripe subscriber base by plan, country, card funding, tenure, or value -- with per-segment MRR and churn. Use when the user mentions… |
+| `skills/dispute-refund-audit/SKILL.md` | Reviews Stripe disputes, chargebacks, and refunds — volume, reasons, and revenue leakage. Use when the user mentions "disputes", "chargebacks",… |
+| `skills/email-dunning-setup/SKILL.md` | Audits payment-failed and dunning email flows — Stripe built-in emails vs custom webhook emails. Use when the user asks "payment failed email",… |
+| `skills/financial-reconciliation/SKILL.md` | Reconciles Stripe payouts to bank deposits and breaks down balance transactions -- gross, fees, refunds, net. Use when the user mentions… |
+| `skills/invoice-revenue-audit/SKILL.md` | Reviews Stripe invoices — paid, open, uncollectible, revenue by period, and subscription billing health. Use when the user asks about "invoices",… |
+| `skills/mrr-arr-snapshot/SKILL.md` | Computes current MRR, ARR, and revenue breakdown from active Stripe subscriptions — by plan, interval, and currency. Use when the user asks "what is… |
+| `skills/past-due-dunning/SKILL.md` | Investigates past_due and unpaid Stripe subscriptions — failed invoice attempts, MRR at risk, and dunning/retry status. Use when the user mentions… |
+| `skills/payment-failure-audit/SKILL.md` | Audits failed Stripe payments — declined charges, PaymentIntents, invoice failures, decline codes, and failure rates. Use when the user asks "how… |
+| `skills/payout-balance-report/SKILL.md` | Reports Stripe balance, available/pending funds, payouts, and cash flow. Use when the user asks "Stripe balance", "payouts", "how much money in… |
+| `skills/pricing-experiments/SKILL.md` | Designs Stripe pricing A/B tests, price increases, grandfathering, and elasticity analysis. Use when the user mentions "price test", "raise prices",… |
+| `skills/pricing-products-audit/SKILL.md` | Maps Stripe products and prices — plans, intervals, amounts, active vs archived, and which prices appear on live subscriptions. Use when the user… |
+| `skills/radar-fraud-rules/SKILL.md` | Designs and audits Stripe Radar fraud rules — block prepaid, 3DS, risk levels, lists, and decline patterns. Use when the user mentions "Radar",… |
+| `skills/revenue-forecasting/SKILL.md` | Projects future MRR, ARR, and revenue run-rate from current Stripe subscription trends, new-sub velocity, and churn. Use when the user asks "revenue… |
+| `skills/revenue-recognition/SKILL.md` | Explains and computes deferred revenue, recognized revenue, and MRR-vs-cash differences from Stripe data for accounting. Use when the user mentions… |
+| `skills/stripe-billing-context/SKILL.md` | Creates or updates a stripe-billing-context.md with business model, Stripe account, products/prices, webhook endpoints, email flows, and KPI targets.… |
+| `skills/stripe-connect/SKILL.md` | Guides Stripe Connect for marketplaces/platforms -- connected accounts, payouts to sellers, application fees, and onboarding. Use when the user… |
+| `skills/stripe-health-dashboard/SKILL.md` | Full Stripe billing health check — MRR, subs, churn signals, past due, failures, disputes, and top actions. Use for "Stripe health", "billing… |
+| `skills/stripe-integration-review/SKILL.md` | Reviews Stripe integration code for correctness -- idempotency, error handling, API version pinning, webhook signature checks, and race conditions.… |
+| `skills/stripe-router/SKILL.md` | Single entry point that routes any Stripe billing, subscription, MRR, churn, payment failure, dunning, Radar fraud, checkout, invoice, payout,… |
+| `skills/stripe-security-audit/SKILL.md` | Audits Stripe security posture -- API key hygiene, restricted keys, secret leakage, PCI scope, and webhook signature verification. Use when the user… |
+| `skills/subscription-plan-changes/SKILL.md` | Analyzes subscription upgrades, downgrades, prorations, and plan migrations in Stripe. Use when the user mentions "upgrade", "downgrade", "plan… |
+| `skills/tax-compliance/SKILL.md` | Audits Stripe Tax configuration, tax collected, nexus/registration coverage, and VAT/GST/sales-tax handling. Use when the user mentions "Stripe Tax",… |
+| `skills/upsell-expansion/SKILL.md` | Finds expansion revenue opportunities in Stripe -- add-ons, seat upgrades, plan upgrades, and net revenue retention (NRR). Use when the user mentions… |
+| `skills/usage-based-billing/SKILL.md` | Designs and audits usage-based/metered Stripe billing -- meters, usage records, tiered pricing, and credit burn-down. Use when the user mentions… |
+| `skills/webhook-implementation/SKILL.md` | Implements or fixes Stripe webhook handlers -- signature verification, event routing, idempotency, and retry-safe processing. Use when the user wants… |
+| `skills/webhook-reliability/SKILL.md` | Audits Stripe webhook delivery health — failed events, missing handlers, and idempotency risks. Use when the user mentions "webhooks", "stripe… |
+| `skills/supabase-auth/SKILL.md` | Manage authentication and user operations in Supabase. Use for sign up, sign in, sign out, password resets, and user management. |
+| `skills/supabase-database/SKILL.md` | Perform database operations (CRUD) on Supabase tables using the REST API. Use for querying, inserting, updating, and deleting data in your Supabase… |
+| `skills/supabase-edge-functions/SKILL.md` | Deploy and manage Supabase Edge Functions. Use for invoking serverless functions, deploying new functions, and managing function deployments. |
+| `skills/supabase-realtime/SKILL.md` | Subscribe to realtime changes in Supabase using WebSocket connections. Use for listening to database changes, presence tracking, and broadcast… |
+| `skills/supabase-storage/SKILL.md` | Manage file storage operations in Supabase Storage. Use for uploading, downloading, listing, and deleting files in buckets. |
 | `config/raincode-agents.md` | Глобальная маршрутизация скилов |
 | `config/project-agents.md` | Проектно-специфичная маршрутизация |
 | `install.ps1` | Скрипт полной установки на Windows |
@@ -105,7 +145,7 @@ npm install -g @alibaba-group/open-code-review
 | **alibaba/open-code-review** | 2 | Precision-first code review (~1/9 токенов) |
 | **vectorize-io/hindsight** | 5 | Long-term memory для агентов |
 | **anthropic/financial-services** | ~10 | Skill-creator шаблоны, office-authoring |
-| **custom** | 49 | skill-router (мета-маршрутизатор), telegram-bot-builder (Telegram-боты), telegram-grammy, telegram-node-telegram-bot-api, telegram-bot-i18n, telegram-admin-panel, telegram-bot-storage, telegram-serverless-deploy, fastapi-patterns, api-design, postgres-patterns, database-migrations, redis-patterns, prisma-patterns, frontend-patterns, react-patterns, nextjs-turbopack, frontend-ui-engineering, frontend-blueprint, tdd-workflow, python-testing, react-testing, e2e-testing, playwright-skill, reviewer, code-review, constraint-driven-development, security-review, security-audit, deployment-patterns, docker-patterns, kubernetes-patterns, vercel-deploy, cloudflare-deploy, ci-cd-and-automation, observability-and-instrumentation, sentry, performance-optimization, core-web-vitals, ai-seo, hyperframes, hyperframes-core, hyperframes-cli, hyperframes-animation, hyperframes-creative, hyperframes-keyframes, hyperframes-registry, hyperframes-studio, hyperframes-audio |
+| **custom** | 89 | skill-router (мета-маршрутизатор), telegram-bot-builder (Telegram-боты), telegram-grammy, telegram-node-telegram-bot-api, telegram-bot-i18n, telegram-admin-panel, telegram-bot-storage, telegram-serverless-deploy, fastapi-patterns, api-design, postgres-patterns, database-migrations, redis-patterns, prisma-patterns, frontend-patterns, react-patterns, nextjs-turbopack, frontend-ui-engineering, frontend-blueprint, tdd-workflow, python-testing, react-testing, e2e-testing, playwright-skill, reviewer, code-review, constraint-driven-development, security-review, security-audit, deployment-patterns, docker-patterns, kubernetes-patterns, vercel-deploy, cloudflare-deploy, ci-cd-and-automation, observability-and-instrumentation, sentry, performance-optimization, core-web-vitals, ai-seo, hyperframes, hyperframes-core, hyperframes-cli, hyperframes-animation, hyperframes-creative, hyperframes-keyframes, hyperframes-registry, hyperframes-studio, hyperframes-audio, active-subscriptions-audit, card-funding-risk, checkout-conversion, checkout-implementation, churn-analysis, cohort-retention, coupon-promotion-audit, customer-360, customer-portal-setup, customer-segmentation, dispute-refund-audit, email-dunning-setup, financial-reconciliation, invoice-revenue-audit, mrr-arr-snapshot, past-due-dunning, payment-failure-audit, payout-balance-report, pricing-experiments, pricing-products-audit, radar-fraud-rules, revenue-forecasting, revenue-recognition, stripe-billing-context, stripe-connect, stripe-health-dashboard, stripe-integration-review, stripe-router, stripe-security-audit, subscription-plan-changes, tax-compliance, upsell-expansion, usage-based-billing, webhook-implementation, webhook-reliability, supabase-auth, supabase-database, supabase-edge-functions, supabase-realtime, supabase-storage |
 | **Другие** | ~200 | Пустые/неизвестные источники |
 
 ## Pi-агенты

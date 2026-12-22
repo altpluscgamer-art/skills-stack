@@ -25,6 +25,7 @@ the package source.
 - [Middleware & error handling](#middleware--error-handling)
 - [Sessions (per-chat state)](#sessions-per-chat-state)
 - [Keyboards & formatting](#keyboards--formatting)
+- [Inline menus — pagination & select (reference)](references/grammy-inline-menu.md)
 - [Long polling vs webhooks](#long-polling-vs-webhooks)
 - [Flood control](#flood-control)
 - [Pitfalls / gotchas](#pitfalls--gotchas)
@@ -146,6 +147,15 @@ await ctx.reply("Pick one", {
 - Reply keyboards: `{ reply_keyboard: [[{ text: "Yes" }]], resize_keyboard: true }`.
 - Rich text: pass `entities` (computed via `parse_mode` or the `parse-mode`
   plugin) instead of hand-escaping.
+
+### Inline menus — pagination, select, submenus
+
+For tree-shaped inline menus with **pagination rows** (`◀ ▶`), **select/toggle**
+rows, and nested submenus, use the `grammy-inline-menu` plugin (v9.3.0) — it
+replaces hand-rolled pagination keyboards. See
+[`references/grammy-inline-menu.md`](references/grammy-inline-menu.md) for the
+API (`MenuTemplate`/`MenuMiddleware`, `pagination`, `select`, `submenu`) and
+its pitfalls.
 
 ## Long polling vs webhooks
 
