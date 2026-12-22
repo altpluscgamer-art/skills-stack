@@ -15,7 +15,48 @@
 | `skills/telegram-bot-i18n/SKILL.md` | Мультиязычный Telegram-бот (@grammyjs/i18n, .ftl, /language) |
 | `skills/telegram-admin-panel/SKILL.md` | Админ-панель бота (роли, /admin-меню, рассылка, статистика) |
 | `skills/telegram-bot-storage/SKILL.md` | Персистентность бота (better-sqlite3, миграции, репозитории) |
-| `skills/telegram-serverless-deploy/SKILL.md` | Деплой бота на serverless/edge (вебхуки) и PM2 |
+| `skills/telegram-serverless-deploy/SKILL.md
+| `skills/fastapi-patterns/SKILL.md` | FastAPI best practices covering project structure, Pydantic v2 schemas, dependency injection, async handlers, authentica |
+| `skills/api-design/SKILL.md` | REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, an |
+| `skills/postgres-patterns/SKILL.md` | PostgreSQL database patterns for query optimization, schema design, indexing, and security. |
+| `skills/database-migrations/SKILL.md` | Database migration best practices for schema changes, data migrations, rollbacks, and zero-downtime deployments across P |
+| `skills/redis-patterns/SKILL.md` | Redis data structure patterns, caching strategies, distributed locks, rate limiting, pub/sub, and connection management  |
+| `skills/prisma-patterns/SKILL.md` | Prisma ORM patterns for TypeScript backends — schema design, query optimization, transactions, pagination, and critical  |
+| `skills/frontend-patterns/SKILL.md` | Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices. |
+| `skills/react-patterns/SKILL.md` | React 18/19 patterns including hooks discipline, server/client component boundaries, Suspense + error boundaries, form a |
+| `skills/nextjs-turbopack/SKILL.md` | Next.js 16+ and Turbopack — incremental bundling, FS caching, dev speed, and when to use Turbopack vs webpack. |
+| `skills/frontend-ui-engineering/SKILL.md` | Builds production-quality, accessible, responsive user-facing UIs. |
+| `skills/frontend-blueprint/SKILL.md` | AI frontend specialist and design consultant that guides users through a structured discovery process before generating  |
+| `skills/tdd-workflow/SKILL.md` | Use this skill when writing new features, fixing bugs, or refactoring code. |
+| `skills/python-testing/SKILL.md` | Python testing strategies using pytest, TDD methodology, fixtures, mocking, parametrization, and coverage requirements. |
+| `skills/react-testing/SKILL.md` | React component testing with React Testing Library, Vitest/Jest, MSW for network mocking, accessibility assertions with  |
+| `skills/e2e-testing/SKILL.md` | Playwright E2E testing patterns, Page Object Model, configuration, CI/CD integration, artifact management, and flaky tes |
+| `skills/playwright-skill/SKILL.md` | Complete browser automation with Playwright. |
+| `skills/reviewer/SKILL.md` | Code review specialist. |
+| `skills/code-review/SKILL.md` | Review changed code against project standards. |
+| `skills/constraint-driven-development/SKILL.md` | Establishes a project's quality bar as a written contract and stops agents quietly lowering it. |
+| `skills/security-review/SKILL.md` | Use this skill when adding authentication, handling user input, working with secrets, creating API endpoints, or impleme |
+| `skills/security-audit/SKILL.md` | Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. |
+| `skills/deployment-patterns/SKILL.md` | Deployment workflows, CI/CD pipeline patterns, Docker containerization, health checks, rollback strategies, and producti |
+| `skills/docker-patterns/SKILL.md` | Docker and Docker Compose patterns for local development, hardened CLI installer harnesses, container security, networki |
+| `skills/kubernetes-patterns/SKILL.md` | Kubernetes workload patterns, resource management, RBAC, probes, autoscaling, ConfigMap/Secret handling, and kubectl deb |
+| `skills/vercel-deploy/SKILL.md` | Deploy applications and websites to Vercel. |
+| `skills/cloudflare-deploy/SKILL.md` | Deploy applications and infrastructure to Cloudflare using Workers, Pages, and related platform services. |
+| `skills/ci-cd-and-automation/SKILL.md` | Automates CI/CD pipeline setup. |
+| `skills/observability-and-instrumentation/SKILL.md` | Instruments code so production behavior is visible and diagnosable. |
+| `skills/sentry/SKILL.md` | Inspect Sentry issues, summarize production errors, and pull health data via the Sentry API (read-only). |
+| `skills/performance-optimization/SKILL.md` | Optimizes application performance across frontend, backend, queries, and databases. |
+| `skills/core-web-vitals/SKILL.md` | Optimize Core Web Vitals (LCP, INP, CLS) for better page experience and search ranking. |
+| `skills/ai-seo/SKILL.md` | "When the user wants to build programmatic SEO with AI, create competitor alternative pages, optimize for AI Overviews,  |
+| `skills/hyperframes/SKILL.md` | > |
+| `skills/hyperframes-core/SKILL.md` | The HyperFrames composition contract — build one renderable project. |
+| `skills/hyperframes-cli/SKILL.md` | > |
+| `skills/hyperframes-animation/SKILL.md` | "All animation knowledge for HyperFrames — atomic motion rules, multi-phase scene blueprints, scene transitions, broader |
+| `skills/hyperframes-creative/SKILL.md` | Non-animation creative direction for HyperFrames videos. |
+| `skills/hyperframes-keyframes/SKILL.md` | > |
+| `skills/hyperframes-registry/SKILL.md` | Search, install, and wire registry blocks and components into HyperFrames compositions. |
+| `skills/hyperframes-studio/SKILL.md` | > |
+| `skills/hyperframes-audio/SKILL.md` | > |` | Деплой бота на serverless/edge (вебхуки) и PM2 |
 | `config/raincode-agents.md` | Глобальная маршрутизация скилов |
 | `config/project-agents.md` | Проектно-специфичная маршрутизация |
 | `install.ps1` | Скрипт полной установки на Windows |
@@ -64,7 +105,7 @@ npm install -g @alibaba-group/open-code-review
 | **alibaba/open-code-review** | 2 | Precision-first code review (~1/9 токенов) |
 | **vectorize-io/hindsight** | 5 | Long-term memory для агентов |
 | **anthropic/financial-services** | ~10 | Skill-creator шаблоны, office-authoring |
-| **custom** | 8 | skill-router (мета-маршрутизатор), telegram-bot-builder (Telegram-боты), telegram-grammy, telegram-node-telegram-bot-api, telegram-bot-i18n, telegram-admin-panel, telegram-bot-storage, telegram-serverless-deploy |
+| **custom** | 49 | skill-router (мета-маршрутизатор), telegram-bot-builder (Telegram-боты), telegram-grammy, telegram-node-telegram-bot-api, telegram-bot-i18n, telegram-admin-panel, telegram-bot-storage, telegram-serverless-deploy, fastapi-patterns, api-design, postgres-patterns, database-migrations, redis-patterns, prisma-patterns, frontend-patterns, react-patterns, nextjs-turbopack, frontend-ui-engineering, frontend-blueprint, tdd-workflow, python-testing, react-testing, e2e-testing, playwright-skill, reviewer, code-review, constraint-driven-development, security-review, security-audit, deployment-patterns, docker-patterns, kubernetes-patterns, vercel-deploy, cloudflare-deploy, ci-cd-and-automation, observability-and-instrumentation, sentry, performance-optimization, core-web-vitals, ai-seo, hyperframes, hyperframes-core, hyperframes-cli, hyperframes-animation, hyperframes-creative, hyperframes-keyframes, hyperframes-registry, hyperframes-studio, hyperframes-audio |
 | **Другие** | ~200 | Пустые/неизвестные источники |
 
 ## Pi-агенты

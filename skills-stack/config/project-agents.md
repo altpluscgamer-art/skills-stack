@@ -39,6 +39,14 @@ The following skills are most relevant to this codebase:
 | `telegram-admin-panel` | Telegram bots | admin panel, /admin menu, broadcast, moderation |
 | `telegram-bot-storage` | Telegram bots | SQLite, better-sqlite3, migrations, bot state |
 | `telegram-serverless-deploy` | Telegram bots | Vercel/Lambda/Workers webhook, PM2, edge deploy |
+| `fastapi-patterns`, `api-design`, `postgres-patterns`, `database-migrations`, `redis-patterns`, `prisma-patterns` | SaaS backend & data | fastapi, REST API, pydantic, postgres, redis, migrations, prisma, ORM, index, rate limit |
+| `frontend-patterns`, `react-patterns`, `nextjs-turbopack`, `frontend-ui-engineering`, `frontend-blueprint` | SaaS frontend | next.js, react, app router, turbopack, UI, design system, component, state |
+| `tdd-workflow`, `python-testing`, `react-testing`, `e2e-testing`, `playwright-skill`, `reviewer`, `code-review`, `constraint-driven-development` | Testing & quality | tdd, pytest, react testing, e2e, playwright, code review, quality bar, constraints |
+| `security-review`, `security-audit` | Security | auth, secrets, PII, vulnerabilities, OWASP, pen test, security audit |
+| `deployment-patterns`, `docker-patterns`, `kubernetes-patterns`, `vercel-deploy`, `cloudflare-deploy`, `ci-cd-and-automation` | Deploy & infra | deploy, docker, kubernetes, vercel, cloudflare, CI/CD, pipeline, prod |
+| `observability-and-instrumentation`, `sentry`, `performance-optimization`, `core-web-vitals` | Observability & perf | logs, metrics, alerts, sentry, slow page, LCP, INP, CLS, bundle |
+| `ai-seo`, `hyperframes` | Growth & media | seo, ai search, video, promo, demo, motion |
+| `hyperframes-core`, `hyperframes-cli`, `hyperframes-animation`, `hyperframes-creative`, `hyperframes-keyframes`, `hyperframes-registry`, `hyperframes-studio`, `hyperframes-audio` | Video (hyperframes family) | hyperframes composition, cli, animation, keyframes, registry, render |
 | `web-quality-audit` | Performance | Slow pages, lighthouse audits |
 
 ## Project-Specific Conventions

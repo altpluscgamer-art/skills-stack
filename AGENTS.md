@@ -44,6 +44,14 @@ The following skills are most relevant to this codebase:
 | `telegram-admin-panel` | Telegram bots | Admin panel — /admin, role gate, broadcast, stats |
 | `telegram-bot-storage` | Telegram bots | Persistence — better-sqlite3, migrations, repositories |
 | `telegram-serverless-deploy` | Telegram bots | Deploy — Vercel/Lambda/Workers webhooks, PM2 |
+| `fastapi-patterns`, `api-design`, `postgres-patterns`, `database-migrations`, `redis-patterns`, `prisma-patterns` | SaaS backend & data | fastapi, REST API, pydantic, postgres, redis, migrations, prisma, ORM, index, rate limit |
+| `frontend-patterns`, `react-patterns`, `nextjs-turbopack`, `frontend-ui-engineering`, `frontend-blueprint` | SaaS frontend | next.js, react, app router, turbopack, UI, design system, component, state |
+| `tdd-workflow`, `python-testing`, `react-testing`, `e2e-testing`, `playwright-skill`, `reviewer`, `code-review`, `constraint-driven-development` | Testing & quality | tdd, pytest, react testing, e2e, playwright, code review, quality bar, constraints |
+| `security-review`, `security-audit` | Security | auth, secrets, PII, vulnerabilities, OWASP, pen test, security audit |
+| `deployment-patterns`, `docker-patterns`, `kubernetes-patterns`, `vercel-deploy`, `cloudflare-deploy`, `ci-cd-and-automation` | Deploy & infra | deploy, docker, kubernetes, vercel, cloudflare, CI/CD, pipeline, prod |
+| `observability-and-instrumentation`, `sentry`, `performance-optimization`, `core-web-vitals` | Observability & perf | logs, metrics, alerts, sentry, slow page, LCP, INP, CLS, bundle |
+| `ai-seo`, `hyperframes` | Growth & media | seo, ai search, video, promo, demo, motion |
+| `hyperframes-core`, `hyperframes-cli`, `hyperframes-animation`, `hyperframes-creative`, `hyperframes-keyframes`, `hyperframes-registry`, `hyperframes-studio`, `hyperframes-audio` | Video (hyperframes family) | hyperframes composition, cli, animation, keyframes, registry, render |
 | `hyperframes` | HTML → video generation | Create product demo videos, animated presentations, data visualization clips from HTML/CSS |
 | `openshell-cli` | Agent security sandbox | Run agent operations in isolated sandbox with kernel-level policy enforcement (NVIDIA) |
 | `context-mode` | Context-window optimizer (MCP) | When tool output is huge (logs, diffs, dirs) — prefer `ctx_execute`/`ctx_index`+`ctx_search` over raw Read/grep |

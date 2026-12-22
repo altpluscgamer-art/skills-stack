@@ -44,6 +44,14 @@ Spawn a subagent whenever any of these apply:
 | Telegram bot admin panel | `telegram-admin-panel` | admin panel, /admin, broadcast, moderation, admin allow-list, stats panel |
 | Telegram bot persistence | `telegram-bot-storage` | SQLite, better-sqlite3, migrations, bot database, user sessions in DB |
 | Telegram bot deploy | `telegram-serverless-deploy` | vercel, aws lambda, cloudflare workers, serverless, webhook on edge, PM2, edge deploy |
+| SaaS backend (FastAPI/DB) | `fastapi-patterns`, `api-design`, `postgres-patterns`, `database-migrations`, `redis-patterns`, `prisma-patterns` | fastapi, REST API, pydantic, postgres, redis, migrations, prisma, ORM, index, rate limit |
+| SaaS frontend (Next.js/React) | `frontend-patterns`, `react-patterns`, `nextjs-turbopack`, `frontend-ui-engineering`, `frontend-blueprint` | next.js, react, app router, turbopack, UI, design system, component, state |
+| Testing & quality gates | `tdd-workflow`, `python-testing`, `react-testing`, `e2e-testing`, `playwright-skill`, `reviewer`, `code-review`, `constraint-driven-development` | tdd, pytest, react testing, e2e, playwright, code review, quality bar, constraints |
+| Security review / audit | `security-review`, `security-audit` | auth, secrets, PII, vulnerabilities, OWASP, pen test, security audit |
+| Deployment & infra | `deployment-patterns`, `docker-patterns`, `kubernetes-patterns`, `vercel-deploy`, `cloudflare-deploy`, `ci-cd-and-automation` | deploy, docker, kubernetes, vercel, cloudflare, CI/CD, pipeline, prod |
+| Observability & performance | `observability-and-instrumentation`, `sentry`, `performance-optimization`, `core-web-vitals` | logs, metrics, alerts, sentry, slow page, LCP, INP, CLS, bundle |
+| Growth & media | `ai-seo`, `hyperframes` | seo, ai search, video, promo, demo, motion |
+| Video framework (hyperframes) | `hyperframes-core`, `hyperframes-cli`, `hyperframes-animation`, `hyperframes-creative`, `hyperframes-keyframes`, `hyperframes-registry`, `hyperframes-studio`, `hyperframes-audio` | hyperframes composition, cli, animation, keyframes, registry, render |
 | Quality bar / constraints | `constraint-driven-development` | standards, quality bar, constraints, coverage threshold |
 | Performance / web vitals | `web-quality-audit`, `core-web-vitals` | performance, slow, lighthouse, web vitals |
 | Database / migration | `database-migrations`, `postgres-patterns` | migration, schema, database, Prisma |
