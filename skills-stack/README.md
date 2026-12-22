@@ -7,7 +7,7 @@
 | Файл / папка | Назначение |
 |-------------|-----------|
 | `manifest.json` | Полный каталог всех 493+ скилов с источниками и описаниями |
-| `agents/` | Определения 4 pi-агентов (Explore, Plan, Reviewer, Agent) |
+| `agents/` | Определения 30 pi-агентов: 4 ядра (Explore, Plan, Reviewer, Agent) + 26 готовых из davila7/wshobson (research, backend/DB, quality/security/observability, video/OCR/MCP/payments) |
 | `skills/skill-router/SKILL.md` | Мета-скил автоматической маршрутизации |
 | `skills/telegram-bot-builder/SKILL.md` | Экспертный скил сборки Telegram-ботов (Bot API, aiogram/PTB/Telegraf, вебхуки, лимиты) |
 | `skills/telegram-grammy/SKILL.md` | Telegram-бот на grammY (bot.on/command, middleware, вебхуки, flood-control) |
@@ -141,6 +141,19 @@
 | `install.ps1` | Скрипт полной установки на Windows |
 | `install.sh` | Скрипт установки на Linux/macOS |
 | `README.md` | Этот файл |
+
+## Агенты
+
+В `agents/` — 30 pi-агентов (frontmatter `display_name` / `tools` / `pi_web_managed`). 4 ядра идут с базой, ещё 26 — готовые агенты, сконвертированные из `davila7/claude-code-templates` (424 агента) и `wshobson/agents` (199 агентов, есть Pi-адаптер).
+
+| Группа | Агенты |
+|--------|--------|
+| Research & Data (5) | `research-orchestrator`, `multi-source-searcher`, `fact-checker`, `report-generator`, `data-researcher` |
+| Backend & DB (7) | `fastapi-pro`, `python-pro`, `backend-architect`, `backend-developer`, `postgres-pro`, `supabase-schema-architect`, `schema-migration-specialist` |
+| Quality / Security / Observability (6) | `tdd-orchestrator`, `test-automator`, `security-auditor`, `threat-modeling-expert`, `observability-engineer`, `performance-engineer` |
+| Video / OCR / MCP / Payments / Frontend (8) | `video-editor`, `audio-mixer`, `document-structure-analyzer`, `ocr-quality-assurance`, `mcp-developer`, `mcp-server-architect`, `payment-integration`, `frontend-developer` |
+
+Конвертация: `name`→`display_name`; инструменты Claude→Pi (`Read`→`read`, `Bash`→`bash`, `Glob`→`find`, `Task`→`subagent`, `TodoWrite`→`todo`, `WebFetch`→`web_fetch`); `model` убран (модель выбирает pi); шум `<example>`/`<commentary>` вычищен; тела ≤ ~6 КБ ради экономии контекста. Синк в `~/.raincode/agents/`.
 
 ## Воспроизведение на новом провайдере
 

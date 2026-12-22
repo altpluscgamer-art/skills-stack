@@ -134,6 +134,14 @@ If a request is ambiguous between two video skills, **do not guess** — pick
 - Vendor MCP (FactSet/Daloopa) stripped; swap in local skills (`gl-recon`, `kyc-rules`, `earnings-analysis`, `competitive-analysis`, `xlsx-author`)
 - Skill: `financial-orchestration` documents the topology + mapping
 
+### Ready-Made Subagents (converted from davila7/wshobson)
+- 26 ready-made agents converted to Pi format (`display_name` / `tools` / `pi_web_managed`) from `davila7/claude-code-templates` (424 agents) and `wshobson/agents` (199 agents, has a Pi adapter). Stored in `skills-stack/agents/`, synced to `~/.raincode/agents/`.
+- **Research & Data (5)**: `research-orchestrator`, `multi-source-searcher`, `fact-checker`, `report-generator`, `data-researcher`
+- **Backend & DB (7)**: `fastapi-pro`, `python-pro`, `backend-architect`, `backend-developer`, `postgres-pro`, `supabase-schema-architect`, `schema-migration-specialist`
+- **Quality / Security / Observability (6)**: `tdd-orchestrator`, `test-automator`, `security-auditor`, `threat-modeling-expert`, `observability-engineer`, `performance-engineer`
+- **Video / OCR / MCP / Payments / Frontend (8)**: `video-editor`, `audio-mixer`, `document-structure-analyzer`, `ocr-quality-assurance`, `mcp-developer`, `mcp-server-architect`, `payment-integration`, `frontend-developer`
+- Conversion notes: `name`→`display_name`; Claude tools→Pi (`Read`→`read`, `Bash`→`bash`, `Glob`→`find`, `Task`→`subagent`, `TodoWrite`→`todo`, `WebFetch`→`web_fetch`); `model` dropped (Pi selects); `<example>`/`<commentary>` noise stripped; bodies capped ~6 KB to keep context light.
+
 ## Skill Conflict Resolution
 
 Several installed skills share trigger phrases and will all activate on the same
