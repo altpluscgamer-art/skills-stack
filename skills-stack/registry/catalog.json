@@ -1,21 +1,23 @@
 {
- "version": "1.0",
+ "version": "2.0",
  "updated": "",
+ "counts": {
+  "agents_rows": 628,
+  "skills_rows": 1231,
+  "agents_in_git": 84,
+  "agents_in_runtime": 94,
+  "skills_in_git": 128,
+  "skills_in_runtime": 606
+ },
  "sources": {
   "davila7": {
-   "repo": "https://github.com/davila7/claude-code-templates",
-   "agents": 424,
-   "skills": 917
+   "repo": "https://github.com/davila7/claude-code-templates"
   },
   "wshobson": {
-   "repo": "https://github.com/wshobson/agents",
-   "agents": 199,
-   "skills": 186
+   "repo": "https://github.com/wshobson/agents"
   },
   "base": {
-   "repo": "C:/script/tender/skills-stack",
-   "agents": 84,
-   "skills": 128
+   "repo": "https://github.com/altpluscgamer-art/skills-stack"
   }
  },
  "agents": [
@@ -4935,7 +4937,7 @@
    "source": "base",
    "category": "core",
    "name": "Explore",
-   "desc": ">- Fast codebase exploration agent (read-only). USE PROACTIVELY for any question about how code works, where something is defined, or which files are involved —",
+   "desc": "",
    "url": "",
    "installed": true
   },
@@ -4943,7 +4945,7 @@
    "source": "base",
    "category": "core",
    "name": "Plan",
-   "desc": ">- Software architect for implementation planning (read-only). USE PROACTIVELY before any non-trivial implementation — new features, refactors, or changes with ",
+   "desc": "",
    "url": "",
    "installed": true
   },
@@ -4951,7 +4953,7 @@
    "source": "base",
    "category": "core",
    "name": "Reviewer",
-   "desc": ">- Code review specialist. USE for git/patch review requests and the Git Review workflow. Read-only. Report only bugs introduced by the patch with P0–P3 priorit",
+   "desc": "",
    "url": "",
    "installed": true
   },
@@ -4959,9 +4961,99 @@
    "source": "base",
    "category": "core",
    "name": "general-purpose",
-   "desc": ">- General-purpose agent for complex, multi-step tasks. USE PROACTIVELY: if a task involves reading or editing 3+ files, multi-step refactors, new features, or ",
+   "desc": "",
    "url": "",
    "installed": true
+  },
+  {
+   "source": "base",
+   "category": "fintech-runtime",
+   "name": "fin-earnings-reviewer",
+   "desc": "",
+   "url": "",
+   "installed": true,
+   "runtime_only": true
+  },
+  {
+   "source": "base",
+   "category": "fintech-runtime",
+   "name": "fin-gl-reconciler",
+   "desc": "",
+   "url": "",
+   "installed": true,
+   "runtime_only": true
+  },
+  {
+   "source": "base",
+   "category": "fintech-runtime",
+   "name": "fin-kyc-screener",
+   "desc": "",
+   "url": "",
+   "installed": true,
+   "runtime_only": true
+  },
+  {
+   "source": "base",
+   "category": "fintech-runtime",
+   "name": "fin-market-researcher",
+   "desc": "",
+   "url": "",
+   "installed": true,
+   "runtime_only": true
+  },
+  {
+   "source": "base",
+   "category": "fintech-runtime",
+   "name": "fin-meeting-prep-agent",
+   "desc": "",
+   "url": "",
+   "installed": true,
+   "runtime_only": true
+  },
+  {
+   "source": "base",
+   "category": "fintech-runtime",
+   "name": "fin-model-builder",
+   "desc": "",
+   "url": "",
+   "installed": true,
+   "runtime_only": true
+  },
+  {
+   "source": "base",
+   "category": "fintech-runtime",
+   "name": "fin-month-end-closer",
+   "desc": "",
+   "url": "",
+   "installed": true,
+   "runtime_only": true
+  },
+  {
+   "source": "base",
+   "category": "fintech-runtime",
+   "name": "fin-pitch-agent",
+   "desc": "",
+   "url": "",
+   "installed": true,
+   "runtime_only": true
+  },
+  {
+   "source": "base",
+   "category": "fintech-runtime",
+   "name": "fin-statement-auditor",
+   "desc": "",
+   "url": "",
+   "installed": true,
+   "runtime_only": true
+  },
+  {
+   "source": "base",
+   "category": "fintech-runtime",
+   "name": "fin-valuation-reviewer",
+   "desc": "",
+   "url": "",
+   "installed": true,
+   "runtime_only": true
   }
  ],
  "skills": [
@@ -12697,49 +12789,49 @@
    "source": "base",
    "category": "base",
    "name": "ai-seo",
-   "desc": "When the user wants to build programmatic SEO with AI, create competitor alternative pages, optimize for AI Overviews, or scale content production. Also use when the user",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "api-design",
-   "desc": "REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, and rate limiting for production APIs. Use when desi",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "api-design-principles",
-   "desc": "Master REST and GraphQL API design principles to build intuitive, scalable, and maintainable APIs that delight developers. Use when designing new APIs, reviewing API spec",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "architecture-patterns",
-   "desc": "Implement proven backend architecture patterns including Clean Architecture, Hexagonal Architecture, and Domain-Driven Design. Use this skill when designing clean archite",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "async-python-patterns",
-   "desc": "Master Python asyncio, concurrent programming, and async/await patterns for high-performance applications. Use when building async APIs, concurrent systems, or I/O-bound ",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "attack-tree-construction",
-   "desc": "Build comprehensive attack trees to visualize threat paths. Use when mapping attack scenarios, identifying defense gaps, or communicating security risks to stakeholders.",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "billing-automation",
-   "desc": "Build automated billing systems for recurring payments, invoicing, subscription lifecycle, and dunning management. Use when implementing subscription billing, automating ",
+   "desc": "",
    "installed": true
   },
   {
@@ -12774,21 +12866,21 @@
    "source": "base",
    "category": "base",
    "name": "ci-cd-and-automation",
-   "desc": "Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "cloudflare-deploy",
-   "desc": "Deploy applications and infrastructure to Cloudflare using Workers, Pages, and related platform services. Use when the user asks to deploy, host, publish, or set up a pro",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "code-review",
-   "desc": "Review changed code against project standards. Checks for missing tests, dead code, type safety, lint issues, and coding conventions. Run after completing any implementat",
+   "desc": "",
    "installed": true
   },
   {
@@ -12823,7 +12915,7 @@
    "source": "base",
    "category": "base",
    "name": "cqrs-implementation",
-   "desc": "Implement Command Query Responsibility Segregation for scalable architectures. Use when separating read and write models, optimizing query performance, or building event-",
+   "desc": "",
    "installed": true
   },
   {
@@ -12851,14 +12943,14 @@
    "source": "base",
    "category": "base",
    "name": "database-migrations",
-   "desc": "Database migration best practices for schema changes, data migrations, rollbacks, and zero-downtime deployments across PostgreSQL, MySQL, and common ORMs (Prisma, Drizzle",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "deployment-patterns",
-   "desc": "Deployment workflows, CI/CD pipeline patterns, Docker containerization, health checks, rollback strategies, and production readiness checklists for web applications. Use ",
+   "desc": "",
    "installed": true
   },
   {
@@ -12872,21 +12964,21 @@
    "source": "base",
    "category": "base",
    "name": "distributed-tracing",
-   "desc": "Implement distributed tracing with Jaeger and Tempo to track requests across microservices and identify performance bottlenecks. Use when debugging microservices, analyzi",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "docker-patterns",
-   "desc": "Docker and Docker Compose patterns for local development, hardened CLI installer harnesses, container security, networking, volumes, and multi-service orchestration. Use ",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "e2e-testing",
-   "desc": "Playwright E2E testing patterns, Page Object Model, configuration, CI/CD integration, artifact management, and flaky test strategies. Use when writing Playwright tests, s",
+   "desc": "",
    "installed": true
   },
   {
@@ -12900,21 +12992,21 @@
    "source": "base",
    "category": "base",
    "name": "event-store-design",
-   "desc": "Design and implement event stores for event-sourced systems. Use when building event sourcing infrastructure, choosing event store technologies, or implementing event per",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "fastapi-patterns",
-   "desc": "FastAPI best practices covering project structure, Pydantic v2 schemas, dependency injection, async handlers, authentication, authorization, transactional service layers,",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "fastapi-templates",
-   "desc": "Create production-ready FastAPI projects with async patterns, dependency injection, and comprehensive error handling. Use when building new FastAPI applications or settin",
+   "desc": "",
    "installed": true
   },
   {
@@ -12935,49 +13027,49 @@
    "source": "base",
    "category": "base",
    "name": "frontend-patterns",
-   "desc": "Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices. Use when building or reviewing React or Next.js compo",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "frontend-ui-engineering",
-   "desc": "Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages, creating components, implementing layouts, meeting",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "grafana-dashboards",
-   "desc": "Create and manage production Grafana dashboards for real-time visualization of system and application metrics. Use when building monitoring dashboards, visualizing metric",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "hyperframes",
-   "desc": "> Mandatory entry point: read this first for any request to make, create, edit, animate, or render a video, animation, or motion graphic, including a promo, explainer, ca",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "hyperframes-animation",
-   "desc": "All animation knowledge for HyperFrames — atomic motion rules, multi-phase scene blueprints, scene transitions, broader motion-design techniques, AND the seven runtime ad",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "hyperframes-audio",
-   "desc": "> Use when audio already placed in a HyperFrames composition needs to be mixed: fade-in/fade-out, crossfade, track gain or volume, volume automation, ducking, a music bed",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "hyperframes-cli",
-   "desc": "> Use the HyperFrames CLI development loop: init, add, catalog, capture, lint, check, snapshot, compare, grade-compare, preview, play, present, beats, keyframes, single o",
+   "desc": "",
    "installed": true
   },
   {
@@ -12991,28 +13083,28 @@
    "source": "base",
    "category": "base",
    "name": "hyperframes-creative",
-   "desc": "Non-animation creative direction for HyperFrames videos. Use for design spec (frame.md / design.md) handling, palettes, typography, narration, beat planning, audio-reacti",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "hyperframes-keyframes",
-   "desc": "> Use when a HyperFrames composition needs a punch-in, punch-out, zoom, reframe, Ken Burns treatment, camera move, visual match/whip handoff, or other seek-safe 2D/3D key",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "hyperframes-registry",
-   "desc": "Search, install, and wire registry blocks and components into HyperFrames compositions. Use BEFORE hand-building any named visual — whenever a brief, a user, or a storybo",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "hyperframes-studio",
-   "desc": "> Use when working with a person on a HyperFrames project in Studio: first, whether their message asks for a change at all (questions, loose ideas and",
+   "desc": "",
    "installed": true
   },
   {
@@ -13026,14 +13118,14 @@
    "source": "base",
    "category": "base",
    "name": "kubernetes-patterns",
-   "desc": "Kubernetes workload patterns, resource management, RBAC, probes, autoscaling, ConfigMap/Secret handling, and kubectl debugging for production-grade deployments. Use when ",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "microservices-patterns",
-   "desc": "Design microservices architectures with service boundaries, event-driven communication, and resilience patterns. Use when building distributed systems, decomposing monoli",
+   "desc": "",
    "installed": true
   },
   {
@@ -13047,14 +13139,14 @@
    "source": "base",
    "category": "base",
    "name": "nextjs-turbopack",
-   "desc": "Next.js 16+ and Turbopack — incremental bundling, FS caching, dev speed, and when to use Turbopack vs webpack. metadata: origin: ECC",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "observability-and-instrumentation",
-   "desc": "Instruments code so production behavior is visible and diagnosable. Use when adding logging, metrics, tracing, or alerting. Use when shipping any feature that runs in pro",
+   "desc": "",
    "installed": true
   },
   {
@@ -13082,35 +13174,35 @@
    "source": "base",
    "category": "base",
    "name": "paypal-integration",
-   "desc": "Integrate PayPal payment processing with support for express checkout, subscriptions, and refund management. Use when implementing PayPal payments, processing online tran",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "pci-compliance",
-   "desc": "Implement PCI DSS compliance requirements for secure handling of payment card data and payment systems. Use when securing payment processing, achieving PCI compliance, or",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "performance-optimization",
-   "desc": "Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance regressions, whe",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "playwright-skill",
-   "desc": "Complete browser automation with Playwright. Auto-detects dev servers, writes clean test scripts to /tmp. Test pages, fill forms, take screenshots, check responsive desig",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "postgres-patterns",
-   "desc": "PostgreSQL database patterns for query optimization, schema design, indexing, and security. Based on Supabase best practices. Use when designing PostgreSQL schemas, index",
+   "desc": "",
    "installed": true
   },
   {
@@ -13138,119 +13230,119 @@
    "source": "base",
    "category": "base",
    "name": "projection-patterns",
-   "desc": "Build read models and projections from event streams. Use when implementing CQRS read sides, building materialized views, or optimizing query performance in event-sourced",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "prometheus-configuration",
-   "desc": "Set up Prometheus for comprehensive metric collection, storage, and monitoring of infrastructure and applications. Use when implementing metrics collection, setting up mo",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "python-anti-patterns",
-   "desc": "Use this skill when reviewing Python code for common anti-patterns to avoid. Use as a checklist when reviewing code, before finalizing implementations, or when debugging ",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "python-background-jobs",
-   "desc": "Python background job patterns including task queues, workers, and event-driven architecture. Use when implementing async task processing, job queues, long-running operat",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "python-code-style",
-   "desc": "Python code style, linting, formatting, naming conventions, and documentation standards. Use when writing new code, reviewing style, configuring linters, writing docstrin",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "python-configuration",
-   "desc": "Python configuration management via environment variables and typed settings. Use when externalizing config, setting up pydantic-settings, managing secrets, or implementi",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "python-design-patterns",
-   "desc": "Python design patterns including KISS, Separation of Concerns, Single Responsibility, and composition over inheritance. Use this skill when designing a new service or com",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "python-error-handling",
-   "desc": "Python error handling patterns including input validation, exception hierarchies, and partial failure handling. Use when implementing validation logic, designing exceptio",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "python-observability",
-   "desc": "Python observability patterns including structured logging, metrics, and distributed tracing. Use when adding logging, implementing metrics collection, setting up tracing",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "python-packaging",
-   "desc": "Create distributable Python packages with proper project structure, setup.py/pyproject.toml, and publishing to PyPI. Use when packaging Python libraries, creating CLI too",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "python-performance-optimization",
-   "desc": "Profile and optimize Python code using cProfile, memory profilers, and performance best practices. Use when debugging slow Python code, optimizing bottlenecks, or improvi",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "python-project-structure",
-   "desc": "Python project organization, module architecture, and public API design. Use when setting up new projects, organizing modules, defining public interfaces with __all__, or",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "python-resilience",
-   "desc": "Python resilience patterns including automatic retries, exponential backoff, timeouts, and fault-tolerant decorators. Use when adding retry logic, implementing timeouts, ",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "python-resource-management",
-   "desc": "Python resource management with context managers, cleanup patterns, and streaming. Use when managing connections, file handles, implementing cleanup logic, or building st",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "python-testing",
-   "desc": "Python testing strategies using pytest, TDD methodology, fixtures, mocking, parametrization, and coverage requirements. Use when writing pytest tests — fixtures, mocks, p",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "python-testing-patterns",
-   "desc": "Implement comprehensive testing strategies with pytest, fixtures, mocking, and test-driven development. Use when writing Python tests, setting up test suites, or implemen",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "python-type-safety",
-   "desc": "Python type safety with type hints, generics, protocols, and strict type checking. Use when adding type annotations, implementing generic classes, defining structural int",
+   "desc": "",
    "installed": true
   },
   {
@@ -13264,21 +13356,21 @@
    "source": "base",
    "category": "base",
    "name": "react-patterns",
-   "desc": "React 18/19 patterns including hooks discipline, server/client component boundaries, Suspense + error boundaries, form actions, data fetching, state management decision t",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "react-testing",
-   "desc": "React component testing with React Testing Library, Vitest/Jest, MSW for network mocking, accessibility assertions with axe, and the decision boundary between component t",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "redis-patterns",
-   "desc": "Redis data structure patterns, caching strategies, distributed locks, rate limiting, pub/sub, and connection management for production applications. Use when adding cachi",
+   "desc": "",
    "installed": true
   },
   {
@@ -13299,42 +13391,42 @@
    "source": "base",
    "category": "base",
    "name": "reviewer",
-   "desc": "Code review specialist. USE for git/patch review requests and the Git Review workflow. Read-only. Report only bugs introduced by the patch with P0–P3 priority and a final",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "saga-orchestration",
-   "desc": "Implement saga patterns for distributed transactions and cross-aggregate workflows. Use this skill when implementing distributed transactions across microservices where 2",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "sast-configuration",
-   "desc": "Configure Static Application Security Testing (SAST) tools for automated vulnerability detection in application code. Use when setting up security scanning, implementing ",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "security-audit",
-   "desc": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability re",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "security-requirement-extraction",
-   "desc": "Derive security requirements from threat models and business context. Use when translating threats into actionable requirements, creating security user stories, or buildi",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "security-review",
-   "desc": "Use this skill when adding authentication, handling user input, working with secrets, creating API endpoints, or implementing payment/sensitive features. Provides compreh",
+   "desc": "",
    "installed": true
   },
   {
@@ -13348,21 +13440,21 @@
    "source": "base",
    "category": "base",
    "name": "skill-router",
-   "desc": ">- Meta-skill that routes incoming tasks to the correct specialized skills. Reads the task, matches it against the skill catalog, and activates the appropriate skills. Us",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "slo-implementation",
-   "desc": "Define and implement Service Level Indicators (SLIs) and Service Level Objectives (SLOs) with error budgets and alerting. Use when establishing reliability targets, imple",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "stride-analysis-patterns",
-   "desc": "Apply STRIDE methodology to systematically identify threats. Use when analyzing system security, conducting threat modeling sessions, or creating security documentation.",
+   "desc": "",
    "installed": true
   },
   {
@@ -13390,7 +13482,7 @@
    "source": "base",
    "category": "base",
    "name": "stripe-integration",
-   "desc": "Implement Stripe payment processing for robust, PCI-compliant payment flows including checkout, subscriptions, and webhooks. Use when integrating Stripe payments, buildin",
+   "desc": "",
    "installed": true
   },
   {
@@ -13425,35 +13517,35 @@
    "source": "base",
    "category": "base",
    "name": "supabase-auth",
-   "desc": "Manage authentication and user operations in Supabase. Use for sign up, sign in, sign out, password resets, and user management.",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "supabase-database",
-   "desc": "Perform database operations (CRUD) on Supabase tables using the REST API. Use for querying, inserting, updating, and deleting data in your Supabase database.",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "supabase-edge-functions",
-   "desc": "Deploy and manage Supabase Edge Functions. Use for invoking serverless functions, deploying new functions, and managing function deployments.",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "supabase-realtime",
-   "desc": "Subscribe to realtime changes in Supabase using WebSocket connections. Use for listening to database changes, presence tracking, and broadcast messaging.",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "supabase-storage",
-   "desc": "Manage file storage operations in Supabase Storage. Use for uploading, downloading, listing, and deleting files in buckets.",
+   "desc": "",
    "installed": true
   },
   {
@@ -13467,70 +13559,70 @@
    "source": "base",
    "category": "base",
    "name": "tdd-workflow",
-   "desc": "Use this skill when writing new features, fixing bugs, or refactoring code. Enforces test-driven development with 80%+ coverage including unit, integration, and E2E tests",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "telegram-admin-panel",
-   "desc": ">- Build a bot admin panel — a restricted /admin inline menu with role gating, step-by-step forms (broadcast text, ban user), bot stats, and runtime-editable config. Use ",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "telegram-bot-builder",
-   "desc": ">- Build, extend and debug Telegram bots (Bots API) with working code on the first pass. Covers BotFather setup, Bot API methods/limits/rate limits, long polling vs webho",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "telegram-bot-i18n",
-   "desc": ">- Make a Telegram bot speak multiple languages. Covers the grammY @grammyjs/i18n plugin (Fluent .ftl files, per-user locale in session, ctx.t, setLocale/getLocale) and a",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "telegram-bot-storage",
-   "desc": ">- Persistence for a Telegram bot: SQLite-first with better-sqlite3 (v13.2.0), a repository pattern, a minimal migration runner, indexes, and a clear rule for when to rea",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "telegram-grammy",
-   "desc": ">- Build a Telegram bot in grammY (grammy 1.48.0) — the TypeScript/JavaScript framework. Covers bot.on/command/hears, context, bot.api, middleware, sessions, keyboards, w",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "telegram-node-telegram-bot-api",
-   "desc": ">- Build a Telegram bot with node-telegram-bot-api v2 (2.5.0) — the runtime-agnostic TypeScript client. Covers Bot/command/hears/on, the 1:1 Api object, builders, streami",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "telegram-serverless-deploy",
-   "desc": ">- Deploy a Telegram bot to serverless / edge platforms (Vercel, Cloudflare Workers, AWS Lambda, Deno, Firebase) via webhooks, or run it as a long-lived process with PM2 ",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "temporal-python-testing",
-   "desc": "Test Temporal workflows with pytest, time-skipping, and mocking strategies. Covers unit testing, integration testing, replay testing, and local development setup. Use whe",
+   "desc": "",
    "installed": true
   },
   {
    "source": "base",
    "category": "base",
    "name": "threat-mitigation-mapping",
-   "desc": "Map identified threats to appropriate security controls and mitigations. Use when prioritizing security investments, creating remediation plans, or validating control eff",
+   "desc": "",
    "installed": true
   },
   {
@@ -13551,7 +13643,7 @@
    "source": "base",
    "category": "base",
    "name": "uv-package-manager",
-   "desc": "Master the uv package manager for fast Python dependency management, virtual environments, and modern Python project workflows. Use when setting up Python projects, manag",
+   "desc": "",
    "installed": true
   },
   {
@@ -13579,7 +13671,7 @@
    "source": "base",
    "category": "base",
    "name": "workflow-orchestration-patterns",
-   "desc": "Design durable workflows with Temporal for distributed systems. Covers workflow vs activity separation, saga patterns, state management, and determinism constraints. Use ",
+   "desc": "",
    "installed": true
   }
  ]

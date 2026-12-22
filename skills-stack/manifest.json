@@ -3242,12 +3242,20 @@
     "catalog": "skills-stack/registry/catalog.json",
     "agents_index": "skills-stack/registry/agents.md",
     "skills_index": "skills-stack/registry/skills.md",
-    "agents_total": 618,
+    "agents_total": 628,
     "skills_total": 1231,
     "sources": [
       "davila7/claude-code-templates",
       "wshobson/agents",
       "base"
-    ]
+    ],
+    "counts": {
+      "agents_rows": 628,
+      "skills_rows": 1231,
+      "agents_in_git": 84,
+      "agents_in_runtime": 94,
+      "skills_in_git": 128,
+      "skills_in_runtime": 606
+    }
   }
 }

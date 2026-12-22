@@ -8,7 +8,7 @@
 |-------------|-----------|
 | `manifest.json` | Каталог: 128 скилов в git, 84 pi-агента, источники davila7/wshobson |
 | `agents/` | Определения 84 pi-агентов: 4 ядра (Explore, Plan, Reviewer, Agent) + 10 `fin-*` + 70 готовых из davila7/wshobson (research, backend/DB, quality/security/observability, video/OCR/MCP/payments, deploy, docs, git, perf, web) |
-| `registry/` | Реестр готовых агентов и скилов: `catalog.json` (618 агентов + 1231 скил), `agents.md`, `skills.md`, `README.md` |
+| `registry/` | Реестр готовых агентов и скилов: `catalog.json` (628 агентов + 1231 скил), `agents.md`, `skills.md`, `README.md` |
 | `skills/skill-router/SKILL.md` | Мета-скил автоматической маршрутизации |
 | `skills/telegram-bot-builder/SKILL.md` | Экспертный скил сборки Telegram-ботов (Bot API, aiogram/PTB/Telegraf, вебхуки, лимиты) |
 | `skills/telegram-grammy/SKILL.md` | Telegram-бот на grammY (bot.on/command, middleware, вебхуки, flood-control) |
@@ -173,7 +173,7 @@
 
 | Файл | Содержимое |
 |---|---|
-| `registry/catalog.json` | 618 агентов + 1231 скил: источник, категория, описание, `installed` |
+| `registry/catalog.json` | 628 агентов + 1231 скил: источник, категория, описание, `installed` |
 | `registry/agents.md` | Индекс агентов по категории (davila7 424 + wshobson 199 + base 84) |
 | `registry/skills.md` | Индекс скилов по категории (davila7 917 + wshobson 186 + base 128) |
 | `registry/README.md` | Как пользоваться и обновлять реестр |

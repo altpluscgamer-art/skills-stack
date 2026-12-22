@@ -155,7 +155,7 @@ If a request is ambiguous between two video skills, **do not guess** — pick
 
 ### Registry of ready-made agents & skills
 - `skills-stack/registry/` — full catalog of installable agents + skills, duplicated in git:
-  - `catalog.json`: 618 agents (davila7 424 + wshobson 199 + base) + 1231 skills (davila7 917 + wshobson 186 + base 128), each with source, category, description, `installed` flag.
+  - `catalog.json`: 628 agents (davila7 424 + wshobson 199 + base 84/runtime-only fin-*) + 1231 skills (davila7 917 + wshobson 186 + base 128), each with source, category, description, `installed` flag.
   - `agents.md` / `skills.md`: human-readable indexes grouped by source + category (`✅` = installed).
   - `README.md`: usage + how to regenerate.
 - `installed: true` = in `skills-stack/agents/`+`~/.raincode/agents/` (agents) or `skills-stack/skills/`+`~/.agents/skills/` (skills). The rest are cataloged as available-to-install (source URL in `catalog.json`).
