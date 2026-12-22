@@ -135,12 +135,30 @@ If a request is ambiguous between two video skills, **do not guess** — pick
 - Skill: `financial-orchestration` documents the topology + mapping
 
 ### Ready-Made Subagents (converted from davila7/wshobson)
-- 26 ready-made agents converted to Pi format (`display_name` / `tools` / `pi_web_managed`) from `davila7/claude-code-templates` (424 agents) and `wshobson/agents` (199 agents, has a Pi adapter). Stored in `skills-stack/agents/`, synced to `~/.raincode/agents/`.
+- 70 ready-made agents converted to Pi format (`display_name` / `tools` / `pi_web_managed`) from `davila7/claude-code-templates` (424 agents, 29 categories) and `wshobson/agents` (199 agents, has a Pi adapter). Stored in `skills-stack/agents/` (84 total incl. 4 core + 10 `fin-*`), synced to `~/.raincode/agents/`.
 - **Research & Data (5)**: `research-orchestrator`, `multi-source-searcher`, `fact-checker`, `report-generator`, `data-researcher`
 - **Backend & DB (7)**: `fastapi-pro`, `python-pro`, `backend-architect`, `backend-developer`, `postgres-pro`, `supabase-schema-architect`, `schema-migration-specialist`
 - **Quality / Security / Observability (6)**: `tdd-orchestrator`, `test-automator`, `security-auditor`, `threat-modeling-expert`, `observability-engineer`, `performance-engineer`
 - **Video / OCR / MCP / Payments / Frontend (8)**: `video-editor`, `audio-mixer`, `document-structure-analyzer`, `ocr-quality-assurance`, `mcp-developer`, `mcp-server-architect`, `payment-integration`, `frontend-developer`
-- Conversion notes: `name`→`display_name`; Claude tools→Pi (`Read`→`read`, `Bash`→`bash`, `Glob`→`find`, `Task`→`subagent`, `TodoWrite`→`todo`, `WebFetch`→`web_fetch`); `model` dropped (Pi selects); `<example>`/`<commentary>` noise stripped; bodies capped ~6 KB to keep context light.
+- **Deploy / DevOps / modernization (5)**: `deployment-engineer`, `kubernetes-specialist`, `microservices-architect`, `monitoring-specialist`, `legacy-modernizer`
+- **Data & AI (5)**: `data-analyst`, `ml-engineer`, `adr-generator`, `code-tour`, `database-optimizer`
+- **Dev team & tools (8)**: `code-architect`, `fullstack-developer`, `test-generator`, `sdd-spec-writer`, `code-reviewer`, `refactoring-specialist`, `debugger`, `performance-profiler`
+- **Documentation & advisors (5)**: `technical-writer`, `api-documenter`, `agent-expert`, `knowledge-synthesizer`, `implementation-plan`
+- **Security (3)**: `api-security-audit`, `penetration-tester`, `compliance-auditor`
+- **Research & business (4)**: `technical-researcher`, `research-synthesizer`, `market-researcher`, `seo-specialist`
+- **API / GraphQL / real-time (4)**: `api-architect`, `graphql-architect`, `websocket-engineer`, `event-sourcing-architect`
+- **Web / UI / accessibility (5)**: `web-accessibility-checker`, `react-performance-optimizer`, `expert-nextjs-developer`, `screenshot-ui-analyzer`, `accessibility-tester`
+- **MCP & git (4)**: `mcp-integration-engineer`, `mcp-testing-engineer`, `git-workflow-manager`, `commit-guardian`
+- **Languages / finance / media (7)**: `golang-pro`, `nextjs-developer`, `django-developer`, `risk-manager`, `podcast-editor`, `audio-quality-controller`, `llm-architect`
+- **AI specialists & perf (3)**: `prompt-engineer`, `load-testing-specialist`, `text-comparison-validator`
+- Conversion notes: `name`→`display_name`; Claude tools→Pi (`Read`→`read`, `Bash`→`bash`, `Glob`→`find`, `Task`→`subagent`, `TodoWrite`→`todo`, `WebFetch`→`web_fetch`); `model` dropped (Pi selects); `<example>`/`<commentary>` noise stripped; descriptions ≤ ~145 chars and bodies ≤ ~7.5 KB to keep context light (agent descriptions are injected into the subagent tool schema every turn).
+
+### Registry of ready-made agents & skills
+- `skills-stack/registry/` — full catalog of installable agents + skills, duplicated in git:
+  - `catalog.json`: 618 agents (davila7 424 + wshobson 199 + base) + 1231 skills (davila7 917 + wshobson 186 + base 128), each with source, category, description, `installed` flag.
+  - `agents.md` / `skills.md`: human-readable indexes grouped by source + category (`✅` = installed).
+  - `README.md`: usage + how to regenerate.
+- `installed: true` = in `skills-stack/agents/`+`~/.raincode/agents/` (agents) or `skills-stack/skills/`+`~/.agents/skills/` (skills). The rest are cataloged as available-to-install (source URL in `catalog.json`).
 
 ## Skill Conflict Resolution
 

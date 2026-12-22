@@ -6,8 +6,9 @@
 
 | Файл / папка | Назначение |
 |-------------|-----------|
-| `manifest.json` | Полный каталог всех 493+ скилов с источниками и описаниями |
-| `agents/` | Определения 30 pi-агентов: 4 ядра (Explore, Plan, Reviewer, Agent) + 26 готовых из davila7/wshobson (research, backend/DB, quality/security/observability, video/OCR/MCP/payments) |
+| `manifest.json` | Каталог: 128 скилов в git, 84 pi-агента, источники davila7/wshobson |
+| `agents/` | Определения 84 pi-агентов: 4 ядра (Explore, Plan, Reviewer, Agent) + 10 `fin-*` + 70 готовых из davila7/wshobson (research, backend/DB, quality/security/observability, video/OCR/MCP/payments, deploy, docs, git, perf, web) |
+| `registry/` | Реестр готовых агентов и скилов: `catalog.json` (618 агентов + 1231 скил), `agents.md`, `skills.md`, `README.md` |
 | `skills/skill-router/SKILL.md` | Мета-скил автоматической маршрутизации |
 | `skills/telegram-bot-builder/SKILL.md` | Экспертный скил сборки Telegram-ботов (Bot API, aiogram/PTB/Telegraf, вебхуки, лимиты) |
 | `skills/telegram-grammy/SKILL.md` | Telegram-бот на grammY (bot.on/command, middleware, вебхуки, flood-control) |
@@ -144,7 +145,7 @@
 
 ## Агенты
 
-В `agents/` — 30 pi-агентов (frontmatter `display_name` / `tools` / `pi_web_managed`). 4 ядра идут с базой, ещё 26 — готовые агенты, сконвертированные из `davila7/claude-code-templates` (424 агента) и `wshobson/agents` (199 агентов, есть Pi-адаптер).
+В `agents/` — 84 pi-агента (frontmatter `display_name` / `tools` / `pi_web_managed`). 4 ядра идут с базой, 10 — `fin-*` (финтех), остальные 70 — готовые агенты, сконвертированные из `davila7/claude-code-templates` (424 агента, 29 категорий) и `wshobson/agents` (199 агентов, есть Pi-адаптер). Полный список по категориям — в `registry/agents.md`.
 
 | Группа | Агенты |
 |--------|--------|
@@ -152,8 +153,34 @@
 | Backend & DB (7) | `fastapi-pro`, `python-pro`, `backend-architect`, `backend-developer`, `postgres-pro`, `supabase-schema-architect`, `schema-migration-specialist` |
 | Quality / Security / Observability (6) | `tdd-orchestrator`, `test-automator`, `security-auditor`, `threat-modeling-expert`, `observability-engineer`, `performance-engineer` |
 | Video / OCR / MCP / Payments / Frontend (8) | `video-editor`, `audio-mixer`, `document-structure-analyzer`, `ocr-quality-assurance`, `mcp-developer`, `mcp-server-architect`, `payment-integration`, `frontend-developer` |
+| Deploy / DevOps / modernization (5) | `deployment-engineer`, `kubernetes-specialist`, `microservices-architect`, `monitoring-specialist`, `legacy-modernizer` |
+| Data & AI (5) | `data-analyst`, `ml-engineer`, `adr-generator`, `code-tour`, `database-optimizer` |
+| Dev team & tools (8) | `code-architect`, `fullstack-developer`, `test-generator`, `sdd-spec-writer`, `code-reviewer`, `refactoring-specialist`, `debugger`, `performance-profiler` |
+| Documentation & advisors (5) | `technical-writer`, `api-documenter`, `agent-expert`, `knowledge-synthesizer`, `implementation-plan` |
+| Security (3) | `api-security-audit`, `penetration-tester`, `compliance-auditor` |
+| Research & business (4) | `technical-researcher`, `research-synthesizer`, `market-researcher`, `seo-specialist` |
+| API / GraphQL / real-time (4) | `api-architect`, `graphql-architect`, `websocket-engineer`, `event-sourcing-architect` |
+| Web / UI / accessibility (5) | `web-accessibility-checker`, `react-performance-optimizer`, `expert-nextjs-developer`, `screenshot-ui-analyzer`, `accessibility-tester` |
+| MCP & git (4) | `mcp-integration-engineer`, `mcp-testing-engineer`, `git-workflow-manager`, `commit-guardian` |
+| Languages / finance / media (7) | `golang-pro`, `nextjs-developer`, `django-developer`, `risk-manager`, `podcast-editor`, `audio-quality-controller`, `llm-architect` |
+| AI specialists & perf (3) | `prompt-engineer`, `load-testing-specialist`, `text-comparison-validator` |
 
-Конвертация: `name`→`display_name`; инструменты Claude→Pi (`Read`→`read`, `Bash`→`bash`, `Glob`→`find`, `Task`→`subagent`, `TodoWrite`→`todo`, `WebFetch`→`web_fetch`); `model` убран (модель выбирает pi); шум `<example>`/`<commentary>` вычищен; тела ≤ ~6 КБ ради экономии контекста. Синк в `~/.raincode/agents/`.
+Конвертация: `name`→`display_name`; инструменты Claude→Pi (`Read`→`read`, `Bash`→`bash`, `Glob`→`find`, `Task`→`subagent`, `TodoWrite`→`todo`, `WebFetch`→`web_fetch`); `model` убран (модель выбирает pi); шум `<example>`/`<commentary>` вычищен; описания ≤ ~145 символов, тела ≤ ~7,5 КБ ради экономии контекста (описания всех агентов живут в системном промпте каждый ход). Синк в `~/.raincode/agents/`.
+
+## Реестр готовых агентов и скилов
+
+`registry/` — полный каталог того, что можно подключить (локально + продублировано в git):
+
+| Файл | Содержимое |
+|---|---|
+| `registry/catalog.json` | 618 агентов + 1231 скил: источник, категория, описание, `installed` |
+| `registry/agents.md` | Индекс агентов по категории (davila7 424 + wshobson 199 + base 84) |
+| `registry/skills.md` | Индекс скилов по категории (davila7 917 + wshobson 186 + base 128) |
+| `registry/README.md` | Как пользоваться и обновлять реестр |
+
+Что такое `installed: true`: агент лежит в `skills-stack/agents/` и в `~/.raincode/agents/`; скил — в
+`skills-stack/skills/` и в `~/.agents/skills/`. Остальные записи реестра — это «доступно для установки»:
+забрать из исходника по ссылке, сконвертировать, добавить в manifest.
 
 ## Воспроизведение на новом провайдере
 
