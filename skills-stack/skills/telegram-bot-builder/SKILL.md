@@ -13,6 +13,8 @@ description: >-
   aiogram, python-telegram-bot, PTB, Telegraf, Bot API, polling, webhook,
   callback_data, inline keyboard, sendMessage, chat_id, /start payload,
   Telegram chatbot, бот, телеграм-бот, или "чат-бот для телеграма".
+  Also carries verified references for building bots on MAX, VK, WhatsApp,
+  Discord, Slack and Viber (see references/*-bot.md).
 ---
 
 # Telegram Bot Builder
@@ -136,6 +138,24 @@ mybot/
 
 Finish by telling the user: which delivery mode is active, where the token is
 read from, and the exact command to run it locally.
+
+## Other messenger platforms
+
+This skill also carries verified reference notes for building bots beyond
+Telegram. They are reference files inside this skill (not sibling skills); read
+the matching one when the task names that platform:
+
+| Platform | Read |
+|---|---|
+| MAX (Russian messenger, `dev.max.ru`) | `references/max-bot.md` |
+| VK / VKontakte (community bots, `dev.vk.ru`) | `references/vk-bot.md` |
+| WhatsApp (Meta Cloud API / Business Platform) | `references/whatsapp-bot.md` |
+| Discord (discord.js / discord.py, Gateway) | `references/discord-bot.md` |
+| Slack (Bolt, Events API) | `references/slack-bot.md` |
+| Viber (REST Bot API) | `references/viber-bot.md` |
+
+These notes are **verified against official docs** — no invented methods, fields,
+or limits. Each file has a "Sources" block with the exact URLs checked.
 
 ## Related skills
 
